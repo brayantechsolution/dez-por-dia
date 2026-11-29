@@ -1,8 +1,8 @@
 {
- "updated": "28/11/2026 19:00",
+ "updated": "29/11/2026 07:27",
  "agent": {
-  "message": "Reel de 28/11 já postado; views do Instagram atualizadas à noite (TikTok/YouTube sem dados no Windsor).",
-  "when": "28 nov"
+  "message": "Vídeo v28 (Quiz do passado: forget, lose, win) pronto e agendado para 06/12; calendário com 7 dias à frente. A ideia 'Responder comentário' segue na fila esperando um comentário real.",
+  "when": "29 nov"
  },
  "posts": [
   {
@@ -1273,6 +1273,53 @@
    },
    "title": "Quiz relâmpago: entenda a frase em 3 segundos",
    "video": "v27"
+  },
+  {
+   "id": "2026-12-06",
+   "date": "2026-12-06",
+   "hook": "Você sabe o passado desses 3 verbos?",
+   "note": "Domingo: quiz de 3 verbos irregulares com contagem de 3 segundos e duas opções (a errada é o passado com -ed que muita gente chuta). Cada resposta mostra a frase no passado do app. Fecha mostrando a rodada 'Revisão no passado' na tela de bloqueio. Pergunte quantas a pessoa acertou.",
+   "platforms": {
+    "instagram": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#inglesonline",
+      "#dicasdeingles",
+      "#vocabularioingles",
+      "#quiz"
+     ],
+     "text": "Quiz do passado: forget vira forgot (esqueci), lose vira lost (perdi) e win vira won (ganhei). Nada de -ed nesses três! No 10 por Dia, as palavras voltam no passado na tela de bloqueio pra fixar.\n\nManda pra quem sempre fala \"winned\".\nSiga pra saber quando o app lança 🚀",
+     "time": "11:00",
+     "views": null
+    },
+    "tiktok": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#inglesfacil",
+      "#dicasdeingles",
+      "#ingles",
+      "#quiz"
+     ],
+     "text": "Forget, lose e win: qual é o passado? Não é forgetted, losed nem winned! É forgot, lost e won. No app, depois das 10 palavras do dia, elas voltam numa frase no passado na tela de bloqueio.\n\nQuantos você acertou de primeira? 👇\nSiga pra saber quando o app lança 🚀",
+     "time": "18:00",
+     "views": null
+    },
+    "youtube": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#ingles",
+      "#shorts"
+     ],
+     "text": "Você sabe o passado de forget, lose e win em inglês?",
+     "time": "11:00",
+     "views": null
+    }
+   },
+   "title": "Quiz do passado: forget, lose, win",
+   "video": "v28"
   }
  ],
  "videos": {
@@ -1515,6 +1562,18 @@
    "title": "Quiz relâmpago: entenda a frase em 3 segundos",
    "id": "v27",
    "src": "videos/v27.mp4"
+  },
+  "v28": {
+   "brief": "Três verbos irregulares do app, um por vez, com contagem de 3 segundos num anel e duas opções (a errada é o passado com -ed): forget → forgot (forgetted), lose → lost (losed), win → won (winned). Cada resposta mostra a frase no passado do app: I forgot my keys at home / He lost his phone on the bus / Our team won the final. Depois, a tela de bloqueio na rodada 'Revisão no passado' (lose · lost), o resumo dos três, 'Quantas você acertou? Comenta' e o cartão final.",
+   "date": "2026-12-06",
+   "duration": "22 s",
+   "file": "v28-quiz-do-passado.mp4",
+   "hook": "Você sabe o passado desses 3 verbos?",
+   "order": 28,
+   "status": "pronto",
+   "title": "Quiz do passado: forget, lose, win",
+   "id": "v28",
+   "src": "videos/v28.mp4"
   },
   "v3": {
    "brief": "Sem sequência pra perder, sem notificação brigando com você. As palavras aparecem sozinhas na tela de bloqueio, no seu ritmo.",
@@ -1833,10 +1892,12 @@
   {
    "id": "fila-14",
    "by": "claude",
+   "date": "2026-12-06",
    "format": "quiz",
    "hook": "Você sabe o passado desses 3 verbos?",
-   "status": "ideia",
-   "title": "Quiz do passado: forget, lose, win"
+   "status": "feito",
+   "title": "Quiz do passado: forget, lose, win",
+   "video": "v28"
   },
   {
    "id": "fila-15",
@@ -1874,6 +1935,16 @@
    "hook": "O aviso do aeroporto em inglês. Você entende em 3 segundos?",
    "status": "ideia",
    "title": "Quiz relâmpago #2: avisos do aeroporto",
+   "video": null
+  },
+  {
+   "id": "fila-19",
+   "by": "claude",
+   "date": null,
+   "format": "comparação",
+   "hook": "'Dessert' é sobremesa. 'Desert' é deserto.",
+   "status": "ideia",
+   "title": "Uma letra muda tudo #2: dessert x desert",
    "video": null
   }
  ],

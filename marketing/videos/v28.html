@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Vídeo 28 — Quiz do passado: forget, lose, win</title>
+<style>html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#0F1B2D}</style>
+<script src="lib.js"></script></head>
+<body>
+<script>
+const DURATION = 22;
+// verbos, passado (p) e frases no passado (s2/t2) do words.json; a opção errada é o "passado regular" que muita gente chuta
+const QZ = [
+  { w: 'forget', p: 'forgot', e: '🤦', pt: 'esquecer', opts: ['forgetted', 'forgot'], ok: 1,
+    s2: 'I forgot my keys at home.', t2: 'Esqueci minhas chaves em casa.' },
+  { w: 'lose', p: 'lost', e: '🔍', pt: 'perder', opts: ['lost', 'losed'], ok: 0,
+    s2: 'He lost his phone on the bus.', t2: 'Ele perdeu o celular no ônibus.' },
+  { w: 'win', p: 'won', e: '🏆', pt: 'ganhar, vencer', opts: ['winned', 'won'], ok: 1,
+    s2: 'Our team won the final.', t2: 'Nosso time ganhou a final.' },
+];
+const QL = 4.8, CD0 = 0.35, CD1 = CD0 + 3.0;   // 3 segundos de contagem; resposta em CD1
+const QEND = QL * QZ.length;                    // 14.4
+const APP0 = QEND, APP1 = APP0 + 3.2;           // demonstração no app
+const SUM1 = APP1 + 2.0;                        // 19.6 resumo
+const END = SUM1;
+
+const bg = el('div', `position:absolute;inset:0;background:${C.navy}`);
+
+const card = el('div', `position:absolute;left:80px;right:80px;top:430px;font-family:Inter;color:#fff;text-align:center`);
+const chip = el('div', `display:inline-block;padding:12px 30px;border-radius:999px;background:${C.lime};color:${C.navy};font:800 34px Inter;letter-spacing:2px`, '', card);
+const verbBox = el('div', `margin-top:34px;display:flex;align-items:center;justify-content:center;gap:30px`, '', card);
+const vEmoji = el('div', `font-family:'Noto Color Emoji';font-size:110px;line-height:1`, '', verbBox);
+const verb = el('div', `font:900 150px/1 Inter;letter-spacing:-5px;color:${C.lime}`, '', verbBox);
+const vPt = el('div', `margin-top:14px;font:600 46px Inter;color:${C.grey}`, '', card);
+const ask = el('div', `margin-top:30px;font:800 58px Inter;color:#fff`, 'Qual é o passado?', card);
+// contagem 3, 2, 1 num anel
+const ring = el('div', `position:relative;margin:30px auto 0;width:180px;height:180px`, '', card);
+ring.innerHTML = `<svg width="180" height="180" viewBox="0 0 200 200" style="position:absolute;inset:0;transform:rotate(-90deg)">
+  <circle cx="100" cy="100" r="88" fill="none" stroke="${C.line}" stroke-width="14"/>
+  <circle class="arc" cx="100" cy="100" r="88" fill="none" stroke="${C.lime}" stroke-width="14" stroke-linecap="round" stroke-dasharray="553" stroke-dashoffset="0"/></svg>`;
+const arc = ring.querySelector('.arc');
+const num = el('div', `position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font:900 100px/1 Inter;color:#fff`, '3', ring);
+const optBox = el('div', `margin:40px auto 0;width:920px;display:flex;gap:28px`, '', card);
+const opts = [0, 1].map(k => el('div', `flex:1;display:flex;align-items:center;justify-content:center;gap:20px;height:170px;box-sizing:border-box;border-radius:30px;border:4px solid ${C.line};background:rgba(255,255,255,.04);font:800 58px Inter;color:#fff`, '', optBox));
+// frase do app no passado, aparece com a resposta
+const ex = el('div', `margin-top:46px;opacity:0`, '', card);
+const exS = el('div', `font:800 56px/1.2 Inter;color:#fff`, '', ex);
+const exT = el('div', `margin-top:12px;font:500 42px/1.3 Inter;color:${C.grey}`, '', ex);
+
+const caps = [
+  [caption('Você sabe o passado<br>desses *3 verbos?* ⏱️', 110), -0.4, QL - 0.1],
+  [caption('Essa pega *muita gente* 👀', 150), QL + 0.1, QL * 2 - 0.1],
+  [caption('Última, *valendo!* 🔥', 150), QL * 2 + 0.1, QEND - 0.1],
+  [caption('No app, a palavra volta<br>*no passado* 🔁', 110), APP0 + 0.1, APP1 - 0.1],
+  [caption('Quantas você *acertou?* Comenta 👇', 300), APP1, END],
+];
+
+// demonstração: tela de bloqueio na rodada "REVISÃO NO PASSADO"
+const ph = phone(250, 470, 580, 1230);
+const ls = lockScreen(ph.screen, ph.w, ph.h);
+ls.set({ w: 'lose', p: 'lost', pt: 'perder', e: '🔍', s: "Don't lose your passport.", t: 'Não perca seu passaporte.',
+  s2: 'He lost his phone on the bus.', t2: 'Ele perdeu o celular no ônibus.' }, 7, 10, 3, { round2: true });
+ls.clock.textContent = '18:20'; ls.date.textContent = 'Dom, 6 de dezembro';
+ph.body.style.opacity = 0;
+
+// resumo
+const sum = el('div', `position:absolute;left:90px;right:90px;top:720px;font-family:Inter;opacity:0`);
+const sumRows = QZ.map(q => el('div', `display:flex;justify-content:space-between;align-items:center;gap:24px;padding:36px 0;border-bottom:2px solid ${C.line}`,
+  `<span style="font:800 66px Inter;color:#fff;letter-spacing:-1px"><span style="font-family:'Noto Color Emoji';font-size:56px;margin-right:22px">${q.e}</span>${q.w}</span><span style="font:900 72px Inter;color:${C.lime};letter-spacing:-2px">→ ${q.p}</span>`, sum));
+
+const end = endCard(document.body);
+
+let key = -1;
+function render(t) {
+  for (const [c, a, b] of caps) popCaption(c, t, a, b);
+  const i = Math.max(0, Math.min(QZ.length - 1, Math.floor(t / QL)));
+  const r = t - i * QL;
+  const q = QZ[i];
+  if (i !== key) {
+    bg.style.background = GROUNDS[[0, 4, 3][i]];
+    chip.textContent = `VERBO ${i + 1} DE 3`;
+    vEmoji.textContent = q.e; verb.textContent = q.w; vPt.textContent = q.pt;
+    opts.forEach((o, k) => o.innerHTML = `<span style="font:800 40px Inter;color:${C.grey}">${'AB'[k]}</span><span class="w">${q.opts[k]}</span><span class="m" style="font-family:'Noto Color Emoji';font-size:48px"></span>`);
+    exS.innerHTML = q.s2.replace(new RegExp(`\\b${q.p}\\b`), m => `<span style="color:${C.lime}">${m}</span>`);
+    exT.textContent = q.t2;
+    key = i;
+  }
+  // o 1º verbo já está na tela no quadro 0 (gancho)
+  const inC = i === 0 ? 1 : out(prog(r, 0, 0.35));
+  const outC = 1 - prog(r, QL - 0.2, QL);
+  card.style.opacity = t >= QEND ? 0 : Math.min(inC, outC);
+  card.style.transform = `translateY(${(1 - inC) * 60}px)`;
+
+  // contagem
+  const cd = prog(r, CD0, CD1);
+  arc.setAttribute('stroke-dashoffset', String(553 * cd));
+  const left = Math.ceil(3 - 3 * cd);
+  const revealed = r >= CD1;
+  num.textContent = revealed ? '⏰' : String(Math.max(1, left));
+  num.style.fontFamily = revealed ? "'Noto Color Emoji'" : 'Inter';
+  num.style.fontSize = revealed ? '80px' : '100px';
+  arc.setAttribute('stroke', cd > 0.66 ? '#FF6B6B' : C.lime);
+  const tick = (r - CD0) % 1;
+  num.style.transform = `scale(${revealed ? 1 : 1 + 0.15 * (1 - out(clamp(tick / 0.3)))})`;
+
+  const rv = prog(r, CD1, CD1 + 0.25);
+  opts.forEach((o, k) => {
+    const oin = i === 0 && r < 0.3 ? 1 : out(prog(r, 0.1 + k * 0.08, 0.4 + k * 0.08));
+    const good = k === q.ok;
+    o.style.transform = `translateY(${(1 - oin) * 60}px) scale(${good ? 1 + 0.06 * back(rv) - 0.06 * rv : 1})`;
+    o.style.opacity = oin * (good ? 1 : 1 - 0.6 * rv);
+    o.style.borderColor = good && rv > 0 ? C.lime : C.line;
+    o.style.background = good && rv > 0 ? C.lime : 'rgba(255,255,255,.04)';
+    o.querySelector('.w').style.color = good && rv > 0 ? C.navy : '#fff';
+    o.firstChild.style.color = good && rv > 0 ? C.navy : C.grey;
+    o.querySelector('.m').textContent = rv > 0 ? (good ? '✅' : '❌') : '';
+  });
+  const ep = out(prog(r, CD1 + 0.15, CD1 + 0.5));
+  ex.style.opacity = ep; ex.style.transform = `translateY(${(1 - ep) * 30}px)`;
+
+  // app
+  if (t >= QEND) bg.style.background = C.navy;
+  const pin = out(prog(t, APP0, APP0 + 0.5));
+  ph.body.style.opacity = win(t, APP0, APP1, 0.3);
+  ph.body.style.transform = `translateY(${(1 - pin) * 220}px)`;
+  const fl = win(t, APP0 + 0.6, APP0 + 1.8, 0.2);
+  ls.chip.style.transformOrigin = '0 50%';
+  ls.chip.style.transform = `scale(${1 + 0.12 * fl})`;
+
+  sum.style.opacity = win(t, APP1, END, 0.3);
+  sumRows.forEach((row, k) => {
+    const p = out(prog(t, APP1 + 0.15 + k * 0.15, APP1 + 0.45 + k * 0.15));
+    row.style.opacity = p; row.style.transform = `translateX(${(1 - p) * 100}px)`;
+  });
+  playEnd(end, t, END);
+}
+document.body.appendChild(end.root);
+render(0);
+</script>
+</body></html>
