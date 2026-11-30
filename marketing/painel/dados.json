@@ -1,8 +1,8 @@
 {
- "updated": "29/11/2026 18:59",
+ "updated": "30/11/2026 07:27",
  "agent": {
-  "message": "Reel de 29/11 (v21) já postado; views atualizadas (Instagram, TikTok e YouTube).",
-  "when": "29 nov"
+  "message": "Vídeo v29 (Palavras de viagem #2: restaurante) pronto e agendado para 7/12; calendário com 7 dias à frente e 1 ideia nova.",
+  "when": "30 nov"
  },
  "posts": [
   {
@@ -1320,6 +1320,53 @@
    },
    "title": "Quiz do passado: forget, lose, win",
    "video": "v28"
+  },
+  {
+   "id": "2026-12-07",
+   "date": "2026-12-07",
+   "hook": "No restaurante lá fora, você vai precisar destas.",
+   "note": "Segunda: continuação do v22 (viagem), agora no restaurante, da chegada à conta. Palavras do app: reservation, menu, order, dessert, bill. Peça nos comentários qual situação de viagem a pessoa quer na parte 3.",
+   "platforms": {
+    "instagram": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#inglesonline",
+      "#dicasdeingles",
+      "#vocabularioingles",
+      "#inglesparaviagem"
+     ],
+     "text": "Da reserva até a conta, em 5 palavras: reservation (reserva), menu (cardápio), order (pedir), dessert (sobremesa) e bill (conta). Com frase e tradução, direto na tela de bloqueio.\n\nManda pra quem vai jantar fora na próxima viagem.\nSiga pra saber quando o app lança 🚀",
+     "time": "19:00",
+     "views": null
+    },
+    "tiktok": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#inglesfacil",
+      "#dicasdeingles",
+      "#ingles",
+      "#inglesparaviagem"
+     ],
+     "text": "No restaurante lá fora, você vai precisar destas 5: reservation (reserva), menu (cardápio), order (pedir), dessert (sobremesa) e bill (a conta). Cada uma aparece na tela de bloqueio com frase e tradução.\n\nQual situação de viagem você quer na parte 3? 👇\nSiga pra saber quando o app lança 🚀",
+     "time": "20:00",
+     "views": null
+    },
+    "youtube": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#ingles",
+      "#shorts"
+     ],
+     "text": "5 palavras em inglês para usar no restaurante",
+     "time": "12:00",
+     "views": null
+    }
+   },
+   "title": "Palavras de viagem #2: restaurante",
+   "video": "v29"
   }
  ],
  "videos": {
@@ -1574,6 +1621,18 @@
    "title": "Quiz do passado: forget, lose, win",
    "id": "v28",
    "src": "videos/v28.mp4"
+  },
+  "v29": {
+   "brief": "Um jantar em 5 etapas (chegando, na mesa, pedindo, depois do prato, hora de pagar): o cartão mostra a etapa e o celular mostra a palavra do app com frase e tradução: reservation, menu, order, dessert, bill. Fecha com a lista das cinco, 'Quantas você já sabia?' e o cartão final.",
+   "date": "2026-12-07",
+   "duration": "18 s",
+   "file": "v29-palavras-de-viagem-2.mp4",
+   "hook": "No restaurante lá fora, você vai precisar destas.",
+   "order": 29,
+   "status": "pronto",
+   "title": "Palavras de viagem #2: restaurante",
+   "id": "v29",
+   "src": "videos/v29.mp4"
   },
   "v3": {
    "brief": "Sem sequência pra perder, sem notificação brigando com você. As palavras aparecem sozinhas na tela de bloqueio, no seu ritmo.",
@@ -1902,10 +1961,12 @@
   {
    "id": "fila-15",
    "by": "claude",
+   "date": "2026-12-07",
    "format": "lista",
    "hook": "No restaurante lá fora, você vai precisar destas.",
-   "status": "ideia",
-   "title": "Palavras de viagem #2: restaurante"
+   "status": "feito",
+   "title": "Palavras de viagem #2: restaurante",
+   "video": "v29"
   },
   {
    "id": "fila-16",
@@ -1946,6 +2007,14 @@
    "status": "ideia",
    "title": "Uma letra muda tudo #2: dessert x desert",
    "video": null
+  },
+  {
+   "id": "fila-20",
+   "by": "claude",
+   "format": "lista",
+   "hook": "Táxi, ônibus ou metrô: 5 palavras pra se virar.",
+   "status": "ideia",
+   "title": "Palavras de viagem #3: transporte"
   }
  ],
  "setup": {
