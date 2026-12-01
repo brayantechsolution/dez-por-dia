@@ -1,8 +1,8 @@
 {
- "updated": "30/11/2026 18:59",
+ "updated": "01/12/2026 07:26",
  "agent": {
-  "message": "Reel do dia (Palavras de viagem, v22) postado no Instagram às 19h; views atualizadas.",
-  "when": "30 nov"
+  "message": "Vídeo v30 (Falsos amigos #4: lunch, support, pull) pronto e agendado para 8/12; calendário com 7 dias à frente.",
+  "when": "1 dez"
  },
  "posts": [
   {
@@ -1367,6 +1367,53 @@
    },
    "title": "Palavras de viagem #2: restaurante",
    "video": "v29"
+  },
+  {
+   "id": "2026-12-08",
+   "date": "2026-12-08",
+   "hook": "'Lunch' não é lanche.",
+   "note": "Terça: quarta parte da série de falsos amigos (v7, v10, v23). Palavras do app: lunch, support, pull. 'Pull' fecha com gancho no #1 (push = empurrar): pull é que é puxar, não pular. Peça nos comentários o próximo falso amigo; dá ideia pro #5.",
+   "platforms": {
+    "instagram": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#inglesonline",
+      "#dicasdeingles",
+      "#vocabularioingles",
+      "#falsoscognatos"
+     ],
+     "text": "Lunch é almoço (não lanche), support é apoiar (não suportar) e pull é puxar (não pular). Com frase e tradução, direto na tela de bloqueio.\n\nManda pra quem chama o almoço de lunch achando que é lanche.\nSiga pra saber quando o app lança 🚀",
+     "time": "19:00",
+     "views": null
+    },
+    "tiktok": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#inglesfacil",
+      "#dicasdeingles",
+      "#ingles",
+      "#falsoscognatos"
+     ],
+     "text": "Lunch não é lanche, support não é suportar e pull não é pular. Lunch é almoço, support é apoiar e pull é puxar. Três falsos amigos que confundem todo brasileiro.\n\nQual falso amigo você quer no próximo? 👇\nSiga pra saber quando o app lança 🚀",
+     "time": "20:00",
+     "views": null
+    },
+    "youtube": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#ingles",
+      "#shorts"
+     ],
+     "text": "Falsos amigos em inglês #4: lunch, support e pull",
+     "time": "12:00",
+     "views": null
+    }
+   },
+   "title": "Falsos amigos #4: lunch, support, pull",
+   "video": "v30"
   }
  ],
  "videos": {
@@ -1645,6 +1692,18 @@
    "title": "Sem cobrança, sem sequência",
    "id": "v3",
    "src": "videos/v3.mp4"
+  },
+  "v30": {
+   "brief": "Lunch = almoço (não lanche). Support = apoiar (não suportar). Pull = puxar (não pular). Cada palavra com o falso significado riscado, o certo e a frase do app; fecha com o resumo e o cartão final.",
+   "date": "2026-12-08",
+   "duration": "15 s",
+   "file": "v30-falsos-amigos-4.mp4",
+   "hook": "'Lunch' não é lanche.",
+   "order": 30,
+   "status": "pronto",
+   "title": "Falsos amigos #4: lunch, support, pull",
+   "id": "v30",
+   "src": "videos/v30.mp4"
   },
   "v4": {
    "brief": "Um app de inglês totalmente grátis e sem propaganda. Só você, sua tela de bloqueio e 10 palavras por dia.",
@@ -1971,12 +2030,12 @@
   {
    "id": "fila-16",
    "by": "claude",
-   "date": null,
+   "date": "2026-12-08",
    "format": "série",
    "hook": "'Lunch' não é lanche.",
-   "status": "ideia",
+   "status": "feito",
    "title": "Falsos amigos #4: lunch, support, pull",
-   "video": null
+   "video": "v30"
   },
   {
    "id": "fila-17",
