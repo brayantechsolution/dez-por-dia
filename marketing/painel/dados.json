@@ -1,8 +1,8 @@
 {
- "updated": "01/12/2026 18:59",
+ "updated": "02/12/2026 07:26",
  "agent": {
-  "message": "Reel de 01/12 (Falsos amigos #3) postado no Instagram às 19h; views do Instagram atualizadas (30/11: 39).",
-  "when": "1 dez"
+  "message": "Vídeo v31 (Palavras de série #3: mind, owe, forgive) pronto e agendado para 9/12; calendário com 7 dias à frente; nova ideia: Falsos amigos #5.",
+  "when": "2 dez"
  },
  "posts": [
   {
@@ -1414,6 +1414,53 @@
    },
    "title": "Falsos amigos #4: lunch, support, pull",
    "video": "v30"
+  },
+  {
+   "id": "2026-12-09",
+   "date": "2026-12-09",
+   "hook": "Toda briga de série tem essas três palavras.",
+   "note": "Quarta: terceira parte das palavras de série (v17, v25), mesmo formato da 'TV' com legenda. Palavras do app: mind, owe, forgive (mind com a frase do passado: changed my mind). Peça nos comentários a próxima palavra de série; dá ideia pro #4.",
+   "platforms": {
+    "instagram": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#inglesonline",
+      "#dicasdeingles",
+      "#vocabularioingles",
+      "#series"
+     ],
+     "text": "Mind é mente (I changed my mind = mudei de ideia), owe é dever dinheiro e forgive é perdoar. Três palavras de toda briga de série, com frase e tradução direto na tela de bloqueio.\n\nManda pra quem maratona série com você.\nSiga pra saber quando o app lança 🚀",
+     "time": "19:00",
+     "views": null
+    },
+    "tiktok": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#inglesfacil",
+      "#dicasdeingles",
+      "#ingles",
+      "#series"
+     ],
+     "text": "Mind (I changed my mind = mudei de ideia), owe é dever dinheiro (I owe you = eu te devo) e forgive é perdoar (Please forgive me = me perdoe). Toda briga de série tem essas três.\n\nQual palavra de série você quer na parte 4? 👇\nSiga pra saber quando o app lança 🚀",
+     "time": "20:00",
+     "views": null
+    },
+    "youtube": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#ingles",
+      "#shorts"
+     ],
+     "text": "Palavras de série em inglês #3: mind, owe e forgive",
+     "time": "12:00",
+     "views": null
+    }
+   },
+   "title": "Palavras de série #3: mind, owe, forgive",
+   "video": "v31"
   }
  ],
  "videos": {
@@ -1704,6 +1751,18 @@
    "title": "Falsos amigos #4: lunch, support, pull",
    "id": "v30",
    "src": "videos/v30.mp4"
+  },
+  "v31": {
+   "brief": "Terceira parte do v17/v25: a 'TV' (T3 · EP 1 a 3) mostra a fala com legenda em inglês e, embaixo, a palavra e a tradução: mind (I changed my mind at the last minute. / Mudei de ideia no último minuto.), owe (I owe you fifty reais. / Eu te devo cinquenta reais.) e forgive (Please forgive me. I'm sorry. / Por favor, me perdoe. Me desculpa.). Frases do app. Fecha com o resumo das três e o cartão final.",
+   "date": "2026-12-09",
+   "duration": "14 s",
+   "file": "v31-palavras-de-serie-3.mp4",
+   "hook": "Toda briga de série tem essas três palavras.",
+   "order": 31,
+   "status": "pronto",
+   "title": "Palavras de série #3: mind, owe, forgive",
+   "id": "v31",
+   "src": "videos/v31.mp4"
   },
   "v4": {
    "brief": "Um app de inglês totalmente grátis e sem propaganda. Só você, sua tela de bloqueio e 10 palavras por dia.",
@@ -2040,12 +2099,12 @@
   {
    "id": "fila-17",
    "by": "claude",
-   "date": null,
+   "date": "2026-12-09",
    "format": "série",
    "hook": "Toda briga de série tem essas três palavras.",
-   "status": "ideia",
+   "status": "feito",
    "title": "Palavras de série #3: mind, owe, forgive",
-   "video": null
+   "video": "v31"
   },
   {
    "id": "fila-18",
@@ -2074,6 +2133,16 @@
    "hook": "Táxi, ônibus ou metrô: 5 palavras pra se virar.",
    "status": "ideia",
    "title": "Palavras de viagem #3: transporte"
+  },
+  {
+   "id": "fila-21",
+   "by": "claude",
+   "date": null,
+   "format": "série",
+   "hook": "Vocês pediram, e esses também enganam.",
+   "status": "ideia",
+   "title": "Falsos amigos #5: os pedidos dos comentários",
+   "video": null
   }
  ],
  "setup": {
