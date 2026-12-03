@@ -1,8 +1,8 @@
 {
- "updated": "02/12/2026 19:02",
+ "updated": "03/12/2026 07:27",
  "agent": {
-  "message": "Reel do dia (v24, POV umbrella) postado no Instagram às 18h56; views do Instagram atualizadas.",
-  "when": "2 dez"
+  "message": "Vídeo v32 (Quiz relâmpago #2: avisos do aeroporto, 21 s) pronto e agendado para 10/12; calendário com 7 dias à frente e 1 ideia nova na fila.",
+  "when": "3 dez"
  },
  "posts": [
   {
@@ -1461,6 +1461,53 @@
    },
    "title": "Palavras de série #3: mind, owe, forgive",
    "video": "v31"
+  },
+  {
+   "id": "2026-12-10",
+   "date": "2026-12-10",
+   "hook": "O aviso do aeroporto em inglês. Você entende em 3 segundos?",
+   "note": "Quinta: segunda parte do quiz relâmpago (v27), agora com avisos de aeroporto. Frases do app: gate, delay, boarding pass e cancel (pegadinha: atrasar é delay). Pergunte nos comentários quantas a pessoa acertou.",
+   "platforms": {
+    "instagram": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#inglesonline",
+      "#dicasdeingles",
+      "#vocabularioingles",
+      "#viagem"
+     ],
+     "text": "Quiz relâmpago no aeroporto: 3 segundos pra entender cada aviso. Gate é portão de embarque, delay é atraso e boarding pass é cartão de embarque. Quantas você acertou?\n\nManda pra quem vai viajar pra fora.\nSiga pra saber quando o app lança 🚀",
+     "time": "19:00",
+     "views": null
+    },
+    "tiktok": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#inglesfacil",
+      "#dicasdeingles",
+      "#ingles",
+      "#viagem"
+     ],
+     "text": "Quatro avisos de aeroporto em inglês, 3 segundos cada: Our flight leaves from gate twelve, There is a two-hour delay, Please show your boarding pass e They canceled the flight. Todas tiradas do app, com tradução na tela de bloqueio.\n\nQuantas você entendeu de primeira? 👇\nSiga pra saber quando o app lança 🚀",
+     "time": "20:00",
+     "views": null
+    },
+    "youtube": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#ingles",
+      "#shorts"
+     ],
+     "text": "Você entende esses avisos de aeroporto em inglês em 3 segundos?",
+     "time": "12:00",
+     "views": null
+    }
+   },
+   "title": "Quiz relâmpago #2: avisos do aeroporto",
+   "video": "v32"
   }
  ],
  "videos": {
@@ -1763,6 +1810,18 @@
    "title": "Palavras de série #3: mind, owe, forgive",
    "id": "v31",
    "src": "videos/v31.mp4"
+  },
+  "v32": {
+   "brief": "Mesmo formato do v27: quatro avisos de aeroporto com frases do app, contagem de 3 segundos num anel e duas opções de tradução (uma pegadinha): Our flight leaves from gate twelve (não é meio-dia), There is a two-hour delay on our flight (não é 'dura duas horas'), Please show your boarding pass and passport e They canceled the flight because of the weather (atrasar é delay). Fecha com o resumo das quatro palavras, 'Quantas você entendeu? Comenta' e o cartão final.",
+   "date": "2026-12-10",
+   "duration": "21 s",
+   "file": "v32-quiz-aeroporto.mp4",
+   "hook": "O aviso do aeroporto em inglês. Você entende em 3 segundos?",
+   "order": 32,
+   "status": "pronto",
+   "title": "Quiz relâmpago #2: avisos do aeroporto",
+   "id": "v32",
+   "src": "videos/v32.mp4"
   },
   "v4": {
    "brief": "Um app de inglês totalmente grátis e sem propaganda. Só você, sua tela de bloqueio e 10 palavras por dia.",
@@ -2109,12 +2168,12 @@
   {
    "id": "fila-18",
    "by": "claude",
-   "date": null,
+   "date": "2026-12-10",
    "format": "quiz",
    "hook": "O aviso do aeroporto em inglês. Você entende em 3 segundos?",
-   "status": "ideia",
+   "status": "feito",
    "title": "Quiz relâmpago #2: avisos do aeroporto",
-   "video": null
+   "video": "v32"
   },
   {
    "id": "fila-19",
@@ -2142,6 +2201,16 @@
    "hook": "Vocês pediram, e esses também enganam.",
    "status": "ideia",
    "title": "Falsos amigos #5: os pedidos dos comentários",
+   "video": null
+  },
+  {
+   "id": "fila-22",
+   "by": "claude",
+   "date": null,
+   "format": "quiz",
+   "hook": "Bought, thought, brought: qual é qual?",
+   "status": "ideia",
+   "title": "Quiz do passado #2: buy, think, bring",
    "video": null
   }
  ],
