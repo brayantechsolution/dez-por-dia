@@ -1,8 +1,8 @@
 {
- "updated": "03/12/2026 18:58",
+ "updated": "04/12/2026 07:26",
  "agent": {
-  "message": "Reel do dia (v25, palavras de série #2) postado no Instagram às 18h55; views do Instagram atualizadas às 19h.",
-  "when": "3 dez"
+  "message": "Vídeo v33 (Uma letra muda tudo #2: quit, rice, tip) pronto e agendado para 11/12; calendário com 7 dias à frente e uma ideia nova na fila.",
+  "when": "4 dez"
  },
  "posts": [
   {
@@ -1508,6 +1508,53 @@
    },
    "title": "Quiz relâmpago #2: avisos do aeroporto",
    "video": "v32"
+  },
+  {
+   "id": "2026-12-11",
+   "date": "2026-12-11",
+   "hook": "'Quit' é pedir demissão. 'Quiet' é quieto.",
+   "note": "Sexta: segunda parte do v16 (uma letra muda tudo), mesmo formato. Duplas do app: quit → quiet, rice → price, tip → trip. 'Desert' não está nas 1.300 palavras, então a dupla dessert/desert da ideia foi trocada. Peça nos comentários outras duplas que confundem.",
+   "platforms": {
+    "instagram": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#inglesonline",
+      "#dicasdeingles",
+      "#vocabularioingles",
+      "#vocabulario"
+     ],
+     "text": "Uma letra muda tudo, parte 2: quit (pedir demissão) vira quiet (quieto), rice (arroz) vira price (preço) e tip (gorjeta) vira trip (viagem). Frase e tradução direto na tela de bloqueio.\n\nManda pra quem sempre troca uma letra no inglês.\nSiga pra saber quando o app lança 🚀",
+     "time": "19:00",
+     "views": null
+    },
+    "tiktok": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#inglesfacil",
+      "#dicasdeingles",
+      "#ingles",
+      "#vocabulario"
+     ],
+     "text": "Quit é pedir demissão, quiet é quieto. Rice é arroz, price é preço. Tip é gorjeta, trip é viagem. Uma letra a mais e a palavra muda de sentido, todas tiradas do app com frase e tradução.\n\nQual dupla você já confundiu? 👇\nSiga pra saber quando o app lança 🚀",
+     "time": "20:00",
+     "views": null
+    },
+    "youtube": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#ingles",
+      "#shorts"
+     ],
+     "text": "Uma letra muda tudo em inglês: quit x quiet, rice x price, tip x trip",
+     "time": "12:00",
+     "views": null
+    }
+   },
+   "title": "Uma letra muda tudo #2: quit, rice, tip",
+   "video": "v33"
   }
  ],
  "videos": {
@@ -1822,6 +1869,18 @@
    "title": "Quiz relâmpago #2: avisos do aeroporto",
    "id": "v32",
    "src": "videos/v32.mp4"
+  },
+  "v33": {
+   "brief": "Mesmo formato do v16: três duplas do app em que uma letra a mais muda a palavra — quit (pedir demissão) → quiet (Please be quiet. The baby is sleeping.), rice (arroz) → price (What's the price of this one?) e tip (gorjeta) → trip (How was your trip?). A letra nova aparece destacada em verde-limão. Fecha com o resumo das três duplas e o cartão final.",
+   "date": "2026-12-11",
+   "duration": "15 s",
+   "file": "v33-uma-letra-2.mp4",
+   "hook": "'Quit' é pedir demissão. 'Quiet' é quieto.",
+   "order": 33,
+   "status": "pronto",
+   "title": "Uma letra muda tudo #2: quit, rice, tip",
+   "id": "v33",
+   "src": "videos/v33.mp4"
   },
   "v4": {
    "brief": "Um app de inglês totalmente grátis e sem propaganda. Só você, sua tela de bloqueio e 10 palavras por dia.",
@@ -2178,12 +2237,12 @@
   {
    "id": "fila-19",
    "by": "claude",
-   "date": null,
+   "date": "2026-12-11",
    "format": "comparação",
-   "hook": "'Dessert' é sobremesa. 'Desert' é deserto.",
-   "status": "ideia",
-   "title": "Uma letra muda tudo #2: dessert x desert",
-   "video": null
+   "hook": "'Quit' é pedir demissão. 'Quiet' é quieto.",
+   "status": "feito",
+   "title": "Uma letra muda tudo #2: quit, rice, tip",
+   "video": "v33"
   },
   {
    "id": "fila-20",
@@ -2211,6 +2270,16 @@
    "hook": "Bought, thought, brought: qual é qual?",
    "status": "ideia",
    "title": "Quiz do passado #2: buy, think, bring",
+   "video": null
+  },
+  {
+   "id": "fila-23",
+   "by": "claude",
+   "date": null,
+   "format": "comparação",
+   "hook": "Rain é chuva. Train é trem. E word vira world.",
+   "status": "ideia",
+   "title": "Uma letra muda tudo #3: rain x train, word x world, son x song",
    "video": null
   }
  ],
