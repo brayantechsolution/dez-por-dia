@@ -1,8 +1,8 @@
 {
- "updated": "04/12/2026 18:58",
+ "updated": "05/12/2026 07:27",
  "agent": {
-  "message": "Reel do dia (v26, Inglês do trabalho #2) postado no Instagram às 19h.",
-  "when": "4 dez"
+  "message": "Vídeo v34 (Palavras de viagem #3: transporte) pronto e agendado para sáb 12/12; calendário com 7 dias à frente.",
+  "when": "5 dez"
  },
  "posts": [
   {
@@ -1555,6 +1555,53 @@
    },
    "title": "Uma letra muda tudo #2: quit, rice, tip",
    "video": "v33"
+  },
+  {
+   "id": "2026-12-12",
+   "date": "2026-12-12",
+   "hook": "Táxi, ônibus ou metrô: 5 palavras pra se virar.",
+   "note": "Sábado: parte 3 da série de viagem (v22 e v29), agora no transporte, da estação até o táxi. Palavras do app: station, bus, subway, taxi, stop. Pergunte nos comentários qual situação de viagem a pessoa quer na parte 4.",
+   "platforms": {
+    "instagram": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#inglesonline",
+      "#dicasdeingles",
+      "#vocabularioingles",
+      "#inglesparaviagem"
+     ],
+     "text": "Da estação até o táxi, em 5 palavras: station (estação), bus (ônibus), subway (metrô), taxi (táxi) e stop (Stop here, please = pare aqui, por favor). Com frase e tradução, direto na tela de bloqueio.\n\nManda pra quem vai andar de metrô na próxima viagem.\nSiga pra saber quando o app lança 🚀",
+     "time": "11:00",
+     "views": null
+    },
+    "tiktok": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#inglesfacil",
+      "#dicasdeingles",
+      "#ingles",
+      "#inglesparaviagem"
+     ],
+     "text": "Táxi, ônibus ou metrô: 5 palavras pra se virar lá fora. Station (estação), bus (ônibus), subway (metrô), taxi (táxi) e stop (Stop here, please = pare aqui, por favor). Cada uma aparece na tela de bloqueio com frase e tradução.\n\nQual dessas você ainda não sabia? 👇\nSiga pra saber quando o app lança 🚀",
+     "time": "18:00",
+     "views": null
+    },
+    "youtube": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#ingles",
+      "#shorts"
+     ],
+     "text": "5 palavras em inglês para andar de ônibus, metrô e táxi",
+     "time": "11:00",
+     "views": null
+    }
+   },
+   "title": "Palavras de viagem #3: transporte",
+   "video": "v34"
   }
  ],
  "videos": {
@@ -1881,6 +1928,18 @@
    "title": "Uma letra muda tudo #2: quit, rice, tip",
    "id": "v33",
    "src": "videos/v33.mp4"
+  },
+  "v34": {
+   "brief": "Mesmo formato do v29: o celular com a tela de bloqueio do app e um cartão de etapa do trajeto acima. Cinco palavras do app, da manhã à noite: station (Where is the train station?), bus (The bus is late again.), subway (The subway is faster than the bus.), taxi (Let's take a taxi to the airport.) e stop (Stop here, please.). Fecha com o resumo das cinco, 'Quantas você já sabia?' e o cartão final.",
+   "date": "2026-12-12",
+   "duration": "18 s",
+   "file": "v34-palavras-de-viagem-3.mp4",
+   "hook": "Táxi, ônibus ou metrô: 5 palavras pra se virar.",
+   "order": 34,
+   "status": "pronto",
+   "title": "Palavras de viagem #3: transporte",
+   "id": "v34",
+   "src": "videos/v34.mp4"
   },
   "v4": {
    "brief": "Um app de inglês totalmente grátis e sem propaganda. Só você, sua tela de bloqueio e 10 palavras por dia.",
@@ -2247,10 +2306,12 @@
   {
    "id": "fila-20",
    "by": "claude",
+   "date": "2026-12-12",
    "format": "lista",
    "hook": "Táxi, ônibus ou metrô: 5 palavras pra se virar.",
-   "status": "ideia",
-   "title": "Palavras de viagem #3: transporte"
+   "status": "feito",
+   "title": "Palavras de viagem #3: transporte",
+   "video": "v34"
   },
   {
    "id": "fila-21",
@@ -2280,6 +2341,16 @@
    "hook": "Rain é chuva. Train é trem. E word vira world.",
    "status": "ideia",
    "title": "Uma letra muda tudo #3: rain x train, word x world, son x song",
+   "video": null
+  },
+  {
+   "id": "fila-24",
+   "by": "claude",
+   "date": null,
+   "format": "lista",
+   "hook": "Perdido na rua lá fora? Essas 5 te salvam.",
+   "status": "ideia",
+   "title": "Palavras de viagem #4: pedindo informação",
    "video": null
   }
  ],
