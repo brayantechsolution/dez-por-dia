@@ -1,7 +1,7 @@
 {
- "updated": "05/12/2026 10:58",
+ "updated": "05/12/2026 18:58",
  "agent": {
-  "message": "Reel do dia (Quiz relâmpago, v27) postado no Instagram às 11h; views do Instagram atualizadas (TikTok e YouTube sem vídeos novos).",
+  "message": "Reel de 05/12 já postado às 11h; views do Instagram atualizadas às 19h (TikTok sem vídeos; YouTube com cota da API esgotada).",
   "when": "5 dez"
  },
  "posts": [
@@ -1244,7 +1244,7 @@
      ],
      "text": "Quiz relâmpago: 3 segundos pra entender cada frase. Keep the change é \"pode ficar com o troco\" e borrow é pegar emprestado (emprestar é lend). Quantas você acertou?\n\nManda pra quem acha que já sabe inglês.\nSiga pra saber quando o app lança 🚀",
      "time": "11:00",
-     "views": 0
+     "views": 12
     },
     "tiktok": {
      "status": "pendente",
