@@ -1,8 +1,8 @@
 {
- "updated": "05/12/2026 18:58",
+ "updated": "06/12/2026 07:26",
  "agent": {
-  "message": "Reel de 05/12 já postado às 11h; views do Instagram atualizadas às 19h (TikTok sem vídeos; YouTube com cota da API esgotada).",
-  "when": "5 dez"
+  "message": "v35 (Quiz do passado #2: buy, think, bring) pronto e agendado para 13/12; calendário com 7 dias à frente e 1 ideia nova na fila.",
+  "when": "6 dez"
  },
  "posts": [
   {
@@ -1602,6 +1602,53 @@
    },
    "title": "Palavras de viagem #3: transporte",
    "video": "v34"
+  },
+  {
+   "id": "2026-12-13",
+   "date": "2026-12-13",
+   "hook": "Bought, thought, brought: qual é qual?",
+   "note": "Domingo: parte 2 do quiz do passado (v28), mesmo formato. Bought e brought se parecem, então cada um é a opção errada do outro; em think, a errada é 'thinked'. Frases no passado do app. As ideias 'Responder comentário' e 'Falsos amigos #5: os pedidos dos comentários' ficaram na fila porque precisam de comentários reais. Pergunte quantas a pessoa acertou.",
+   "platforms": {
+    "instagram": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#inglesonline",
+      "#dicasdeingles",
+      "#vocabularioingles",
+      "#quiz"
+     ],
+     "text": "Quiz do passado, parte 2: buy vira bought (comprei), think vira thought (achei) e bring vira brought (trouxe). Bought e brought confundem muita gente! No 10 por Dia, as palavras voltam no passado na tela de bloqueio pra fixar.\n\nManda pra quem sempre troca bought e brought.\nSiga pra saber quando o app lança 🚀",
+     "time": "11:00",
+     "views": null
+    },
+    "tiktok": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#inglesfacil",
+      "#dicasdeingles",
+      "#ingles",
+      "#quiz"
+     ],
+     "text": "Bought, thought, brought: qual é qual? Buy vira bought (comprei), think vira thought (achei) e bring vira brought (trouxe). Nada de buyed, thinked nem bringed! No app, as palavras voltam no passado na tela de bloqueio.\n\nQuantas você acertou de primeira? 👇\nSiga pra saber quando o app lança 🚀",
+     "time": "18:00",
+     "views": null
+    },
+    "youtube": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#ingles",
+      "#shorts"
+     ],
+     "text": "Bought, thought ou brought? O passado de buy, think e bring em inglês",
+     "time": "11:00",
+     "views": null
+    }
+   },
+   "title": "Quiz do passado #2: buy, think, bring",
+   "video": "v35"
   }
  ],
  "videos": {
@@ -1940,6 +1987,18 @@
    "title": "Palavras de viagem #3: transporte",
    "id": "v34",
    "src": "videos/v34.mp4"
+  },
+  "v35": {
+   "brief": "Mesmo formato do v28: três verbos irregulares do app, contagem de 3 segundos num anel e duas opções. buy → bought (errada: brought), think → thought (errada: thinked), bring → brought (errada: bought). Cada resposta mostra a frase no passado do app: I bought a gift for my mother / I thought you were at work / He brought a cake to the office. Depois, a tela de bloqueio na rodada 'Revisão no passado' (bring · brought), o resumo dos três, 'Quantas você acertou? Comenta' e o cartão final.",
+   "date": "2026-12-13",
+   "duration": "22 s",
+   "file": "v35-quiz-do-passado-2.mp4",
+   "hook": "Bought, thought, brought: qual é qual?",
+   "order": 35,
+   "status": "pronto",
+   "title": "Quiz do passado #2: buy, think, bring",
+   "id": "v35",
+   "src": "videos/v35.mp4"
   },
   "v4": {
    "brief": "Um app de inglês totalmente grátis e sem propaganda. Só você, sua tela de bloqueio e 10 palavras por dia.",
@@ -2326,12 +2385,12 @@
   {
    "id": "fila-22",
    "by": "claude",
-   "date": null,
+   "date": "2026-12-13",
    "format": "quiz",
    "hook": "Bought, thought, brought: qual é qual?",
-   "status": "ideia",
+   "status": "feito",
    "title": "Quiz do passado #2: buy, think, bring",
-   "video": null
+   "video": "v35"
   },
   {
    "id": "fila-23",
@@ -2351,6 +2410,16 @@
    "hook": "Perdido na rua lá fora? Essas 5 te salvam.",
    "status": "ideia",
    "title": "Palavras de viagem #4: pedindo informação",
+   "video": null
+  },
+  {
+   "id": "fila-25",
+   "by": "claude",
+   "date": null,
+   "format": "lista",
+   "hook": "Vai pra call em inglês? Essas 5 te salvam.",
+   "status": "ideia",
+   "title": "Inglês do trabalho #3: e-mail e reunião online",
    "video": null
   }
  ],
