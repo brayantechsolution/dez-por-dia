@@ -1,7 +1,7 @@
 {
- "updated": "07/12/2026 10:58",
+ "updated": "07/12/2026 18:54",
  "agent": {
-  "message": "Views atualizadas (Reel de 06/12 com 16); Reel de hoje (v29) segue pendente para as 19:00.",
+  "message": "Reel do dia (v29, restaurante) postado no Instagram às 19h.",
   "when": "7 dez"
  },
  "posts": [
@@ -1328,7 +1328,7 @@
    "note": "Segunda: continuação do v22 (viagem), agora no restaurante, da chegada à conta. Palavras do app: reservation, menu, order, dessert, bill. Peça nos comentários qual situação de viagem a pessoa quer na parte 3.",
    "platforms": {
     "instagram": {
-     "status": "pendente",
+     "status": "postado",
      "tags": [
       "#aprenderingles",
       "#inglesonline",
