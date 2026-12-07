@@ -1,8 +1,8 @@
 {
- "updated": "06/12/2026 18:58",
+ "updated": "07/12/2026 07:26",
  "agent": {
-  "message": "Reel de 06/12 já estava postado; views do Instagram atualizadas (TikTok sem dados, YouTube sem cota hoje).",
-  "when": "6 dez"
+  "message": "Vídeo v36 (Uma letra muda tudo #3: rain, word, son) pronto e agendado para 14/12; calendário com 7 dias à frente e 1 ideia nova na fila.",
+  "when": "7 dez"
  },
  "posts": [
   {
@@ -1649,6 +1649,53 @@
    },
    "title": "Quiz do passado #2: buy, think, bring",
    "video": "v35"
+  },
+  {
+   "id": "2026-12-14",
+   "date": "2026-12-14",
+   "hook": "Rain é chuva. Train é trem.",
+   "note": "Segunda: terceira parte do 'uma letra muda tudo' (v16, v33), mesmo formato. Duplas do app: rain → train, word → world, son → song. Peça nos comentários outras duplas que confundem.",
+   "platforms": {
+    "instagram": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#inglesonline",
+      "#dicasdeingles",
+      "#vocabularioingles",
+      "#vocabulario"
+     ],
+     "text": "Uma letra muda tudo, parte 3: rain (chuva) vira train (trem), word (palavra) vira world (mundo) e son (filho) vira song (música). Frase e tradução direto na tela de bloqueio.\n\nManda pra quem confunde word e world.\nSiga pra saber quando o app lança 🚀",
+     "time": "19:00",
+     "views": null
+    },
+    "tiktok": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#inglesfacil",
+      "#dicasdeingles",
+      "#ingles",
+      "#vocabulario"
+     ],
+     "text": "Rain é chuva, train é trem. Word é palavra, world é mundo. Son é filho, song é música. Uma letra a mais e muda tudo, todas tiradas do app com frase e tradução.\n\nQual dessas você já trocou? 👇\nSiga pra saber quando o app lança 🚀",
+     "time": "20:00",
+     "views": null
+    },
+    "youtube": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#ingles",
+      "#shorts"
+     ],
+     "text": "Uma letra muda tudo em inglês: rain x train, word x world, son x song",
+     "time": "12:00",
+     "views": null
+    }
+   },
+   "title": "Uma letra muda tudo #3: rain, word, son",
+   "video": "v36"
   }
  ],
  "videos": {
@@ -1999,6 +2046,18 @@
    "title": "Quiz do passado #2: buy, think, bring",
    "id": "v35",
    "src": "videos/v35.mp4"
+  },
+  "v36": {
+   "brief": "Mesmo formato do v33: três duplas do app em que uma letra a mais muda a palavra — rain (chuva) → train (The train leaves in ten minutes.), word (palavra) → world (I want to travel around the world.) e son (filho) → song (I love this song!). A letra nova aparece destacada em verde-limão. Fecha com o resumo das três duplas e o cartão final.",
+   "date": "2026-12-14",
+   "duration": "15 s",
+   "file": "v36-uma-letra-3.mp4",
+   "hook": "Rain é chuva. Train é trem.",
+   "order": 36,
+   "status": "pronto",
+   "title": "Uma letra muda tudo #3: rain, word, son",
+   "id": "v36",
+   "src": "videos/v36.mp4"
   },
   "v4": {
    "brief": "Um app de inglês totalmente grátis e sem propaganda. Só você, sua tela de bloqueio e 10 palavras por dia.",
@@ -2395,12 +2454,12 @@
   {
    "id": "fila-23",
    "by": "claude",
-   "date": null,
+   "date": "2026-12-14",
    "format": "comparação",
    "hook": "Rain é chuva. Train é trem. E word vira world.",
-   "status": "ideia",
+   "status": "feito",
    "title": "Uma letra muda tudo #3: rain x train, word x world, son x song",
-   "video": null
+   "video": "v36"
   },
   {
    "id": "fila-24",
@@ -2420,6 +2479,16 @@
    "hook": "Vai pra call em inglês? Essas 5 te salvam.",
    "status": "ideia",
    "title": "Inglês do trabalho #3: e-mail e reunião online",
+   "video": null
+  },
+  {
+   "id": "fila-26",
+   "by": "claude",
+   "date": null,
+   "format": "lista",
+   "hook": "Dor de cabeça na viagem? Saiba pedir na farmácia.",
+   "status": "ideia",
+   "title": "Palavras por tema: na farmácia",
    "video": null
   }
  ],
