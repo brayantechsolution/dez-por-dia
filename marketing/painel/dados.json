@@ -1,8 +1,8 @@
 {
- "updated": "07/12/2026 18:58",
+ "updated": "08/12/2026 07:26",
  "agent": {
-  "message": "Reel do dia (v29, restaurante) postado no Instagram às 19h; views do Instagram atualizadas.",
-  "when": "7 dez"
+  "message": "Vídeo v37 (Inglês do trabalho #3: email, link, hear) pronto e agendado para 15/12; calendário com 7 dias à frente.",
+  "when": "8 dez"
  },
  "posts": [
   {
@@ -1696,6 +1696,53 @@
    },
    "title": "Uma letra muda tudo #3: rain, word, son",
    "video": "v36"
+  },
+  {
+   "id": "2026-12-15",
+   "date": "2026-12-15",
+   "hook": "Vai pra call em inglês? Essas 3 te salvam.",
+   "note": "Terça: terceira parte do inglês do trabalho (v18, v26), mesmo formato das mensagens chegando no celular, agora com cara de reunião on-line. Palavras do app: email, link, hear (Can you hear me?). Peça nos comentários mais frases de call; dá ideia pro #4.",
+   "platforms": {
+    "instagram": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#inglesonline",
+      "#dicasdeingles",
+      "#vocabularioingles",
+      "#inglesparatrabalho"
+     ],
+     "text": "Email é e-mail, link é link e hear é ouvir (Can you hear me? = Você está me ouvindo?). Três palavras pra sobreviver à call em inglês, com frase e tradução direto na tela de bloqueio.\n\nManda pra quem tem reunião em inglês essa semana.\nSiga pra saber quando o app lança 🚀",
+     "time": "19:00",
+     "views": null
+    },
+    "tiktok": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#inglesfacil",
+      "#dicasdeingles",
+      "#ingles",
+      "#inglesparatrabalho"
+     ],
+     "text": "Email é e-mail, link é link mesmo e hear é ouvir: Can you hear me? é o clássico \"tá me ouvindo?\" de toda call. Três palavras do app, com frase e tradução.\n\nQual frase de call em inglês você mais trava? 👇\nSiga pra saber quando o app lança 🚀",
+     "time": "20:00",
+     "views": null
+    },
+    "youtube": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#ingles",
+      "#shorts"
+     ],
+     "text": "Inglês pra reunião on-line: email, link e Can you hear me?",
+     "time": "12:00",
+     "views": null
+    }
+   },
+   "title": "Inglês do trabalho #3: email, link, hear",
+   "video": "v37"
   }
  ],
  "videos": {
@@ -2058,6 +2105,18 @@
    "title": "Uma letra muda tudo #3: rain, word, son",
    "id": "v36",
    "src": "videos/v36.mp4"
+  },
+  "v37": {
+   "brief": "Mesmo formato do v26: mensagens do trabalho chegando acima do celular, cada uma com a palavra do app na tela de bloqueio — email (I'll send you an email tomorrow.), link (I'll send you the link.) e hear, com o passado heard (Can you hear me? = Você está me ouvindo?). Fecha com o resumo das três e o cartão final.",
+   "date": "2026-12-15",
+   "duration": "15 s",
+   "file": "v37-ingles-do-trabalho-3.mp4",
+   "hook": "Vai pra call em inglês? Essas 3 te salvam.",
+   "order": 37,
+   "status": "pronto",
+   "title": "Inglês do trabalho #3: email, link, hear",
+   "id": "v37",
+   "src": "videos/v37.mp4"
   },
   "v4": {
    "brief": "Um app de inglês totalmente grátis e sem propaganda. Só você, sua tela de bloqueio e 10 palavras por dia.",
@@ -2474,12 +2533,12 @@
   {
    "id": "fila-25",
    "by": "claude",
-   "date": null,
+   "date": "2026-12-15",
    "format": "lista",
    "hook": "Vai pra call em inglês? Essas 5 te salvam.",
-   "status": "ideia",
+   "status": "feito",
    "title": "Inglês do trabalho #3: e-mail e reunião online",
-   "video": null
+   "video": "v37"
   },
   {
    "id": "fila-26",
