@@ -1,8 +1,8 @@
 {
- "updated": "08/12/2026 18:58",
+ "updated": "09/12/2026 07:26",
  "agent": {
-  "message": "Reel do dia (Falsos amigos #4: lunch, support, pull) postado no Instagram às 19h; views atualizadas.",
-  "when": "8 dez"
+  "message": "Vídeo v38 (Falsos amigos #5: resume, notice, eventually) pronto e agendado para 16/12; calendário com 7 dias à frente e nova ideia de fim de ano na fila.",
+  "when": "9 dez"
  },
  "posts": [
   {
@@ -1743,6 +1743,53 @@
    },
    "title": "Inglês do trabalho #3: email, link, hear",
    "video": "v37"
+  },
+  {
+   "id": "2026-12-16",
+   "date": "2026-12-16",
+   "hook": "'Resume' não é resumo.",
+   "note": "Quarta: quinta parte da série de falsos amigos (v7, v10, v23, v30), mesmo formato do #4. Palavras do app: resume (currículo), notice (notar) e eventually (com o tempo). A ideia original falava em 'pedidos dos comentários'; o gancho foi trocado porque ainda não há pedidos reais. Peça nos comentários o próximo falso amigo.",
+   "platforms": {
+    "instagram": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#inglesonline",
+      "#dicasdeingles",
+      "#vocabularioingles",
+      "#falsoscognatos"
+     ],
+     "text": "Resume é currículo (não resumo), notice é notar (não notícia) e eventually é com o tempo (não eventualmente). Com frase e tradução, direto na tela de bloqueio.\n\nManda pra quem vai mandar o resume achando que é um resumo.\nSiga pra saber quando o app lança 🚀",
+     "time": "19:00",
+     "views": null
+    },
+    "tiktok": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#inglesfacil",
+      "#dicasdeingles",
+      "#ingles",
+      "#falsoscognatos"
+     ],
+     "text": "Resume não é resumo, notice não é notícia e eventually não é eventualmente. Resume é currículo, notice é notar e eventually é com o tempo. Três falsos amigos que confundem todo brasileiro.\n\nQual desses você já errou? 👇\nSiga pra saber quando o app lança 🚀",
+     "time": "20:00",
+     "views": null
+    },
+    "youtube": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#ingles",
+      "#shorts"
+     ],
+     "text": "Falsos amigos em inglês #5: resume, notice e eventually",
+     "time": "12:00",
+     "views": null
+    }
+   },
+   "title": "Falsos amigos #5: resume, notice, eventually",
+   "video": "v38"
   }
  ],
  "videos": {
@@ -2117,6 +2164,18 @@
    "title": "Inglês do trabalho #3: email, link, hear",
    "id": "v37",
    "src": "videos/v37.mp4"
+  },
+  "v38": {
+   "brief": "Mesmo formato do v30. Resume = currículo (não resumo). Notice = notar (não notícia). Eventually = com o tempo (não eventualmente). Cada palavra com o falso significado riscado, o certo e a frase do app; fecha com o resumo das três e o cartão final.",
+   "date": "2026-12-16",
+   "duration": "15 s",
+   "file": "v38-falsos-amigos-5.mp4",
+   "hook": "'Resume' não é resumo.",
+   "order": 38,
+   "status": "pronto",
+   "title": "Falsos amigos #5: resume, notice, eventually",
+   "id": "v38",
+   "src": "videos/v38.mp4"
   },
   "v4": {
    "brief": "Um app de inglês totalmente grátis e sem propaganda. Só você, sua tela de bloqueio e 10 palavras por dia.",
@@ -2493,12 +2552,12 @@
   {
    "id": "fila-21",
    "by": "claude",
-   "date": null,
+   "date": "2026-12-16",
    "format": "série",
    "hook": "Vocês pediram, e esses também enganam.",
-   "status": "ideia",
+   "status": "feito",
    "title": "Falsos amigos #5: os pedidos dos comentários",
-   "video": null
+   "video": "v38"
   },
   {
    "id": "fila-22",
@@ -2548,6 +2607,16 @@
    "hook": "Dor de cabeça na viagem? Saiba pedir na farmácia.",
    "status": "ideia",
    "title": "Palavras por tema: na farmácia",
+   "video": null
+  },
+  {
+   "id": "fila-27",
+   "by": "claude",
+   "date": null,
+   "format": "lista",
+   "hook": "Fim de ano chegando: 5 palavras pra festa.",
+   "status": "ideia",
+   "title": "Palavras por tema: fim de ano (gift, party, celebrate, holiday, promise)",
    "video": null
   }
  ],
