@@ -1,8 +1,8 @@
 {
- "updated": "09/12/2026 18:58",
+ "updated": "10/12/2026 07:26",
  "agent": {
-  "message": "Reel do dia (v31, Palavras de série #3) postado no Instagram às 19h. Views não atualizadas: o Windsor.ai pausou as leituras (plano grátis permite 1 conta e há 3 ligadas: Instagram, TikTok, YouTube).",
-  "when": "9 dez"
+  "message": "Vídeo v39 (Palavras de viagem #4: pedindo informação — near, straight, left, corner, cross) pronto e agendado para 17/12; calendário com 7 dias à frente e nova ideia na fila (Quiz relâmpago #3: placas de rua).",
+  "when": "10 dez"
  },
  "posts": [
   {
@@ -1790,6 +1790,53 @@
    },
    "title": "Falsos amigos #5: resume, notice, eventually",
    "video": "v38"
+  },
+  {
+   "id": "2026-12-17",
+   "date": "2026-12-17",
+   "hook": "Perdido na rua lá fora? Essas 5 te salvam.",
+   "note": "Quinta: parte 4 da série de viagem (v22, v29, v34), agora pedindo informação na rua, do 'tem um banco perto daqui?' até atravessar a rua. Palavras do app: near, straight, left, corner, cross. Pergunte nos comentários qual palavra a pessoa ainda não sabia.",
+   "platforms": {
+    "instagram": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#inglesonline",
+      "#dicasdeingles",
+      "#vocabularioingles",
+      "#inglesparaviagem"
+     ],
+     "text": "Pra pedir informação na rua em 5 palavras: near (perto), straight (reto), left (esquerda), corner (esquina) e cross (atravessar). Go straight and turn left at the bank = Siga reto e vire à esquerda no banco. Com frase e tradução, direto na tela de bloqueio.\n\nManda pra quem sempre se perde na viagem.\nSiga pra saber quando o app lança 🚀",
+     "time": "19:00",
+     "views": null
+    },
+    "tiktok": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#inglesfacil",
+      "#dicasdeingles",
+      "#ingles",
+      "#inglesparaviagem"
+     ],
+     "text": "Perdido na rua lá fora? Essas 5 te salvam: near (perto), straight (reto), left (esquerda), corner (esquina) e cross (atravessar). Is there a bank near here? = Tem um banco perto daqui? Cada uma aparece na tela de bloqueio com frase e tradução.\n\nQual dessas você ainda não sabia? 👇\nSiga pra saber quando o app lança 🚀",
+     "time": "20:00",
+     "views": null
+    },
+    "youtube": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#ingles",
+      "#shorts"
+     ],
+     "text": "5 palavras em inglês para pedir informação na rua",
+     "time": "12:00",
+     "views": null
+    }
+   },
+   "title": "Palavras de viagem #4: pedindo informação",
+   "video": "v39"
   }
  ],
  "videos": {
@@ -2176,6 +2223,18 @@
    "title": "Falsos amigos #5: resume, notice, eventually",
    "id": "v38",
    "src": "videos/v38.mp4"
+  },
+  "v39": {
+   "brief": "Mesmo formato do v34: o celular com a tela de bloqueio do app e um cartão de etapa do caminho acima. Cinco palavras do app, pedindo informação na rua: near (Is there a bank near here?), straight (Go straight and turn left at the bank.), left (The bathroom is on the left.), corner (The pharmacy is on the corner.) e cross, com o passado crossed (Look both ways before you cross the street.). Fecha com o resumo das cinco, 'Quantas você já sabia?' e o cartão final.",
+   "date": "2026-12-17",
+   "duration": "18 s",
+   "file": "v39-palavras-de-viagem-4.mp4",
+   "hook": "Perdido na rua lá fora? Essas 5 te salvam.",
+   "order": 39,
+   "status": "pronto",
+   "title": "Palavras de viagem #4: pedindo informação",
+   "id": "v39",
+   "src": "videos/v39.mp4"
   },
   "v4": {
    "brief": "Um app de inglês totalmente grátis e sem propaganda. Só você, sua tela de bloqueio e 10 palavras por dia.",
@@ -2582,12 +2641,12 @@
   {
    "id": "fila-24",
    "by": "claude",
-   "date": null,
+   "date": "2026-12-17",
    "format": "lista",
    "hook": "Perdido na rua lá fora? Essas 5 te salvam.",
-   "status": "ideia",
+   "status": "feito",
    "title": "Palavras de viagem #4: pedindo informação",
-   "video": null
+   "video": "v39"
   },
   {
    "id": "fila-25",
@@ -2617,6 +2676,16 @@
    "hook": "Fim de ano chegando: 5 palavras pra festa.",
    "status": "ideia",
    "title": "Palavras por tema: fim de ano (gift, party, celebrate, holiday, promise)",
+   "video": null
+  },
+  {
+   "id": "fila-28",
+   "by": "claude",
+   "date": null,
+   "format": "quiz",
+   "hook": "Você entende essas placas em inglês em 3 segundos?",
+   "status": "ideia",
+   "title": "Quiz relâmpago #3: placas de rua",
    "video": null
   }
  ],
