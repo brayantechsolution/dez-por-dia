@@ -1,8 +1,8 @@
 {
- "updated": "10/12/2026 18:55",
+ "updated": "11/12/2026 07:26",
  "agent": {
-  "message": "Reel do dia (v32, Quiz relâmpago #2: avisos do aeroporto) postado no Instagram às 18h53.",
-  "when": "10 dez"
+  "message": "Vídeo v40 (Palavras de fim de ano: holiday, gift, party, celebrate, promise) pronto e agendado para 18/12; calendário com 7 dias à frente e nova ideia de Ano Novo na fila.",
+  "when": "11 dez"
  },
  "posts": [
   {
@@ -1837,6 +1837,53 @@
    },
    "title": "Palavras de viagem #4: pedindo informação",
    "video": "v39"
+  },
+  {
+   "id": "2026-12-18",
+   "date": "2026-12-18",
+   "hook": "Fim de ano chegando: 5 palavras pra festa.",
+   "note": "Sexta antes do Natal: mesmo formato da série de viagem (celular + cartão de etapa), agora com as palavras das festas, do feriado até a promessa. Palavras do app: holiday, gift, party, celebrate, promise. Pergunte nos comentários qual palavra a pessoa vai usar nas festas.",
+   "platforms": {
+    "instagram": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#inglesonline",
+      "#dicasdeingles",
+      "#vocabularioingles",
+      "#fimdeano"
+     ],
+     "text": "5 palavras em inglês pro fim de ano: holiday (feriado), gift (presente), party (festa), celebrate (comemorar) e promise (prometer). This gift is for your mother = Este presente é para sua mãe. Com frase e tradução, direto na tela de bloqueio.\n\nManda pra quem vai passar as festas aprendendo inglês.\nSiga pra saber quando o app lança 🚀",
+     "time": "19:00",
+     "views": null
+    },
+    "tiktok": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#inglesfacil",
+      "#dicasdeingles",
+      "#ingles",
+      "#fimdeano"
+     ],
+     "text": "Fim de ano chegando: 5 palavras pra festa. Holiday (feriado), gift (presente), party (festa), celebrate (comemorar) e promise (prometer). Let's celebrate your new job! = Vamos comemorar seu emprego novo! Cada uma aparece na tela de bloqueio com frase e tradução.\n\nQual dessas você vai usar nas festas? 👇\nSiga pra saber quando o app lança 🚀",
+     "time": "20:00",
+     "views": null
+    },
+    "youtube": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#ingles",
+      "#shorts"
+     ],
+     "text": "5 palavras em inglês para as festas de fim de ano",
+     "time": "12:00",
+     "views": null
+    }
+   },
+   "title": "Palavras de fim de ano",
+   "video": "v40"
   }
  ],
  "videos": {
@@ -2247,6 +2294,18 @@
    "title": "Grátis e sem propaganda",
    "id": "v4",
    "src": "videos/v4.mp4"
+  },
+  "v40": {
+   "brief": "Mesmo formato do v39: o celular com a tela de bloqueio do app e um cartão de etapa acima. Cinco palavras do app para as festas: holiday (Monday is a holiday, so the bank is closed.), gift (This gift is for your mother.), party (Are you coming to my party on Saturday?), celebrate, com o passado celebrated (Let's celebrate your new job!) e promise, com o passado promised (I promise I'll call you tomorrow.). Fecha com o resumo das cinco, 'Quantas você já sabia?' e o cartão final.",
+   "date": "2026-12-18",
+   "duration": "18 s",
+   "file": "v40-palavras-de-fim-de-ano.mp4",
+   "hook": "Fim de ano chegando: 5 palavras pra festa.",
+   "order": 40,
+   "status": "pronto",
+   "title": "Palavras de fim de ano",
+   "id": "v40",
+   "src": "videos/v40.mp4"
   },
   "v5": {
    "brief": "A Ana acorda, olha o celular e já tem uma palavra nova. No almoço, outra. No café, a revisão. Em 130 dias, 1.300 palavras.",
@@ -2671,12 +2730,12 @@
   {
    "id": "fila-27",
    "by": "claude",
-   "date": null,
+   "date": "2026-12-18",
    "format": "lista",
    "hook": "Fim de ano chegando: 5 palavras pra festa.",
-   "status": "ideia",
+   "status": "feito",
    "title": "Palavras por tema: fim de ano (gift, party, celebrate, holiday, promise)",
-   "video": null
+   "video": "v40"
   },
   {
    "id": "fila-28",
@@ -2686,6 +2745,16 @@
    "hook": "Você entende essas placas em inglês em 3 segundos?",
    "status": "ideia",
    "title": "Quiz relâmpago #3: placas de rua",
+   "video": null
+  },
+  {
+   "id": "fila-29",
+   "by": "claude",
+   "date": null,
+   "format": "lista",
+   "hook": "Ano novo, inglês novo: 5 palavras pra virada.",
+   "status": "ideia",
+   "title": "Palavras por tema: Ano Novo (year, new, family, dinner, vacation)",
    "video": null
   }
  ],
