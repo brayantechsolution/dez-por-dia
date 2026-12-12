@@ -1,8 +1,8 @@
 {
- "updated": "11/12/2026 18:58",
+ "updated": "12/12/2026 07:25",
  "agent": {
-  "message": "Reel do dia (v33, Uma letra muda tudo #2: quit, rice, tip) postado no Instagram às 19h. Views ainda sem atualizar: o plano grátis do Windsor.ai pausa as leituras com 3 contas ligadas (limite 1).",
-  "when": "11 dez"
+  "message": "Vídeo v41 (Palavras por tema: na farmácia — pharmacy, headache, throat, medicine, prescription) pronto e agendado para sáb, 19/12; calendário com 7 dias à frente.",
+  "when": "12 dez"
  },
  "posts": [
   {
@@ -1884,6 +1884,53 @@
    },
    "title": "Palavras de fim de ano",
    "video": "v40"
+  },
+  {
+   "id": "2026-12-19",
+   "date": "2026-12-19",
+   "hook": "Dor de cabeça na viagem? 5 palavras pra farmácia.",
+   "note": "Sábado: mesmo formato da série de viagem (celular + cartão de etapa), agora numa farmácia lá fora, da porta até a receita. Palavras do app: pharmacy, headache, throat, medicine, prescription. A ideia 'Responder comentário' continua na fila porque precisa de um comentário real. Pergunte nos comentários quantas a pessoa já sabia.",
+   "platforms": {
+    "instagram": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#inglesonline",
+      "#dicasdeingles",
+      "#vocabularioingles",
+      "#viagem"
+     ],
+     "text": "5 palavras em inglês pra farmácia: pharmacy (farmácia), headache (dor de cabeça), throat (garganta), medicine (remédio) e prescription (receita). Is there a pharmacy open now? = Tem alguma farmácia aberta agora? Com frase e tradução, direto na tela de bloqueio.\n\nManda pra quem vai viajar pra fora nas férias.\nSiga pra saber quando o app lança 🚀",
+     "time": "11:00",
+     "views": null
+    },
+    "tiktok": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#inglesfacil",
+      "#dicasdeingles",
+      "#ingles",
+      "#viagem"
+     ],
+     "text": "Dor de cabeça na viagem? 5 palavras pra farmácia: pharmacy (farmácia), headache (dor de cabeça), throat (garganta), medicine (remédio) e prescription (receita). I have a sore throat and a fever = Estou com dor de garganta e febre. Cada uma aparece na tela de bloqueio com frase e tradução.\n\nQuantas você já sabia? 👇\nSiga pra saber quando o app lança 🚀",
+     "time": "18:00",
+     "views": null
+    },
+    "youtube": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#ingles",
+      "#shorts"
+     ],
+     "text": "5 palavras em inglês para usar na farmácia",
+     "time": "11:00",
+     "views": null
+    }
+   },
+   "title": "Palavras por tema: na farmácia",
+   "video": "v41"
   }
  ],
  "videos": {
@@ -2307,6 +2354,18 @@
    "id": "v40",
    "src": "videos/v40.mp4"
   },
+  "v41": {
+   "brief": "Mesmo formato do v39: o celular com a tela de bloqueio do app e um cartão de etapa acima. Cinco palavras do app na farmácia: pharmacy (Is there a pharmacy open now?), headache (I have a terrible headache today.), throat (I have a sore throat and a fever.), medicine (Take this medicine after lunch.) e prescription (You need a prescription for this medicine.). Fecha com o resumo das cinco, 'Quantas você já sabia?' e o cartão final.",
+   "date": "2026-12-19",
+   "duration": "18 s",
+   "file": "v41-palavras-na-farmacia.mp4",
+   "hook": "Dor de cabeça na viagem? 5 palavras pra farmácia.",
+   "order": 41,
+   "status": "pronto",
+   "title": "Palavras por tema: na farmácia",
+   "id": "v41",
+   "src": "videos/v41.mp4"
+  },
   "v5": {
    "brief": "A Ana acorda, olha o celular e já tem uma palavra nova. No almoço, outra. No café, a revisão. Em 130 dias, 1.300 palavras.",
    "date": "2026-11-13",
@@ -2720,12 +2779,12 @@
   {
    "id": "fila-26",
    "by": "claude",
-   "date": null,
+   "date": "2026-12-19",
    "format": "lista",
    "hook": "Dor de cabeça na viagem? Saiba pedir na farmácia.",
-   "status": "ideia",
+   "status": "feito",
    "title": "Palavras por tema: na farmácia",
-   "video": null
+   "video": "v41"
   },
   {
    "id": "fila-27",
