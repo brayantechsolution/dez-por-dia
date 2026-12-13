@@ -1,8 +1,8 @@
 {
- "updated": "12/12/2026 10:58",
+ "updated": "13/12/2026 07:26",
  "agent": {
-  "message": "Reel do dia (v34, Palavras de viagem #3: transporte) postado no Instagram às 11h. Views não atualizadas: leituras do Windsor.ai seguem pausadas (plano grátis permite 1 conta, há 3 ligadas).",
-  "when": "12 dez"
+  "message": "Vídeo v42 (Quiz relâmpago #3: placas de rua — pull, wet floor, sale, turn left) pronto e agendado para 20/12; calendário com 7 dias à frente e nova ideia na fila (Quiz do passado #3).",
+  "when": "13 dez"
  },
  "posts": [
   {
@@ -1931,6 +1931,53 @@
    },
    "title": "Palavras por tema: na farmácia",
    "video": "v41"
+  },
+  {
+   "id": "2026-12-20",
+   "date": "2026-12-20",
+   "hook": "Você entende essas placas em inglês em 3 segundos?",
+   "note": "Domingo: terceira parte do quiz relâmpago (v27, v32), mesmo formato, agora com placas. Frases do app: pull (pegadinha: push parece 'puxe'), wet floor, on sale (não é 'saída') e turn left (left é esquerda). Pergunte nos comentários quantas a pessoa acertou.",
+   "platforms": {
+    "instagram": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#inglesonline",
+      "#dicasdeingles",
+      "#vocabularioingles",
+      "#quiz"
+     ],
+     "text": "Quiz relâmpago das placas: 3 segundos pra entender cada uma. Pull é puxar (e não empurrar!), wet floor é chão molhado, sale é liquidação e turn left é vire à esquerda. Quantas você acertou?\n\nManda pra quem sempre empurra a porta que diz PULL.\nSiga pra saber quando o app lança 🚀",
+     "time": "11:00",
+     "views": null
+    },
+    "tiktok": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#inglesfacil",
+      "#dicasdeingles",
+      "#ingles",
+      "#quiz"
+     ],
+     "text": "Quatro placas em inglês, 3 segundos cada: PULL, WET FLOOR, SALE e TURN LEFT. Pull é puxar (empurrar é push!), wet é molhado, on sale é em liquidação e left é esquerda. Todas com frase e tradução na tela de bloqueio do app.\n\nQuantas você acertou de primeira? 👇\nSiga pra saber quando o app lança 🚀",
+     "time": "18:00",
+     "views": null
+    },
+    "youtube": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#ingles",
+      "#shorts"
+     ],
+     "text": "Você entende essas placas em inglês em 3 segundos?",
+     "time": "11:00",
+     "views": null
+    }
+   },
+   "title": "Quiz relâmpago #3: placas de rua",
+   "video": "v42"
   }
  ],
  "videos": {
@@ -2366,6 +2413,18 @@
    "id": "v41",
    "src": "videos/v41.mp4"
   },
+  "v42": {
+   "brief": "Mesmo formato do v32: quatro placas desenhadas (PULL, WET FLOOR, SALE, TURN LEFT) com a frase do app embaixo, contagem de 3 segundos num anel e duas opções de tradução (uma pegadinha): Pull, don't push! (não é 'empurre'), The floor is wet. Be careful! (não é 'andar fechado'), These shoes are on sale. (não é 'na saída') e Turn left at the church. (não é 'direita'). Fecha com o resumo pull, wet, sale, left, 'Quantas você entendeu? Comenta' e o cartão final.",
+   "date": "2026-12-20",
+   "duration": "21 s",
+   "file": "v42-quiz-placas.mp4",
+   "hook": "Você entende essas placas em inglês em 3 segundos?",
+   "order": 42,
+   "status": "pronto",
+   "title": "Quiz relâmpago #3: placas de rua",
+   "id": "v42",
+   "src": "videos/v42.mp4"
+  },
   "v5": {
    "brief": "A Ana acorda, olha o celular e já tem uma palavra nova. No almoço, outra. No café, a revisão. Em 130 dias, 1.300 palavras.",
    "date": "2026-11-13",
@@ -2799,12 +2858,12 @@
   {
    "id": "fila-28",
    "by": "claude",
-   "date": null,
+   "date": "2026-12-20",
    "format": "quiz",
    "hook": "Você entende essas placas em inglês em 3 segundos?",
-   "status": "ideia",
+   "status": "feito",
    "title": "Quiz relâmpago #3: placas de rua",
-   "video": null
+   "video": "v42"
   },
   {
    "id": "fila-29",
@@ -2814,6 +2873,16 @@
    "hook": "Ano novo, inglês novo: 5 palavras pra virada.",
    "status": "ideia",
    "title": "Palavras por tema: Ano Novo (year, new, family, dinner, vacation)",
+   "video": null
+  },
+  {
+   "id": "fila-30",
+   "by": "claude",
+   "date": null,
+   "format": "quiz",
+   "hook": "Went, saw, took: você sabe o passado desses verbos?",
+   "status": "ideia",
+   "title": "Quiz do passado #3: go, see, take",
    "video": null
   }
  ],
