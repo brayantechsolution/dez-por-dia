@@ -1,8 +1,8 @@
 {
- "updated": "13/12/2026 10:54",
+ "updated": "14/12/2026 07:25",
  "agent": {
-  "message": "Reel do dia (v35, Quiz do passado #2: buy, think, bring) postado no Instagram às 11h.",
-  "when": "13 dez"
+  "message": "Vídeo v43 (Quiz do passado #3: go, see, take) pronto e agendado para 21/12; calendário com 7 dias à frente. A ideia de Ano Novo ficou guardada para perto da virada, e entraram 2 ideias novas (falsos amigos #6 e refeições).",
+  "when": "14 dez"
  },
  "posts": [
   {
@@ -1978,6 +1978,53 @@
    },
    "title": "Quiz relâmpago #3: placas de rua",
    "video": "v42"
+  },
+  {
+   "id": "2026-12-21",
+   "date": "2026-12-21",
+   "hook": "Go, see, take: você sabe o passado?",
+   "note": "Segunda: terceira parte do quiz do passado (v28, v35), mesmo formato. Verbos do app: go → went (errada: goed), see → saw (pegadinha: seen) e take → took (errada: taked). A ideia de Ano Novo ficou pra semana que vem, mais perto da virada. Peça nos comentários quantas a pessoa acertou.",
+   "platforms": {
+    "instagram": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#inglesonline",
+      "#dicasdeingles",
+      "#vocabularioingles",
+      "#verbosirregulares"
+     ],
+     "text": "Quiz do passado #3: go vira went, see vira saw (e não seen!) e take vira took. I took a taxi to the airport = Peguei um táxi para o aeroporto. No app, depois das 10 palavras do dia, elas voltam numa frase no passado, direto na tela de bloqueio.\n\nManda pra quem ainda fala goed.\nSiga pra saber quando o app lança 🚀",
+     "time": "19:00",
+     "views": null
+    },
+    "tiktok": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#inglesfacil",
+      "#dicasdeingles",
+      "#ingles",
+      "#verbosirregulares"
+     ],
+     "text": "Go, see, take: qual é o passado? Go vira went (nada de goed), see vira saw (seen é pegadinha!) e take vira took (nada de taked). We went to the beach last weekend = Fomos à praia no fim de semana passado. No app, a palavra volta na frase no passado.\n\nQuantas você acertou de primeira? 👇\nSiga pra saber quando o app lança 🚀",
+     "time": "20:00",
+     "views": null
+    },
+    "youtube": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#ingles",
+      "#shorts"
+     ],
+     "text": "Passado em inglês: go, see e take (went, saw, took)",
+     "time": "12:00",
+     "views": null
+    }
+   },
+   "title": "Quiz do passado #3: go, see, take",
+   "video": "v43"
   }
  ],
  "videos": {
@@ -2424,6 +2471,18 @@
    "title": "Quiz relâmpago #3: placas de rua",
    "id": "v42",
    "src": "videos/v42.mp4"
+  },
+  "v43": {
+   "brief": "Mesmo formato do v28 e do v35: três verbos irregulares do app, contagem de 3 segundos num anel e duas opções. go → went (errada: goed), see → saw (pegadinha: seen), take → took (errada: taked). Cada resposta mostra a frase no passado do app: We went to the beach last weekend / I saw your brother at the mall / I took a taxi to the airport. Depois, a tela de bloqueio na rodada 'Revisão no passado' (go · went), o resumo dos três, 'Quantas você acertou? Comenta' e o cartão final.",
+   "date": "2026-12-21",
+   "duration": "22 s",
+   "file": "v43-quiz-do-passado-3.mp4",
+   "hook": "Go, see, take: você sabe o passado?",
+   "order": 43,
+   "status": "pronto",
+   "title": "Quiz do passado #3: go, see, take",
+   "id": "v43",
+   "src": "videos/v43.mp4"
   },
   "v5": {
    "brief": "A Ana acorda, olha o celular e já tem uma palavra nova. No almoço, outra. No café, a revisão. Em 130 dias, 1.300 palavras.",
@@ -2878,11 +2937,31 @@
   {
    "id": "fila-30",
    "by": "claude",
-   "date": null,
+   "date": "2026-12-21",
    "format": "quiz",
    "hook": "Went, saw, took: você sabe o passado desses verbos?",
-   "status": "ideia",
+   "status": "feito",
    "title": "Quiz do passado #3: go, see, take",
+   "video": "v43"
+  },
+  {
+   "id": "fila-31",
+   "by": "claude",
+   "date": null,
+   "format": "falsos cognatos",
+   "hook": "'Pretend' não é pretender.",
+   "status": "ideia",
+   "title": "Falsos amigos #6: pretend, push, library",
+   "video": null
+  },
+  {
+   "id": "fila-32",
+   "by": "claude",
+   "date": null,
+   "format": "lista",
+   "hook": "Café, almoço, janta e lanche: você sabe todos em inglês?",
+   "status": "ideia",
+   "title": "Palavras por tema: refeições (breakfast, lunch, dinner, snack)",
    "video": null
   }
  ],
