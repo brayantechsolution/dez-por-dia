@@ -1,8 +1,8 @@
 {
- "updated": "14/12/2026 18:58",
+ "updated": "15/12/2026 07:26",
  "agent": {
-  "message": "Reel do dia (v36, Uma letra muda tudo #3) postado no Instagram às 19h (media 18484253065185966). Views não atualizadas: o Windsor.ai pausou as leituras (plano grátis permite 1 conta, há 3 ligadas).",
-  "when": "14 dez"
+  "message": "Vídeo v44 (Palavras de Ano Novo: year, new, family, dinner, vacation) pronto e agendado para 22/12; calendário com 7 dias à frente e nova ideia de metas do ano na fila.",
+  "when": "15 dez"
  },
  "posts": [
   {
@@ -2025,6 +2025,53 @@
    },
    "title": "Quiz do passado #3: go, see, take",
    "video": "v43"
+  },
+  {
+   "id": "2026-12-22",
+   "date": "2026-12-22",
+   "hook": "Ano novo, inglês novo: 5 palavras pra virada.",
+   "note": "Terça antes da virada: mesmo formato do v40 (celular + cartão de etapa), agora com as palavras do Ano Novo. Palavras do app: year, new, family, dinner, vacation. Pergunte nos comentários quantas a pessoa já sabia.",
+   "platforms": {
+    "instagram": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#inglesonline",
+      "#dicasdeingles",
+      "#vocabularioingles",
+      "#anonovo"
+     ],
+     "text": "5 palavras em inglês pra virada do ano: year (ano), new (novo), family (família), dinner (jantar) e vacation (férias). What do you want for dinner tonight? = O que você quer jantar hoje à noite? Com frase e tradução, direto na tela de bloqueio.\n\nManda pra quem prometeu aprender inglês no ano novo.\nSiga pra saber quando o app lança 🚀",
+     "time": "19:00",
+     "views": null
+    },
+    "tiktok": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#inglesfacil",
+      "#dicasdeingles",
+      "#ingles",
+      "#anonovo"
+     ],
+     "text": "Ano novo, inglês novo: 5 palavras pra virada. Year (ano), new (novo), family (família), dinner (jantar) e vacation (férias). This year, I want to improve my English = Este ano, quero melhorar meu inglês. Cada uma aparece na tela de bloqueio com frase e tradução.\n\nQuantas você já sabia? 👇\nSiga pra saber quando o app lança 🚀",
+     "time": "20:00",
+     "views": null
+    },
+    "youtube": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#ingles",
+      "#shorts"
+     ],
+     "text": "5 palavras em inglês para o Ano Novo",
+     "time": "12:00",
+     "views": null
+    }
+   },
+   "title": "Palavras de Ano Novo",
+   "video": "v44"
   }
  ],
  "videos": {
@@ -2484,6 +2531,18 @@
    "id": "v43",
    "src": "videos/v43.mp4"
   },
+  "v44": {
+   "brief": "Mesmo formato do v40: celular com a tela de bloqueio do app e um cartão de etapa acima (Virada chegando, Tudo novo, Com a família, Jantar da virada, Férias de janeiro). Palavras e frases do app: year (This year, I want to improve my English.), new (I need a new phone.), family (My family lives in a small town.), dinner (What do you want for dinner tonight?) e vacation (We're going on vacation next week.). Fecha com o resumo das cinco, 'Quantas você já sabia?' e o cartão final.",
+   "date": "2026-12-22",
+   "duration": "18 s",
+   "file": "v44-palavras-de-ano-novo.mp4",
+   "hook": "Ano novo, inglês novo: 5 palavras pra virada.",
+   "order": 44,
+   "status": "pronto",
+   "title": "Palavras de Ano Novo",
+   "id": "v44",
+   "src": "videos/v44.mp4"
+  },
   "v5": {
    "brief": "A Ana acorda, olha o celular e já tem uma palavra nova. No almoço, outra. No café, a revisão. Em 130 dias, 1.300 palavras.",
    "date": "2026-11-13",
@@ -2927,12 +2986,12 @@
   {
    "id": "fila-29",
    "by": "claude",
-   "date": null,
+   "date": "2026-12-22",
    "format": "lista",
    "hook": "Ano novo, inglês novo: 5 palavras pra virada.",
-   "status": "ideia",
+   "status": "feito",
    "title": "Palavras por tema: Ano Novo (year, new, family, dinner, vacation)",
-   "video": null
+   "video": "v44"
   },
   {
    "id": "fila-30",
@@ -2962,6 +3021,16 @@
    "hook": "Café, almoço, janta e lanche: você sabe todos em inglês?",
    "status": "ideia",
    "title": "Palavras por tema: refeições (breakfast, lunch, dinner, snack)",
+   "video": null
+  },
+  {
+   "id": "fila-33",
+   "by": "claude",
+   "date": null,
+   "format": "lista",
+   "hook": "Sua meta de 2027 em inglês: 5 palavras.",
+   "status": "ideia",
+   "title": "Palavras por tema: metas do ano (goal, dream, learn, start, hope)",
    "video": null
   }
  ],
