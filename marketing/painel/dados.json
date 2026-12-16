@@ -1,8 +1,8 @@
 {
- "updated": "15/12/2026 18:58",
+ "updated": "16/12/2026 07:26",
  "agent": {
-  "message": "Reel do dia (v37) já postado no Instagram às 19h. Views não atualizadas: o Windsor.ai pausou as leituras porque há 3 contas ligadas (Instagram, TikTok, YouTube) e o plano grátis aceita 1.",
-  "when": "15 dez"
+  "message": "Vídeo v45 (Falsos amigos #6: office, stranger, data) pronto e agendado para 23/12; as palavras da ideia foram trocadas porque pretend, push e library já tinham saído no v7 e no v10. Calendário com 7 dias à frente.",
+  "when": "16 dez"
  },
  "posts": [
   {
@@ -2072,6 +2072,53 @@
    },
    "title": "Palavras de Ano Novo",
    "video": "v44"
+  },
+  {
+   "id": "2026-12-23",
+   "date": "2026-12-23",
+   "hook": "'Office' não é oficina.",
+   "note": "Quarta: sexta parte da série de falsos amigos (v7, v10, v23, v30, v38), mesmo formato do #5. A ideia original repetia pretend, push e library (já usadas no v7 e no v10), então as palavras foram trocadas por três novas do app: office (escritório), stranger (desconhecido) e data (dados). Peça nos comentários o próximo falso amigo.",
+   "platforms": {
+    "instagram": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#inglesonline",
+      "#dicasdeingles",
+      "#vocabularioingles",
+      "#falsoscognatos"
+     ],
+     "text": "Office é escritório (não oficina), stranger é desconhecido (não estrangeiro) e data é dados (não a data do calendário). Com frase e tradução, direto na tela de bloqueio.\n\nManda pra quem ainda chama o escritório de office achando que é oficina.\nSiga pra saber quando o app lança 🚀",
+     "time": "19:00",
+     "views": null
+    },
+    "tiktok": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#inglesfacil",
+      "#dicasdeingles",
+      "#ingles",
+      "#falsoscognatos"
+     ],
+     "text": "Office não é oficina, stranger não é estrangeiro e data não é a data do calendário. Office é escritório, stranger é desconhecido e data é dados. Três falsos amigos que confundem todo brasileiro.\n\nQual desses você já errou? 👇\nSiga pra saber quando o app lança 🚀",
+     "time": "20:00",
+     "views": null
+    },
+    "youtube": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#ingles",
+      "#shorts"
+     ],
+     "text": "Falsos amigos em inglês #6: office, stranger e data",
+     "time": "12:00",
+     "views": null
+    }
+   },
+   "title": "Falsos amigos #6: office, stranger, data",
+   "video": "v45"
   }
  ],
  "videos": {
@@ -2543,6 +2590,18 @@
    "id": "v44",
    "src": "videos/v44.mp4"
   },
+  "v45": {
+   "brief": "Mesmo formato do v38. Office = escritório (não oficina). Stranger = desconhecido (não estrangeiro). Data = dados (não a data do calendário). Cada palavra com o falso significado riscado, o certo e a frase do app; legendas 'Gringo é foreigner' e 'Dia do mês é date'; fecha com o resumo das três e o cartão final.",
+   "date": "2026-12-23",
+   "duration": "15 s",
+   "file": "v45-falsos-amigos-6.mp4",
+   "hook": "'Office' não é oficina.",
+   "order": 45,
+   "status": "pronto",
+   "title": "Falsos amigos #6: office, stranger, data",
+   "id": "v45",
+   "src": "videos/v45.mp4"
+  },
   "v5": {
    "brief": "A Ana acorda, olha o celular e já tem uma palavra nova. No almoço, outra. No café, a revisão. Em 130 dias, 1.300 palavras.",
    "date": "2026-11-13",
@@ -3006,12 +3065,12 @@
   {
    "id": "fila-31",
    "by": "claude",
-   "date": null,
+   "date": "2026-12-23",
    "format": "falsos cognatos",
-   "hook": "'Pretend' não é pretender.",
-   "status": "ideia",
-   "title": "Falsos amigos #6: pretend, push, library",
-   "video": null
+   "hook": "'Office' não é oficina.",
+   "status": "feito",
+   "title": "Falsos amigos #6: office, stranger, data",
+   "video": "v45"
   },
   {
    "id": "fila-32",
