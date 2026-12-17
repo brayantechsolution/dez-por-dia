@@ -1,8 +1,8 @@
 {
- "updated": "16/12/2026 18:54",
+ "updated": "17/12/2026 07:25",
  "agent": {
-  "message": "Reel do dia (v38, Falsos amigos #5) postado no Instagram às 19h.",
-  "when": "16 dez"
+  "message": "Vídeo v46 (Palavras por tema: refeições — breakfast, lunch, snack, dinner, dessert) pronto e agendado para 24/12; calendário com 7 dias à frente e 2 ideias novas na fila.",
+  "when": "17 dez"
  },
  "posts": [
   {
@@ -2119,6 +2119,53 @@
    },
    "title": "Falsos amigos #6: office, stranger, data",
    "video": "v45"
+  },
+  {
+   "id": "2026-12-24",
+   "date": "2026-12-24",
+   "hook": "Café, almoço e janta: sabe em inglês?",
+   "note": "Quinta (véspera de Natal): mesmo formato do v41 (celular + cartão acima), agora as refeições do dia, das 7h até a sobremesa depois do jantar. Palavras do app: breakfast, lunch, snack, dinner e dessert. Combina com a ceia; pergunte nos comentários quantas a pessoa já sabia.",
+   "platforms": {
+    "instagram": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#inglesonline",
+      "#dicasdeingles",
+      "#vocabularioingles",
+      "#comida"
+     ],
+     "text": "As refeições do dia em inglês: breakfast (café da manhã), lunch (almoço), snack (lanche), dinner (jantar) e dessert (sobremesa). What do you have for dessert? = O que vocês têm de sobremesa? Com frase e tradução, direto na tela de bloqueio.\n\nManda pra quem vai cuidar da sobremesa da ceia.\nSiga pra saber quando o app lança 🚀",
+     "time": "19:00",
+     "views": null
+    },
+    "tiktok": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#inglesfacil",
+      "#dicasdeingles",
+      "#ingles",
+      "#comida"
+     ],
+     "text": "Café, almoço e janta em inglês: breakfast (café da manhã), lunch (almoço), snack (lanche), dinner (jantar) e dessert (sobremesa). What do you want for dinner tonight? = O que você quer jantar hoje à noite? Cada uma aparece na tela de bloqueio com frase e tradução.\n\nQuantas você já sabia? 👇\nSiga pra saber quando o app lança 🚀",
+     "time": "20:00",
+     "views": null
+    },
+    "youtube": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#ingles",
+      "#shorts"
+     ],
+     "text": "Café da manhã, almoço e jantar em inglês: 5 palavras",
+     "time": "12:00",
+     "views": null
+    }
+   },
+   "title": "Palavras por tema: refeições",
+   "video": "v46"
   }
  ],
  "videos": {
@@ -2602,6 +2649,18 @@
    "id": "v45",
    "src": "videos/v45.mp4"
   },
+  "v46": {
+   "brief": "Mesmo formato do v41: o celular com a tela de bloqueio do app e um cartão com a hora do dia acima. Cinco palavras do app ao longo do dia: breakfast às 07:00 (I usually have breakfast at seven.), lunch às 12:30 (Let's have lunch together after the meeting.), snack às 16:00 (I always bring a snack to work.), dinner às 20:00 (What do you want for dinner tonight?) e dessert às 21:30 (What do you have for dessert?). Fecha com o resumo das cinco, 'Quantas você já sabia?' e o cartão final.",
+   "date": "2026-12-24",
+   "duration": "18 s",
+   "file": "v46-palavras-refeicoes.mp4",
+   "hook": "Café, almoço e janta: sabe em inglês?",
+   "order": 46,
+   "status": "pronto",
+   "title": "Palavras por tema: refeições",
+   "id": "v46",
+   "src": "videos/v46.mp4"
+  },
   "v5": {
    "brief": "A Ana acorda, olha o celular e já tem uma palavra nova. No almoço, outra. No café, a revisão. Em 130 dias, 1.300 palavras.",
    "date": "2026-11-13",
@@ -3075,12 +3134,12 @@
   {
    "id": "fila-32",
    "by": "claude",
-   "date": null,
+   "date": "2026-12-24",
    "format": "lista",
    "hook": "Café, almoço, janta e lanche: você sabe todos em inglês?",
-   "status": "ideia",
-   "title": "Palavras por tema: refeições (breakfast, lunch, dinner, snack)",
-   "video": null
+   "status": "feito",
+   "title": "Palavras por tema: refeições (breakfast, lunch, snack, dinner, dessert)",
+   "video": "v46"
   },
   {
    "id": "fila-33",
@@ -3090,6 +3149,26 @@
    "hook": "Sua meta de 2027 em inglês: 5 palavras.",
    "status": "ideia",
    "title": "Palavras por tema: metas do ano (goal, dream, learn, start, hope)",
+   "video": null
+  },
+  {
+   "id": "fila-34",
+   "by": "claude",
+   "date": null,
+   "format": "quiz",
+   "hook": "Hungry, thirsty, sleepy: você sabe o que é cada um?",
+   "status": "ideia",
+   "title": "Quiz: como você está? (hungry, thirsty, tired, sleepy)",
+   "video": null
+  },
+  {
+   "id": "fila-35",
+   "by": "claude",
+   "date": null,
+   "format": "POV",
+   "hook": "POV: você pede a conta em inglês pela primeira vez.",
+   "status": "ideia",
+   "title": "POV no restaurante: menu, order, bill, tip",
    "video": null
   }
  ],
