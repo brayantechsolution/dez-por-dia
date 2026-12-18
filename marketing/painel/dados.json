@@ -1,8 +1,8 @@
 {
- "updated": "17/12/2026 19:02",
+ "updated": "18/12/2026 07:25",
  "agent": {
-  "message": "Reel de 17/12 (v39) postado no Instagram às 19:00 (media 18150204097596422). Views não atualizadas: Windsor.ai pausou leituras (plano grátis com 3 contas ligadas, aceita 1).",
-  "when": "17 dez"
+  "message": "Vídeo v47 (Palavras por tema: metas do ano — goal, dream, learn, start, hope) pronto e agendado para 25/12; calendário com 7 dias à frente e nova ideia na fila (Quiz do passado #4).",
+  "when": "18 dez"
  },
  "posts": [
   {
@@ -2166,6 +2166,53 @@
    },
    "title": "Palavras por tema: refeições",
    "video": "v46"
+  },
+  {
+   "id": "2026-12-25",
+   "date": "2026-12-25",
+   "hook": "Sua meta de 2027 em inglês: 5 palavras.",
+   "note": "Sexta (Natal): mesmo formato do v46 (celular + cartão acima), agora os 5 passos de uma meta para 2027. Palavras do app: goal, dream, learn (learned), start (started) e hope (hoped). Bom gancho para quem já pensa nas metas do ano novo; pergunte nos comentários qual é a meta da pessoa.",
+   "platforms": {
+    "instagram": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#inglesonline",
+      "#dicasdeingles",
+      "#vocabularioingles",
+      "#metas"
+     ],
+     "text": "5 palavras em inglês pra sua meta de 2027: goal (meta), dream (sonho), learn (aprender), start (começar) e hope (esperança). It's never too late to learn. = Nunca é tarde para aprender. Com frase e tradução, direto na tela de bloqueio.\n\nManda pra quem prometeu aprender inglês em 2027.\nSiga pra saber quando o app lança 🚀",
+     "time": "19:00",
+     "views": null
+    },
+    "tiktok": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#inglesfacil",
+      "#dicasdeingles",
+      "#ingles",
+      "#metas"
+     ],
+     "text": "Sua meta de 2027 em inglês: goal (meta), dream (sonho), learn (aprender), start (começar) e hope (esperança). My goal is to speak English this year. = Minha meta é falar inglês este ano. Cada uma aparece na tela de bloqueio com frase e tradução.\n\nQual é a sua meta pra 2027? 👇\nSiga pra saber quando o app lança 🚀",
+     "time": "20:00",
+     "views": null
+    },
+    "youtube": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#ingles",
+      "#shorts"
+     ],
+     "text": "Metas de 2027 em inglês: 5 palavras",
+     "time": "12:00",
+     "views": null
+    }
+   },
+   "title": "Palavras por tema: metas do ano",
+   "video": "v47"
   }
  ],
  "videos": {
@@ -2661,6 +2708,18 @@
    "id": "v46",
    "src": "videos/v46.mp4"
   },
+  "v47": {
+   "brief": "Mesmo formato do v46: o celular com a tela de bloqueio do app e um cartão de passo acima. Cinco palavras do app para as metas de 2027: goal (My goal is to speak English this year.), dream (My dream is to travel around the world.), learn, com o passado learned (It's never too late to learn.), start, com o passado started (Class starts at seven.) e hope, com o passado hoped (I hope you feel better soon.). Fecha com o resumo das cinco, 'Quantas você já sabia?' e o cartão final.",
+   "date": "2026-12-25",
+   "duration": "18 s",
+   "file": "v47-palavras-metas-do-ano.mp4",
+   "hook": "Sua meta de 2027 em inglês: 5 palavras.",
+   "order": 47,
+   "status": "pronto",
+   "title": "Palavras por tema: metas do ano",
+   "id": "v47",
+   "src": "videos/v47.mp4"
+  },
   "v5": {
    "brief": "A Ana acorda, olha o celular e já tem uma palavra nova. No almoço, outra. No café, a revisão. Em 130 dias, 1.300 palavras.",
    "date": "2026-11-13",
@@ -3144,12 +3203,12 @@
   {
    "id": "fila-33",
    "by": "claude",
-   "date": null,
+   "date": "2026-12-25",
    "format": "lista",
    "hook": "Sua meta de 2027 em inglês: 5 palavras.",
-   "status": "ideia",
+   "status": "feito",
    "title": "Palavras por tema: metas do ano (goal, dream, learn, start, hope)",
-   "video": null
+   "video": "v47"
   },
   {
    "id": "fila-34",
@@ -3169,6 +3228,16 @@
    "hook": "POV: você pede a conta em inglês pela primeira vez.",
    "status": "ideia",
    "title": "POV no restaurante: menu, order, bill, tip",
+   "video": null
+  },
+  {
+   "id": "fila-36",
+   "by": "claude",
+   "date": null,
+   "format": "quiz",
+   "hook": "Make, give, find: você sabe o passado?",
+   "status": "ideia",
+   "title": "Quiz do passado #4: make, give, find",
    "video": null
   }
  ],
