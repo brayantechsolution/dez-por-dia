@@ -1,8 +1,8 @@
 {
- "updated": "18/12/2026 18:58",
+ "updated": "19/12/2026 07:25",
  "agent": {
-  "message": "Reel do dia (v40, Palavras de fim de ano) postado no Instagram às 18:53. Views não atualizadas: o Windsor.ai pausou as leituras (plano grátis permite 1 conta e há 3 ligadas).",
-  "when": "18 dez"
+  "message": "Vídeo v48 (Quiz: como você está? hungry, thirsty, tired, bored) pronto e anexado; agendado para sáb 26/12, calendário com 7 dias à frente.",
+  "when": "19 dez"
  },
  "posts": [
   {
@@ -2213,6 +2213,53 @@
    },
    "title": "Palavras por tema: metas do ano",
    "video": "v47"
+  },
+  {
+   "id": "2026-12-26",
+   "date": "2026-12-26",
+   "hook": "Hungry, thirsty, tired, bored: você sabe o que é cada um?",
+   "note": "Sábado: quiz no formato do v43 (contagem de 3 s e duas opções), agora com quatro palavras de como a pessoa está. Cada errada é uma pegadinha de som parecido: angry (com raiva), thirty (trinta), tirado e bordado. Frases do app; sleepy trocado por bored porque não está no words.json. Pergunte nos comentários quantas a pessoa acertou.",
+   "platforms": {
+    "instagram": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#inglesonline",
+      "#dicasdeingles",
+      "#vocabularioingles",
+      "#quiz"
+     ],
+     "text": "Quiz: como você está em inglês? Hungry é com fome, thirsty é com sede (e não trinta!), tired é cansado (e não tirado) e bored é entediado (e não bordado). I'm thirsty. Can I have some water? = Estou com sede. Pode me dar um pouco de água?\n\nManda pra quem sempre diz que está com fome.\nSiga pra saber quando o app lança 🚀",
+     "time": "11:00",
+     "views": null
+    },
+    "tiktok": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#inglesfacil",
+      "#dicasdeingles",
+      "#ingles",
+      "#quiz"
+     ],
+     "text": "Hungry, thirsty, tired e bored: 3 segundos pra cada. Hungry é com fome (não com raiva, isso é angry), thirsty é com sede (thirty é trinta!), tired é cansado e bored é entediado (nada de bordado). Todas com frase e tradução na tela de bloqueio do app.\n\nQuantas você acertou de primeira? 👇\nSiga pra saber quando o app lança 🚀",
+     "time": "18:00",
+     "views": null
+    },
+    "youtube": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#ingles",
+      "#shorts"
+     ],
+     "text": "Hungry, thirsty, tired, bored: você sabe o que é cada um?",
+     "time": "11:00",
+     "views": null
+    }
+   },
+   "title": "Quiz: como você está? (hungry, thirsty, tired, bored)",
+   "video": "v48"
   }
  ],
  "videos": {
@@ -2720,6 +2767,18 @@
    "id": "v47",
    "src": "videos/v47.mp4"
   },
+  "v48": {
+   "brief": "Mesmo formato do quiz v43: palavra grande com emoji, 'O que significa?', contagem de 3 s e duas opções, com a pegadinha de som parecido. hungry 🍔 (com fome x com raiva), thirsty 🥤 (trinta x com sede), tired 😴 (cansado x tirado) e bored 🥱 (bordado x entediado). Cada resposta mostra a frase do app com tradução. Depois a tela de bloqueio com hungry, o resumo das quatro, 'Quantas você acertou?' e o cartão final.",
+   "date": "2026-12-26",
+   "duration": "24 s",
+   "file": "v48-quiz-como-voce-esta.mp4",
+   "hook": "Hungry, thirsty, tired, bored: você sabe o que é cada um?",
+   "order": 48,
+   "status": "pronto",
+   "title": "Quiz: como você está? (hungry, thirsty, tired, bored)",
+   "id": "v48",
+   "src": "videos/v48.mp4"
+  },
   "v5": {
    "brief": "A Ana acorda, olha o celular e já tem uma palavra nova. No almoço, outra. No café, a revisão. Em 130 dias, 1.300 palavras.",
    "date": "2026-11-13",
@@ -3213,12 +3272,12 @@
   {
    "id": "fila-34",
    "by": "claude",
-   "date": null,
+   "date": "2026-12-26",
    "format": "quiz",
    "hook": "Hungry, thirsty, sleepy: você sabe o que é cada um?",
-   "status": "ideia",
+   "status": "feito",
    "title": "Quiz: como você está? (hungry, thirsty, tired, sleepy)",
-   "video": null
+   "video": "v48"
   },
   {
    "id": "fila-35",
