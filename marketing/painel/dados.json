@@ -1,8 +1,8 @@
 {
- "updated": "19/12/2026 10:58",
+ "updated": "20/12/2026 07:25",
  "agent": {
-  "message": "Reel do dia (v41, palavras na farmácia) postado no Instagram às 10h52. Views não atualizadas: o Windsor.ai pausou as leituras porque o plano grátis aceita 1 conta e há 3 ligadas (Instagram, TikTok, YouTube).",
-  "when": "19 dez"
+  "message": "Vídeo v49 (POV no restaurante: menu, order, bill, tip) feito, anexado e agendado para 27/12; calendário com 7 dias à frente e 2 ideias novas na fila. Views seguem paradas: o Windsor.ai pausou as leituras (plano grátis aceita 1 conta e há 3 ligadas).",
+  "when": "20 dez"
  },
  "posts": [
   {
@@ -2260,6 +2260,53 @@
    },
    "title": "Quiz: como você está? (hungry, thirsty, tired, bored)",
    "video": "v48"
+  },
+  {
+   "id": "2026-12-27",
+   "date": "2026-12-27",
+   "hook": "POV: pedir a conta em inglês pela 1ª vez 😬",
+   "note": "Domingo: POV no restaurante. Um balão mostra a fala (você ou o garçom) e a tela de bloqueio do app mostra a palavra com a mesma frase: menu, order, bill e tip, todas do words.json. Termina com o resumo e 'Qual você já sabia?'. Bom para quem vai viajar nas férias.",
+   "platforms": {
+    "instagram": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#inglesonline",
+      "#dicasdeingles",
+      "#vocabularioingles",
+      "#pov"
+     ],
+     "text": "POV: pedir a conta em inglês pela primeira vez. Menu é cardápio, order é pedir, bill é a conta e tip é a gorjeta. Is the tip included in the bill? = A gorjeta está incluída na conta?\n\nManda pra quem vai viajar e não sabe pedir a conta.\nSiga pra saber quando o app lança 🚀",
+     "time": "11:00",
+     "views": null
+    },
+    "tiktok": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#inglesfacil",
+      "#dicasdeingles",
+      "#ingles",
+      "#pov"
+     ],
+     "text": "POV: primeira vez pedindo a conta em inglês 😬 Cardápio é menu, pedir é order, a conta é bill e gorjeta é tip. Can we have the bill, please? = A conta, por favor? Todas com frase e tradução na tela de bloqueio do app.\n\nQual dessas você já sabia? 👇\nSiga pra saber quando o app lança 🚀",
+     "time": "18:00",
+     "views": null
+    },
+    "youtube": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#ingles",
+      "#shorts"
+     ],
+     "text": "POV: pedir a conta em inglês pela 1ª vez (menu, order, bill, tip)",
+     "time": "11:00",
+     "views": null
+    }
+   },
+   "title": "POV no restaurante: menu, order, bill, tip",
+   "video": "v49"
   }
  ],
  "videos": {
@@ -2779,6 +2826,18 @@
    "id": "v48",
    "src": "videos/v48.mp4"
   },
+  "v49": {
+   "brief": "POV no restaurante: balão com a fala (🙋 você ou 🤵 garçom) acima do celular e a tela de bloqueio do app com a palavra e a mesma frase. menu 📋 (Can we see the menu, please?), order 📝 (Are you ready to order?), bill 🧾 (Can we have the bill, please?) e tip 💰 (Is the tip included in the bill?). Depois o resumo das quatro, 'Qual você já sabia?' e o cartão final.",
+   "date": "2026-12-27",
+   "duration": "18 s",
+   "file": "v49-pov-restaurante.mp4",
+   "hook": "POV: pedir a conta em inglês pela 1ª vez 😬",
+   "order": 49,
+   "status": "pronto",
+   "title": "POV no restaurante: menu, order, bill, tip",
+   "id": "v49",
+   "src": "videos/v49.mp4"
+  },
   "v5": {
    "brief": "A Ana acorda, olha o celular e já tem uma palavra nova. No almoço, outra. No café, a revisão. Em 130 dias, 1.300 palavras.",
    "date": "2026-11-13",
@@ -3282,12 +3341,12 @@
   {
    "id": "fila-35",
    "by": "claude",
-   "date": null,
+   "date": "2026-12-27",
    "format": "POV",
    "hook": "POV: você pede a conta em inglês pela primeira vez.",
-   "status": "ideia",
+   "status": "feito",
    "title": "POV no restaurante: menu, order, bill, tip",
-   "video": null
+   "video": "v49"
   },
   {
    "id": "fila-36",
@@ -3297,6 +3356,26 @@
    "hook": "Make, give, find: você sabe o passado?",
    "status": "ideia",
    "title": "Quiz do passado #4: make, give, find",
+   "video": null
+  },
+  {
+   "id": "fila-37",
+   "by": "claude",
+   "date": null,
+   "format": "falsos cognatos",
+   "hook": "'Push' não é puxar!",
+   "status": "ideia",
+   "title": "Falsos amigos #7: push, pull, lunch (placas de porta e lanche)",
+   "video": null
+  },
+  {
+   "id": "fila-38",
+   "by": "claude",
+   "date": null,
+   "format": "palavras por tema",
+   "hook": "No aeroporto em inglês: 5 palavras pra não se perder.",
+   "status": "ideia",
+   "title": "Palavras por tema: no aeroporto (flight, gate, boarding, luggage, delay)",
    "video": null
   }
  ],
