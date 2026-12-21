@@ -1,8 +1,8 @@
 {
- "updated": "20/12/2026 18:58",
+ "updated": "21/12/2026 07:25",
  "agent": {
-  "message": "Reel de 20/12 (v42) já estava postado. Views não atualizadas: o Windsor.ai pausou as leituras porque o plano grátis aceita 1 conta e há 3 ligadas (Instagram, TikTok, YouTube).",
-  "when": "20 dez"
+  "message": "Vídeo v50 (Quiz do passado #4: make, give, find) pronto e agendado para 28/12; 2 ideias novas na fila (hotel, desafio de 130 dias).",
+  "when": "21 dez"
  },
  "posts": [
   {
@@ -2307,6 +2307,53 @@
    },
    "title": "POV no restaurante: menu, order, bill, tip",
    "video": "v49"
+  },
+  {
+   "id": "2026-12-28",
+   "date": "2026-12-28",
+   "hook": "Make, give, find: você sabe o passado?",
+   "note": "Segunda: quarta parte do quiz do passado (v28, v35, v43), mesmo formato. Verbos do app: make → made (errada: maked), give → gave (pegadinha: given) e find → found (errada: finded). Peça nos comentários quantas a pessoa acertou.",
+   "platforms": {
+    "instagram": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#inglesonline",
+      "#dicasdeingles",
+      "#vocabularioingles",
+      "#verbosirregulares"
+     ],
+     "text": "Quiz do passado #4: make vira made, give vira gave (e não given!) e find vira found. I found a great apartment downtown = Encontrei um ótimo apartamento no centro. No app, depois das 10 palavras do dia, elas voltam numa frase no passado, direto na tela de bloqueio.\n\nManda pra quem ainda fala finded.\nSiga pra saber quando o app lança 🚀",
+     "time": "19:00",
+     "views": null
+    },
+    "tiktok": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#inglesfacil",
+      "#dicasdeingles",
+      "#ingles",
+      "#verbosirregulares"
+     ],
+     "text": "Make, give, find: qual é o passado? Make vira made (nada de maked), give vira gave (given é pegadinha!) e find vira found (nada de finded). She gave me a book for my birthday = Ela me deu um livro de aniversário. No app, a palavra volta na frase no passado.\n\nQuantas você acertou de primeira? 👇\nSiga pra saber quando o app lança 🚀",
+     "time": "20:00",
+     "views": null
+    },
+    "youtube": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#ingles",
+      "#shorts"
+     ],
+     "text": "Passado em inglês: make, give e find (made, gave, found)",
+     "time": "12:00",
+     "views": null
+    }
+   },
+   "title": "Quiz do passado #4: make, give, find",
+   "video": "v50"
   }
  ],
  "videos": {
@@ -2850,6 +2897,18 @@
    "id": "v5",
    "src": "videos/v5.mp4"
   },
+  "v50": {
+   "brief": "Mesmo formato do v43: três verbos irregulares do app, contagem de 3 segundos num anel e duas opções. make → made (errada: maked), give → gave (pegadinha: given), find → found (errada: finded). Cada resposta mostra a frase no passado do app: I made a cake for her birthday / She gave me a book for my birthday / I found a great apartment downtown. Depois, a tela de bloqueio na rodada 'Revisão no passado' (make · made), o resumo dos três, 'Quantas você acertou? Comenta' e o cartão final.",
+   "date": "2026-12-28",
+   "duration": "22 s",
+   "file": "v50-quiz-do-passado-4.mp4",
+   "hook": "Make, give, find: você sabe o passado?",
+   "order": 50,
+   "status": "pronto",
+   "title": "Quiz do passado #4: make, give, find",
+   "id": "v50",
+   "src": "videos/v50.mp4"
+  },
   "v6": {
    "brief": "Bill, fair e mean: três palavras que confundem muita gente. Pausa o vídeo, chuta, e depois confere a resposta.",
    "date": "2026-11-23",
@@ -3351,12 +3410,12 @@
   {
    "id": "fila-36",
    "by": "claude",
-   "date": null,
+   "date": "2026-12-28",
    "format": "quiz",
    "hook": "Make, give, find: você sabe o passado?",
-   "status": "ideia",
+   "status": "feito",
    "title": "Quiz do passado #4: make, give, find",
-   "video": null
+   "video": "v50"
   },
   {
    "id": "fila-37",
@@ -3376,6 +3435,26 @@
    "hook": "No aeroporto em inglês: 5 palavras pra não se perder.",
    "status": "ideia",
    "title": "Palavras por tema: no aeroporto (flight, gate, boarding, luggage, delay)",
+   "video": null
+  },
+  {
+   "id": "fila-39",
+   "by": "claude",
+   "date": null,
+   "format": "POV",
+   "hook": "POV: o check-in no hotel em inglês 🏨",
+   "status": "ideia",
+   "title": "POV no hotel: room, key, breakfast, check out",
+   "video": null
+  },
+  {
+   "id": "fila-40",
+   "by": "claude",
+   "date": null,
+   "format": "desafio de 130 dias",
+   "hook": "Começa 2027 com 10 palavras por dia: em 130 dias são 1.300.",
+   "status": "ideia",
+   "title": "Desafio de 130 dias: comece em janeiro",
    "video": null
   }
  ],
