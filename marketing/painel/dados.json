@@ -1,8 +1,8 @@
 {
- "updated": "21/12/2026 18:54",
+ "updated": "22/12/2026 07:26",
  "agent": {
-  "message": "Reel do dia (v43, Quiz do passado #3: go, see, take) postado no Instagram às 18:53.",
-  "when": "21 dez"
+  "message": "Vídeo v51 (Falsos amigos #7: balcony, injury, retire) pronto e anexado; dia 29/12 criado no calendário (7 dias à frente). As palavras da ideia original (push, pull, lunch) já tinham saído no v7 e no v30, por isso foram trocadas.",
+  "when": "22 dez"
  },
  "posts": [
   {
@@ -2354,6 +2354,53 @@
    },
    "title": "Quiz do passado #4: make, give, find",
    "video": "v50"
+  },
+  {
+   "id": "2026-12-29",
+   "date": "2026-12-29",
+   "hook": "'Balcony' não é balcão.",
+   "note": "Terça: sétima parte da série de falsos amigos (v7, v10, v23, v30, v38, v45), mesmo formato do #6. A ideia original (push, pull, lunch) repetia palavras já usadas no v7 e no v30, então foram trocadas por três novas do app: balcony (varanda), injury (lesão) e retire (aposentar-se). Peça nos comentários o próximo falso amigo.",
+   "platforms": {
+    "instagram": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#inglesonline",
+      "#dicasdeingles",
+      "#vocabularioingles",
+      "#falsoscognatos"
+     ],
+     "text": "Balcony é varanda (não balcão), injury é lesão (não injúria) e retire é aposentar-se (não retirar). Com frase e tradução, direto na tela de bloqueio: I drink my coffee on the balcony = Eu tomo meu café na varanda.\n\nManda pra quem ainda acha que balcony é balcão.\nSiga pra saber quando o app lança 🚀",
+     "time": "19:00",
+     "views": null
+    },
+    "tiktok": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#inglesfacil",
+      "#dicasdeingles",
+      "#ingles",
+      "#falsoscognatos"
+     ],
+     "text": "Balcony não é balcão, injury não é injúria e retire não é retirar. Balcony é varanda, injury é lesão e retire é aposentar-se. My father wants to retire next year = Meu pai quer se aposentar no ano que vem.\n\nQual desses você já errou? 👇\nSiga pra saber quando o app lança 🚀",
+     "time": "20:00",
+     "views": null
+    },
+    "youtube": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#ingles",
+      "#shorts"
+     ],
+     "text": "Falsos amigos em inglês #7: balcony, injury e retire",
+     "time": "12:00",
+     "views": null
+    }
+   },
+   "title": "Falsos amigos #7: balcony, injury, retire",
+   "video": "v51"
   }
  ],
  "videos": {
@@ -2909,6 +2956,18 @@
    "id": "v50",
    "src": "videos/v50.mp4"
   },
+  "v51": {
+   "brief": "Mesmo formato do v45. Balcony = varanda (não balcão). Injury = lesão (não injúria). Retire = aposentar-se (não retirar). Cada palavra com o falso significado riscado, o certo e a frase do app; legendas 'Injúria é insult' e 'Retirar é remove'; fecha com o resumo das três e o cartão final.",
+   "date": "2026-12-29",
+   "duration": "15 s",
+   "file": "v51-falsos-amigos-7.mp4",
+   "hook": "'Balcony' não é balcão.",
+   "order": 51,
+   "status": "pronto",
+   "title": "Falsos amigos #7: balcony, injury, retire",
+   "id": "v51",
+   "src": "videos/v51.mp4"
+  },
   "v6": {
    "brief": "Bill, fair e mean: três palavras que confundem muita gente. Pausa o vídeo, chuta, e depois confere a resposta.",
    "date": "2026-11-23",
@@ -3420,12 +3479,12 @@
   {
    "id": "fila-37",
    "by": "claude",
-   "date": null,
+   "date": "2026-12-29",
    "format": "falsos cognatos",
-   "hook": "'Push' não é puxar!",
-   "status": "ideia",
-   "title": "Falsos amigos #7: push, pull, lunch (placas de porta e lanche)",
-   "video": null
+   "hook": "'Balcony' não é balcão.",
+   "status": "feito",
+   "title": "Falsos amigos #7: balcony, injury, retire",
+   "video": "v51"
   },
   {
    "id": "fila-38",
