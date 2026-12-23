@@ -1,8 +1,8 @@
 {
- "updated": "22/12/2026 18:58",
+ "updated": "23/12/2026 07:26",
  "agent": {
-  "message": "Reel do dia (v44, Palavras de Ano Novo) postado no Instagram às 18h53. Views não atualizadas: leituras do Windsor seguem pausadas (plano grátis com 3 contas).",
-  "when": "22 dez"
+  "message": "Vídeo v52 (Desafio de 130 dias: comece em janeiro, 16 s) pronto e anexado; dia 30/12 criado no calendário (7 dias à frente) e 2 ideias novas na fila.",
+  "when": "23 dez"
  },
  "posts": [
   {
@@ -2401,6 +2401,53 @@
    },
    "title": "Falsos amigos #7: balcony, injury, retire",
    "video": "v51"
+  },
+  {
+   "id": "2026-12-30",
+   "date": "2026-12-30",
+   "hook": "Começa 2027 com 10 palavras por dia: em 130 dias são 1.300.",
+   "note": "Quarta, véspera do Réveillon: convite para começar o desafio de 130 dias em 1º de janeiro (dia 130 cai em 10 de maio). Escolhida antes da ideia do aeroporto (fila-38) por causa da data e porque aeroporto já apareceu no v22 e no v32. A ideia 'Responder comentário com vídeo' (fila-07) segue na fila esperando um comentário real. Quem comentar '2027' pode virar a série de progresso.",
+   "platforms": {
+    "instagram": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#inglesonline",
+      "#dicasdeingles",
+      "#vocabularioingles",
+      "#desafio"
+     ],
+     "text": "Meta de 2027 que cabe no seu dia: 10 palavras em inglês por dia, direto na tela de bloqueio. Em 130 dias são 1.300 palavras. Começando em 1º de janeiro, o dia 130 é 10 de maio.\n\nManda pra quem vai começar o ano com você.\nSiga pra saber quando o app lança 🚀",
+     "time": "19:00",
+     "views": null
+    },
+    "tiktok": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#inglesfacil",
+      "#dicasdeingles",
+      "#ingles",
+      "#desafio"
+     ],
+     "text": "10 palavras por dia × 130 dias = 1.300 palavras em inglês. Se começar em 1º de janeiro, termina em 10 de maio. Dia 1: meeting, available, schedule, borrow…\n\nVai fazer o desafio em 2027? Comenta '2027' 👇\nSiga pra saber quando o app lança 🚀",
+     "time": "20:00",
+     "views": null
+    },
+    "youtube": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#ingles",
+      "#shorts"
+     ],
+     "text": "Desafio 2027: 1.300 palavras em inglês em 130 dias",
+     "time": "12:00",
+     "views": null
+    }
+   },
+   "title": "Desafio de 130 dias: comece em janeiro",
+   "video": "v52"
   }
  ],
  "videos": {
@@ -2968,6 +3015,18 @@
    "id": "v51",
    "src": "videos/v51.mp4"
   },
+  "v52": {
+   "brief": "Folha de calendário 1 JAN 2027 (dia 1 de 130), a conta 10 × 130 = 1.300 com contador, o celular com as primeiras palavras do dia 1 (meeting, available, schedule, borrow) em 1º de janeiro e a chegada: dia 130 = 10 de maio. Pede para comentar '2027'.",
+   "date": "2026-12-30",
+   "duration": "16 s",
+   "file": "v52-desafio-130-janeiro.mp4",
+   "hook": "Começa 2027 com 10 palavras por dia",
+   "order": 52,
+   "status": "pronto",
+   "title": "Desafio de 130 dias: comece em janeiro",
+   "id": "v52",
+   "src": "videos/v52.mp4"
+  },
   "v6": {
    "brief": "Bill, fair e mean: três palavras que confundem muita gente. Pausa o vídeo, chuta, e depois confere a resposta.",
    "date": "2026-11-23",
@@ -3509,11 +3568,31 @@
   {
    "id": "fila-40",
    "by": "claude",
-   "date": null,
+   "date": "2026-12-30",
    "format": "desafio de 130 dias",
    "hook": "Começa 2027 com 10 palavras por dia: em 130 dias são 1.300.",
-   "status": "ideia",
+   "status": "feito",
    "title": "Desafio de 130 dias: comece em janeiro",
+   "video": "v52"
+  },
+  {
+   "id": "fila-41",
+   "by": "claude",
+   "date": null,
+   "format": "quiz de palavras",
+   "hook": "Quiz do passado #5: você sabe o passado de come, know e leave?",
+   "status": "ideia",
+   "title": "Quiz do passado #5: come, know, leave",
+   "video": null
+  },
+  {
+   "id": "fila-42",
+   "by": "claude",
+   "date": null,
+   "format": "desafio de 130 dias",
+   "hook": "Uma semana de desafio: 70 palavras. Lembra de quantas?",
+   "status": "ideia",
+   "title": "Desafio 2027: semana 1 (70 palavras)",
    "video": null
   }
  ],

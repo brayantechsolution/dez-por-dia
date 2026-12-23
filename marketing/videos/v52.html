@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Vídeo 52 — Desafio de 130 dias: comece em janeiro</title>
+<style>html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#0F1B2D}</style>
+<script src="lib.js"></script></head>
+<body>
+<script>
+const DURATION = 16;
+// As 4 primeiras palavras do app (words.json), na ordem do dia 1
+const D1 = [
+  { w: 'meeting', pt: 'reunião', s: 'The meeting starts at nine.', t: 'A reunião começa às nove.', e: '👥' },
+  { w: 'available', pt: 'disponível', s: 'Is the doctor available this afternoon?', t: 'O médico está disponível hoje à tarde?', e: '✅' },
+  { w: 'schedule', pt: 'agenda, cronograma', s: 'Can we check the schedule before the meeting?', t: 'Podemos ver a agenda antes da reunião?', e: '🗒️' },
+  { w: 'borrow', p: 'borrowed', pt: 'pegar emprestado', s: 'Can I borrow your pen for a minute?', t: 'Posso pegar sua caneta emprestada por um minuto?', e: '🤝' },
+];
+const CLOCKS = ['07:10', '09:25', '12:40', '18:05'];
+const LIME = 'background:#C6F432;color:#0F1B2D;padding:0 16px;border-radius:16px';
+
+// ---- 1. Gancho + folha do calendário ----
+const hook = el('div', `position:absolute;left:70px;right:70px;top:260px;text-align:center;font:800 94px/1.15 Inter;color:#fff;letter-spacing:-2px`,
+  `Começa 2027 com <span style="${LIME}">10 palavras</span> por dia`);
+const cal = el('div', `position:absolute;left:290px;width:500px;top:820px;border-radius:44px;overflow:hidden;background:#fff;box-shadow:0 40px 90px rgba(0,0,0,.5);text-align:center;font-family:Inter`);
+el('div', `background:${C.lime};color:${C.navy};font:900 64px/1 Inter;letter-spacing:6px;padding:34px 0 30px`, 'JAN 2027', cal);
+el('div', `color:${C.navy};font:900 280px/1 Inter;letter-spacing:-10px;padding:30px 0 0`, '1', cal);
+el('div', `color:${C.muted};font:700 50px/1 Inter;padding:20px 0 44px`, 'dia 1 de 130', cal);
+const calEmoji = el('div', `position:absolute;left:740px;top:760px;font-size:130px;line-height:1;font-family:'Noto Color Emoji'`, '🎆');
+
+// ---- 2. A conta ----
+const capMath = caption('A conta é *simples* 👇', 260);
+const rows = [
+  ['10', 'palavras por dia'],
+  ['× 130', 'dias'],
+].map(([n, l], k) => {
+  const r = el('div', `position:absolute;left:120px;right:120px;top:${560 + k * 250}px;display:flex;align-items:baseline;gap:34px;opacity:0`);
+  el('div', `font:900 150px/1 Inter;color:#fff;letter-spacing:-5px;white-space:nowrap`, n, r);
+  el('div', `font:700 58px/1.1 Inter;color:${C.grey}`, l, r);
+  return r;
+});
+const rule = el('div', `position:absolute;left:120px;right:120px;top:1080px;height:8px;border-radius:4px;background:${C.lime};transform-origin:left;opacity:0`);
+const total = el('div', `position:absolute;left:0;right:0;top:1150px;text-align:center;opacity:0`);
+const totalNum = el('div', `font:900 230px/1 Inter;color:${C.lime};letter-spacing:-8px`, '0', total);
+el('div', `font:800 72px/1.1 Inter;color:#fff;margin-top:14px`, 'palavras em inglês', total);
+
+// ---- 3. Dia 1 no celular ----
+const capDay = caption('Dia 1: *1º de janeiro* 🎆', 200);
+const ph = phone(240, 560, 600, 1272);
+ph.body.style.opacity = 0;
+const ls = lockScreen(ph.screen, ph.w, ph.h);
+ls.date.textContent = 'Sex, 1 de janeiro';
+const T1 = 8.0, STEP = 1.05;
+
+// ---- 4. Linha de chegada ----
+const capEnd = caption('Dia 130: *10 de maio* 🏁', 520);
+const finish = el('div', `position:absolute;left:0;right:0;top:820px;text-align:center;opacity:0`);
+el('div', `font:900 200px/1 Inter;color:${C.lime};letter-spacing:-7px`, '1.300', finish);
+el('div', `font:700 62px/1.2 Inter;color:#fff;margin-top:16px`, 'palavras aprendidas', finish);
+const capJoin = caption('Comenta *2027* se topa 👇', 1180);
+const card = endCard(document.body);
+
+let key = -1;
+function render(t) {
+  document.body.style.background = t < 3.6 ? GROUNDS[0] : t < 8 ? GROUNDS[5] : t < 12.4 ? GROUNDS[0] : GROUNDS[1];
+
+  // 1. gancho (no primeiro quadro)
+  const h = 1 - prog(t, 3.4, 3.6);
+  show(hook, h, 0, 1 + 0.03 * Math.sin(t * 2.5));
+  show(cal, h, (1 - out(prog(t, 0, 0.5))) * 60 * (t > 0.01 ? 1 : 0), 0.94 + 0.06 * back(prog(t, 0.05, 0.6)));
+  show(calEmoji, h * prog(t, 0.6, 0.9), 0, 0.6 + 0.4 * back(prog(t, 0.6, 1.1)));
+  calEmoji.style.transform += ` rotate(${Math.sin(t * 3) * 8}deg)`;
+
+  // 2. a conta
+  popCaption(capMath, t, 3.6, 7.9);
+  rows.forEach((r, k) => {
+    const a = 3.8 + k * 0.6;
+    show(r, win(t, a, 7.9, 0.2), (1 - out(prog(t, a, a + 0.3))) * 50, 1);
+  });
+  rule.style.opacity = win(t, 5.0, 7.9, 0.2);
+  rule.style.transform = `scaleX(${out(prog(t, 5.0, 5.4))})`;
+  show(total, win(t, 5.3, 7.9, 0.2), 0, 0.9 + 0.1 * back(prog(t, 5.3, 5.7)));
+  totalNum.textContent = Math.round(1300 * out(prog(t, 5.3, 6.5))).toLocaleString('pt-BR');
+
+  // 3. dia 1 no celular
+  popCaption(capDay, t, 8.0, 12.3);
+  const pa = win(t, 8.0, 12.4, 0.25);
+  ph.body.style.opacity = pa;
+  ph.body.style.transform = `translateY(${(1 - out(prog(t, 8.0, 8.5))) * 260}px)`;
+  const i = Math.max(0, Math.min(3, Math.floor((t - T1) / STEP)));
+  if (i !== key) { ls.set(D1[i], i + 1, i + 1, i); ls.clock.textContent = CLOCKS[i]; key = i; }
+  const st = T1 + i * STEP;
+  const pop = out(prog(t, st, st + 0.25));
+  ls.block.style.opacity = pop; ls.emoji.style.opacity = pop;
+  ls.block.style.transform = `translateY(${(1 - pop) * 40}px)`;
+  ls.emoji.style.transform = `scale(${0.7 + 0.3 * back(prog(t, st, st + 0.45))})`;
+
+  // 4. chegada
+  popCaption(capEnd, t, 12.4, 14.3);
+  show(finish, win(t, 12.6, 14.3, 0.2), 0, 0.85 + 0.15 * back(prog(t, 12.6, 13.0)));
+  popCaption(capJoin, t, 13.0, 14.3);
+
+  playEnd(card, t, 14.3);
+}
+render(0);
+</script>
+</body></html>
