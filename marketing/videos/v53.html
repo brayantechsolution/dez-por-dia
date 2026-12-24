@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Vídeo 53 — POV no hotel: check in, elevator, room, towel</title>
+<style>html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#0F1B2D}</style>
+<script src="lib.js"></script></head>
+<body>
+<script>
+const DURATION = 18;
+// palavras, traduções e frases (s/t) do words.json; "who"/"line" é a fala na cena do hotel (a própria frase do app)
+const WS = [
+  { w: 'check in', pt: 'fazer o check-in', e: '🛎️', s: 'We can check in at the hotel at two.', t: 'Podemos fazer o check-in no hotel às duas.',
+    who: 'VOCÊ', face: '🙋', clock: '13:55', short: 'check-in' },
+  { w: 'elevator', pt: 'elevador', e: '🛗', s: 'Take the elevator to the fifth floor.', t: 'Pegue o elevador até o quinto andar.',
+    who: 'RECEPÇÃO', face: '💁', clock: '14:02', short: 'elevador' },
+  { w: 'room', pt: 'cômodo, quarto, sala', e: '🛏️', s: 'Our hotel room has a beautiful view.', t: 'Nosso quarto de hotel tem uma vista linda.',
+    who: 'VOCÊ', face: '🙋', clock: '14:10', short: 'quarto' },
+  { w: 'towel', pt: 'toalha', e: '🏖️', s: "Don't forget your towel. We're going to the beach.", t: 'Não esqueça sua toalha. Vamos à praia.',
+    who: 'VOCÊ', face: '🙋', clock: '23:20', short: 'toalha' },
+];
+const N = WS.length;
+const W0 = 1.2, WL = 2.8, SUM = W0 + WL * N, END = SUM + 2.6;   // SUM = 12.4, END = 15.0
+
+const bg = el('div', `position:absolute;inset:0;background:${C.navy}`);
+
+// celular com a tela de bloqueio do app
+const ph = phone(240, 620, 600, 1272);
+const ls = lockScreen(ph.screen, ph.w, ph.h);
+ls.date.textContent = 'Qui, 31 de dezembro';
+
+// balão da fala no hotel, acima do celular
+const bub = el('div', `position:absolute;left:100px;right:100px;top:350px;min-height:180px;padding:24px 36px;border-radius:34px;background:#1C2B44;
+  box-shadow:0 24px 60px rgba(0,0,0,.45), inset 0 0 0 3px ${C.line};font-family:Inter;color:#fff;opacity:0;
+  display:flex;align-items:center;gap:28px;box-sizing:border-box`);
+const bFace = el('div', `font-family:'Noto Color Emoji';font-size:84px;line-height:1`, '', bub);
+const bText = el('div', `flex:1`, '', bub);
+const bWho = el('div', `font:700 28px Inter;color:${C.grey};letter-spacing:2px`, '', bText);
+const bLine = el('div', `margin-top:8px;font:800 46px/1.18 Inter`, '', bText);
+
+const caps = [
+  [caption('POV: o check-in no hotel *em inglês* 🏨', 110), -0.4, W0 + WL - 0.1],
+  [caption('Elevador é *elevator* 🛗', 160), W0 + WL + 0.1, W0 + WL * 2 - 0.1],
+  [caption('Quarto é *room* 🛏️', 160), W0 + WL * 2 + 0.1, W0 + WL * 3 - 0.1],
+  [caption('Toalha é *towel* 🏖️', 160), W0 + WL * 3 + 0.1, SUM - 0.1],
+  [caption('Qual você *já sabia?* 👇', 330), SUM, END],
+];
+
+// resumo
+const sum = el('div', `position:absolute;left:90px;right:90px;top:580px;font-family:Inter;opacity:0`);
+const sumRows = WS.map(p => el('div', `display:flex;justify-content:space-between;align-items:center;padding:34px 0;border-bottom:2px solid ${C.line}`,
+  `<span style="font:900 74px Inter;color:${C.lime}"><span style="font-family:'Noto Color Emoji';font-size:60px;margin-right:24px">${p.e}</span>${p.w}</span><span style="font:700 52px Inter;color:${C.grey}">${p.short}</span>`, sum));
+
+const end = endCard(document.body);
+
+let key = -1;
+function render(t) {
+  for (const [c, a, b] of caps) popCaption(c, t, a, b);
+
+  // gancho: celular, balão e primeira palavra já na tela no quadro 0
+  const i = Math.min(N - 1, Math.max(0, Math.floor((t - W0) / WL)));
+  const r = t < W0 ? 0 : t - W0 - i * WL;
+  if (key !== i) {
+    const p = WS[i];
+    ls.set(p, i + 1, i + 1, i);
+    ls.clock.textContent = p.clock;
+    bFace.textContent = p.face; bWho.textContent = p.who; bLine.textContent = p.s;
+    bub.style.background = p.who === 'RECEPÇÃO' ? '#2A2440' : '#1C2B44';
+    bg.style.background = GROUNDS[i % GROUNDS.length];
+    key = i;
+  }
+  const inWords = t < SUM;
+  if (inWords) {
+    const first = t < W0 + 0.8 && i === 0;   // a 1ª palavra já está na tela desde o quadro 0
+    const mi = first ? 1 : out(prog(r, 0, 0.35));
+    const mo = 1 - prog(t, SUM - 0.2, SUM);
+    bub.style.opacity = Math.min(mi, mo);
+    const dir = WS[i].who === 'RECEPÇÃO' ? -1 : 1;
+    bub.style.transform = `translateX(${(1 - mi) * 80 * dir}px) scale(${0.92 + 0.08 * back(first ? 1 : prog(r, 0, 0.4))})`;
+    const bi = first ? 1 : out(prog(r, 0.25, 0.65));
+    ls.block.style.opacity = bi;
+    ls.block.style.transform = `translateY(${(1 - bi) * 40}px)`;
+    ls.emoji.style.transform = `scale(${first ? 1 + 0.04 * Math.sin(t * 5) : 0.7 + 0.3 * back(prog(r, 0.2, 0.6))})`;
+  }
+  ph.body.style.opacity = inWords ? 1 : 1 - prog(t, SUM, SUM + 0.25);
+  if (!inWords) bub.style.opacity = 0;
+
+  if (t >= SUM) bg.style.background = C.navy;
+  sum.style.opacity = win(t, SUM, END, 0.3);
+  sumRows.forEach((rw, k) => {
+    const q = out(prog(t, SUM + 0.15 + k * 0.12, SUM + 0.5 + k * 0.12));
+    rw.style.opacity = q; rw.style.transform = `translateX(${(1 - q) * 100}px)`;
+  });
+  playEnd(end, t, END);
+}
+document.body.appendChild(end.root);
+render(0);
+</script>
+</body></html>

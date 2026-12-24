@@ -1,8 +1,8 @@
 {
- "updated": "23/12/2026 18:54",
+ "updated": "24/12/2026 07:25",
  "agent": {
-  "message": "Reel do dia (v45, Falsos amigos #6: office, stranger, data) postado no Instagram às 19h.",
-  "when": "23 dez"
+  "message": "Vídeo v53 (POV no hotel: check in, elevator, room, towel, 18 s) pronto e anexado; dia 31/12 criado no calendário com as três legendas. Calendário cheio até 31/12 e nova ideia na fila (de volta ao trabalho em janeiro).",
+  "when": "24 dez"
  },
  "posts": [
   {
@@ -2448,6 +2448,53 @@
    },
    "title": "Desafio de 130 dias: comece em janeiro",
    "video": "v52"
+  },
+  {
+   "id": "2026-12-31",
+   "date": "2026-12-31",
+   "hook": "POV: o check-in no hotel em inglês 🏨",
+   "note": "Quinta, véspera de Ano Novo: viagem de Réveillon, do check-in à praia à meia-noite. Usa a ideia fila-39 (POV no hotel); 'key' e 'breakfast' saíram porque as frases do app não são de hotel (e breakfast já esteve no v46), entraram elevator e towel com frases do words.json. Aeroporto (fila-38) segue na fila, porque já apareceu no v22 e no v32.",
+   "platforms": {
+    "instagram": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#inglesonline",
+      "#dicasdeingles",
+      "#vocabularioingles",
+      "#viagem"
+     ],
+     "text": "POV: o check-in no hotel em inglês 🏨 Do balcão até a praia na virada: check in, elevator, room e towel. 4 palavras que o 10 por Dia mostra direto na tela de bloqueio.\n\nManda pra quem vai passar o Réveillon viajando.\nSiga pra saber quando o app lança 🚀",
+     "time": "19:00",
+     "views": null
+    },
+    "tiktok": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#inglesfacil",
+      "#dicasdeingles",
+      "#ingles",
+      "#viagem"
+     ],
+     "text": "POV: Réveillon fora e o check-in é em inglês 🏨 check in, elevator, room e towel, com as frases que o 10 por Dia mostra na tela de bloqueio.\n\nQual dessas você já sabia? Comenta 👇\nSiga pra saber quando o app lança 🚀",
+     "time": "20:00",
+     "views": null
+    },
+    "youtube": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#ingles",
+      "#shorts"
+     ],
+     "text": "POV: check-in no hotel em inglês 🏨 (4 palavras)",
+     "time": "12:00",
+     "views": null
+    }
+   },
+   "title": "POV no hotel: check in, elevator, room, towel",
+   "video": "v53"
   }
  ],
  "videos": {
@@ -3027,6 +3074,18 @@
    "id": "v52",
    "src": "videos/v52.mp4"
   },
+  "v53": {
+   "brief": "Mesmo formato do v49: balão com a fala (🙋 você ou 💁 recepção) acima do celular e a tela de bloqueio do app com a palavra e a mesma frase, em 31 de dezembro. check in 🛎️ (We can check in at the hotel at two.), elevator 🛗 (Take the elevator to the fifth floor.), room 🛏️ (Our hotel room has a beautiful view.) e towel 🏖️ às 23:20 (Don't forget your towel. We're going to the beach.). Depois o resumo das quatro, 'Qual você já sabia?' e o cartão final.",
+   "date": "2026-12-31",
+   "duration": "18 s",
+   "file": "v53-pov-hotel.mp4",
+   "hook": "POV: o check-in no hotel em inglês 🏨",
+   "order": 53,
+   "status": "pronto",
+   "title": "POV no hotel: check in, elevator, room, towel",
+   "id": "v53",
+   "src": "videos/v53.mp4"
+  },
   "v6": {
    "brief": "Bill, fair e mean: três palavras que confundem muita gente. Pausa o vídeo, chuta, e depois confere a resposta.",
    "date": "2026-11-23",
@@ -3558,12 +3617,12 @@
   {
    "id": "fila-39",
    "by": "claude",
-   "date": null,
+   "date": "2026-12-31",
    "format": "POV",
    "hook": "POV: o check-in no hotel em inglês 🏨",
-   "status": "ideia",
+   "status": "feito",
    "title": "POV no hotel: room, key, breakfast, check out",
-   "video": null
+   "video": "v53"
   },
   {
    "id": "fila-40",
@@ -3594,6 +3653,14 @@
    "status": "ideia",
    "title": "Desafio 2027: semana 1 (70 palavras)",
    "video": null
+  },
+  {
+   "id": "fila-43",
+   "by": "claude",
+   "format": "palavras por tema",
+   "hook": "Voltou ao trabalho? 5 palavras em inglês pra primeira semana.",
+   "status": "ideia",
+   "title": "Palavras por tema: de volta ao trabalho em janeiro"
   }
  ],
  "setup": {
