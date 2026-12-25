@@ -1,8 +1,8 @@
 {
- "updated": "24/12/2026 18:54",
+ "updated": "25/12/2026 07:25",
  "agent": {
-  "message": "Reel do dia (v46, refeições) postado no Instagram às 18h53 (media id 18114581210213194).",
-  "when": "24 dez"
+  "message": "Vídeo v54 (Quiz do passado #5: come, know, leave) pronto e no calendário de sex, 1º/01 (ideia fila-41); calendário agora vai até 1º/01 e entrou a ideia fila-44 (calendário).",
+  "when": "25 dez"
  },
  "posts": [
   {
@@ -2495,6 +2495,53 @@
    },
    "title": "POV no hotel: check in, elevator, room, towel",
    "video": "v53"
+  },
+  {
+   "id": "2027-01-01",
+   "date": "2027-01-01",
+   "hook": "Come, know, leave: você sabe o passado?",
+   "note": "Sexta, 1º de janeiro (feriado): quinta parte do quiz do passado (v28, v35, v43, v50), mesmo formato. Usa a ideia fila-41. Verbos do app: come → came (errada: comed), know → knew (pegadinha: known) e leave → left (errada: leaved). A demonstração usa a frase 'We left the party at midnight', que combina com a virada. Aeroporto (fila-38) segue na fila porque passport, flight, gate, luggage e delay já saíram no v22 e no v32; 'de volta ao trabalho' (fila-43) fica melhor para segunda, 4/1.",
+   "platforms": {
+    "instagram": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#inglesonline",
+      "#dicasdeingles",
+      "#vocabularioingles",
+      "#verbosirregulares"
+     ],
+     "text": "Quiz do passado #5: come vira came, know vira knew (e não known!) e leave vira left. We left the party at midnight = Saímos da festa à meia-noite. No app, depois das 10 palavras do dia, elas voltam numa frase no passado, direto na tela de bloqueio.\n\nManda pra quem ainda fala leaved.\nSiga pra saber quando o app lança 🚀",
+     "time": "19:00",
+     "views": null
+    },
+    "tiktok": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#inglesfacil",
+      "#dicasdeingles",
+      "#ingles",
+      "#verbosirregulares"
+     ],
+     "text": "Come, know, leave: qual é o passado? Come vira came (nada de comed), know vira knew (known é pegadinha!) e leave vira left (nada de leaved). My friends came over for dinner = Meus amigos vieram jantar em casa. No app, a palavra volta na frase no passado.\n\nQuantas você acertou de primeira? 👇\nSiga pra saber quando o app lança 🚀",
+     "time": "20:00",
+     "views": null
+    },
+    "youtube": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#ingles",
+      "#shorts"
+     ],
+     "text": "Passado em inglês: come, know e leave (came, knew, left)",
+     "time": "12:00",
+     "views": null
+    }
+   },
+   "title": "Quiz do passado #5: come, know, leave",
+   "video": "v54"
   }
  ],
  "videos": {
@@ -3086,6 +3133,18 @@
    "id": "v53",
    "src": "videos/v53.mp4"
   },
+  "v54": {
+   "brief": "Mesmo formato do v50: três verbos irregulares do app, contagem de 3 segundos num anel e duas opções. come → came (errada: comed), know → knew (pegadinha: known), leave → left (errada: leaved). Cada resposta mostra a frase no passado do app: My friends came over for dinner / I knew the answer, but I was shy / We left the party at midnight. Depois, a tela de bloqueio na rodada 'Revisão no passado' (leave · left) em 1º de janeiro, o resumo dos três, 'Quantas você acertou? Comenta' e o cartão final.",
+   "date": "2027-01-01",
+   "duration": "22 s",
+   "file": "v54-quiz-do-passado-5.mp4",
+   "hook": "Come, know, leave: você sabe o passado?",
+   "order": 54,
+   "status": "pronto",
+   "title": "Quiz do passado #5: come, know, leave",
+   "id": "v54",
+   "src": "videos/v54.mp4"
+  },
   "v6": {
    "brief": "Bill, fair e mean: três palavras que confundem muita gente. Pausa o vídeo, chuta, e depois confere a resposta.",
    "date": "2026-11-23",
@@ -3637,12 +3696,12 @@
   {
    "id": "fila-41",
    "by": "claude",
-   "date": null,
+   "date": "2027-01-01",
    "format": "quiz de palavras",
    "hook": "Quiz do passado #5: você sabe o passado de come, know e leave?",
-   "status": "ideia",
+   "status": "feito",
    "title": "Quiz do passado #5: come, know, leave",
-   "video": null
+   "video": "v54"
   },
   {
    "id": "fila-42",
@@ -3661,6 +3720,16 @@
    "hook": "Voltou ao trabalho? 5 palavras em inglês pra primeira semana.",
    "status": "ideia",
    "title": "Palavras por tema: de volta ao trabalho em janeiro"
+  },
+  {
+   "id": "fila-44",
+   "by": "claude",
+   "date": null,
+   "format": "palavras por tema",
+   "hook": "Calendário novo, palavras novas: 5 em inglês pra organizar 2027.",
+   "status": "ideia",
+   "title": "Palavras por tema: o calendário (Monday, week, month, weekend, holiday)",
+   "video": null
   }
  ],
  "setup": {
