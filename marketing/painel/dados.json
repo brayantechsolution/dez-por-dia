@@ -1,8 +1,8 @@
 {
- "updated": "25/12/2026 18:54",
+ "updated": "26/12/2026 07:25",
  "agent": {
-  "message": "Reel do dia (v47: metas de 2027) postado no Instagram às 18:53 (Brasília).",
-  "when": "25 dez"
+  "message": "Vídeo v55 (palavras do calendário: Monday, week, month, weekend, holiday) pronto e agendado para sáb, 2/1; calendário com 7 dias à frente e uma ideia nova na fila (falsos amigos #8).",
+  "when": "26 dez"
  },
  "posts": [
   {
@@ -2542,6 +2542,53 @@
    },
    "title": "Quiz do passado #5: come, know, leave",
    "video": "v54"
+  },
+  {
+   "id": "2027-01-02",
+   "date": "2027-01-02",
+   "hook": "Calendário novo: 5 palavras em inglês 📅",
+   "note": "Sábado, 2 de janeiro: primeiro fim de semana do ano, com o calendário novo na parede. Usa a ideia fila-44, mesmo formato do v47 (celular com a tela de bloqueio e cartão acima). Palavras e frases do words.json: Monday, week, month, weekend e holiday. Troquei dois emojis do app que não combinavam no vídeo: Monday 🌙 → 💼 e holiday 🎌 → 🎉. 'De volta ao trabalho' (fila-43) segue guardada para segunda, 4/1; aeroporto (fila-38) segue na fila.",
+   "platforms": {
+    "instagram": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#inglesonline",
+      "#dicasdeingles",
+      "#vocabularioingles",
+      "#calendario"
+     ],
+     "text": "Calendário novo: 5 palavras em inglês pra organizar 2027 📅 Monday, week, month, weekend e holiday, com as frases que o 10 por Dia mostra direto na tela de bloqueio. See you after the weekend! = Até depois do fim de semana!\n\nManda pra quem já está contando os feriados de 2027.\nSiga pra saber quando o app lança 🚀",
+     "time": "11:00",
+     "views": null
+    },
+    "tiktok": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#inglesfacil",
+      "#dicasdeingles",
+      "#ingles",
+      "#calendario"
+     ],
+     "text": "Calendário novo, palavras novas 📅 Monday (segunda), week (semana), month (mês), weekend (fim de semana) e holiday (feriado). Monday is a holiday, so the bank is closed = Segunda é feriado, então o banco está fechado.\n\nQual dessas você já sabia? Comenta 👇\nSiga pra saber quando o app lança 🚀",
+     "time": "18:00",
+     "views": null
+    },
+    "youtube": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#ingles",
+      "#shorts"
+     ],
+     "text": "Calendário em inglês: Monday, week, month, weekend e holiday 📅",
+     "time": "11:00",
+     "views": null
+    }
+   },
+   "title": "Palavras por tema: o calendário",
+   "video": "v55"
   }
  ],
  "videos": {
@@ -3145,6 +3192,18 @@
    "id": "v54",
    "src": "videos/v54.mp4"
   },
+  "v55": {
+   "brief": "Mesmo formato do v47: o celular com a tela de bloqueio do app (Sáb, 2 de janeiro) e um cartão 'PALAVRA X DE 5' acima. Cinco palavras do app: Monday (I start my new job on Monday.), week (I work five days a week.), month (The rent is due at the start of the month.), weekend (See you after the weekend!) e holiday (Monday is a holiday, so the bank is closed.). Fecha com o resumo das cinco, 'Quantas você já sabia?' e o cartão final.",
+   "date": "2027-01-02",
+   "duration": "18 s",
+   "file": "v55-palavras-calendario.mp4",
+   "hook": "Calendário novo: 5 palavras em inglês 📅",
+   "order": 55,
+   "status": "pronto",
+   "title": "Palavras por tema: o calendário",
+   "id": "v55",
+   "src": "videos/v55.mp4"
+  },
   "v6": {
    "brief": "Bill, fair e mean: três palavras que confundem muita gente. Pausa o vídeo, chuta, e depois confere a resposta.",
    "date": "2026-11-23",
@@ -3724,11 +3783,21 @@
   {
    "id": "fila-44",
    "by": "claude",
-   "date": null,
+   "date": "2027-01-02",
    "format": "palavras por tema",
    "hook": "Calendário novo, palavras novas: 5 em inglês pra organizar 2027.",
-   "status": "ideia",
+   "status": "feito",
    "title": "Palavras por tema: o calendário (Monday, week, month, weekend, holiday)",
+   "video": "v55"
+  },
+  {
+   "id": "fila-45",
+   "by": "claude",
+   "date": null,
+   "format": "falsos cognatos",
+   "hook": "Parents não é parentes. Você sabia?",
+   "status": "ideia",
+   "title": "Falsos amigos #8: parents, library, push",
    "video": null
   }
  ],
