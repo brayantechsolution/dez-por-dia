@@ -1,7 +1,7 @@
 {
- "updated": "26/12/2026 07:25",
+ "updated": "26/12/2026 10:54",
  "agent": {
-  "message": "Vídeo v55 (palavras do calendário: Monday, week, month, weekend, holiday) pronto e agendado para sáb, 2/1; calendário com 7 dias à frente e uma ideia nova na fila (falsos amigos #8).",
+  "message": "Reel do dia (v48, quiz hungry/thirsty/tired/bored) postado no Instagram às 10h53.",
   "when": "26 dez"
  },
  "posts": [
@@ -2221,7 +2221,7 @@
    "note": "Sábado: quiz no formato do v43 (contagem de 3 s e duas opções), agora com quatro palavras de como a pessoa está. Cada errada é uma pegadinha de som parecido: angry (com raiva), thirty (trinta), tirado e bordado. Frases do app; sleepy trocado por bored porque não está no words.json. Pergunte nos comentários quantas a pessoa acertou.",
    "platforms": {
     "instagram": {
-     "status": "pendente",
+     "status": "postado",
      "tags": [
       "#aprenderingles",
       "#inglesonline",
