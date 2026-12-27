@@ -1,8 +1,8 @@
 {
- "updated": "26/12/2026 10:58",
+ "updated": "27/12/2026 07:26",
  "agent": {
-  "message": "Reel do dia (v48, quiz hungry/thirsty/tired/bored) postado no Instagram às 10h53. Views não atualizadas: o Windsor.ai pausou as leituras porque o plano grátis aceita 1 conta e há 3 ligadas (Instagram, TikTok, YouTube).",
-  "when": "26 dez"
+  "message": "Vídeo v56 (Falsos amigos #8: advise, grade, balance, 15 s) pronto e anexado; agendado para domingo, 3/1, com as três legendas. Calendário com 7 dias à frente; nova ideia na fila: falsos amigos #9 (discuss x argue).",
+  "when": "27 dez"
  },
  "posts": [
   {
@@ -2589,6 +2589,53 @@
    },
    "title": "Palavras por tema: o calendário",
    "video": "v55"
+  },
+  {
+   "id": "2027-01-03",
+   "date": "2027-01-03",
+   "hook": "Advise não é avisar. Você sabia?",
+   "note": "Domingo, 3 de janeiro: oitava parte dos falsos amigos (v7, v10, v23, v30, v38, v45, v51), mesmo formato do v51. Usa a ideia fila-45, mas parents, library e push já tinham saído no v7 e no v10, então troquei por advise, grade e balance, com frases do words.json (balance usa a frase no passado, 'I checked my balance at the ATM', que mostra o sentido de saldo). Emojis: grade 🅰️ → 📝 e balance ⚖️ → 🏧, porque ⚖️ é justamente a balança. 'De volta ao trabalho' (fila-43) segue para segunda, 4/1.",
+   "platforms": {
+    "instagram": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#inglesonline",
+      "#dicasdeingles",
+      "#vocabularioingles",
+      "#falsoscognatos"
+     ],
+     "text": "Falsos amigos #8: advise não é avisar, é aconselhar. Grade não é grade de ferro, é nota na escola. E balance não é balança: é saldo (ou equilíbrio). I checked my balance at the ATM = Conferi meu saldo no caixa eletrônico. O 10 por Dia mostra palavras assim direto na tela de bloqueio.\n\nManda pra quem vive confundindo advise com avisar.\nSiga pra saber quando o app lança 🚀",
+     "time": "11:00",
+     "views": null
+    },
+    "tiktok": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#inglesfacil",
+      "#dicasdeingles",
+      "#ingles",
+      "#falsoscognatos"
+     ],
+     "text": "Advise não é avisar 😳 advise = aconselhar (avisar é warn), grade = nota (grade de ferro é fence) e balance = saldo (balança é scale). The doctor advised me to rest = O médico me aconselhou a descansar.\n\nQual desses já te enganou? Comenta 👇\nSiga pra saber quando o app lança 🚀",
+     "time": "18:00",
+     "views": null
+    },
+    "youtube": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#ingles",
+      "#shorts"
+     ],
+     "text": "Falsos cognatos em inglês: advise, grade e balance",
+     "time": "11:00",
+     "views": null
+    }
+   },
+   "title": "Falsos amigos #8: advise, grade, balance",
+   "video": "v56"
   }
  ],
  "videos": {
@@ -3204,6 +3251,18 @@
    "id": "v55",
    "src": "videos/v55.mp4"
   },
+  "v56": {
+   "brief": "Mesmo formato do v51: um cartão por palavra com 'FALSO AMIGO X DE 3', emoji, a palavra, o falso riscado em vermelho, o certo com ✅ e a frase do app. advise 🦉 (❌ avisar → ✅ aconselhar; The doctor advised me to rest.), grade 📝 (❌ grade de ferro → ✅ nota; She got good grades this year.) e balance 🏧 (❌ balança → ✅ saldo; I checked my balance at the ATM.). Legendas: 'Advise não é avisar', 'Grade (cerca) é fence', 'Balança é scale'. Fecha com o resumo das três, 'Salva pra não errar mais' e o cartão final.",
+   "date": "2027-01-03",
+   "duration": "15 s",
+   "file": "v56-falsos-amigos-8.mp4",
+   "hook": "Advise não é avisar. Você sabia?",
+   "order": 56,
+   "status": "pronto",
+   "title": "Falsos amigos #8: advise, grade, balance",
+   "id": "v56",
+   "src": "videos/v56.mp4"
+  },
   "v6": {
    "brief": "Bill, fair e mean: três palavras que confundem muita gente. Pausa o vídeo, chuta, e depois confere a resposta.",
    "date": "2026-11-23",
@@ -3793,11 +3852,21 @@
   {
    "id": "fila-45",
    "by": "claude",
+   "date": "2027-01-03",
+   "format": "falsos cognatos",
+   "hook": "Advise não é avisar. Você sabia?",
+   "status": "feito",
+   "title": "Falsos amigos #8: advise, grade, balance",
+   "video": "v56"
+  },
+  {
+   "id": "fila-46",
+   "by": "claude",
    "date": null,
    "format": "falsos cognatos",
-   "hook": "Parents não é parentes. Você sabia?",
+   "hook": "Discutir com alguém não é discuss. Sabia?",
    "status": "ideia",
-   "title": "Falsos amigos #8: parents, library, push",
+   "title": "Falsos amigos #9: discuss x argue",
    "video": null
   }
  ],
