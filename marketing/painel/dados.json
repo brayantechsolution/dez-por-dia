@@ -1,8 +1,8 @@
 {
- "updated": "27/12/2026 10:58",
+ "updated": "28/12/2026 07:26",
  "agent": {
-  "message": "Reel do dia (v49, POV no restaurante) postado no Instagram às 10h53. Views não atualizadas: o Windsor.ai pausou as leituras (plano grátis aceita 1 conta e há 3 ligadas: Instagram, TikTok e YouTube).",
-  "when": "27 dez"
+  "message": "Vídeo v57 (de volta ao trabalho: alarm, early, password, task, team, 18 s) pronto e anexado; agendado para segunda, 4/1, com as três legendas. Calendário com 7 dias à frente; nova ideia fila-47 (POV no caminho do trabalho).",
+  "when": "28 dez"
  },
  "posts": [
   {
@@ -2636,6 +2636,53 @@
    },
    "title": "Falsos amigos #8: advise, grade, balance",
    "video": "v56"
+  },
+  {
+   "id": "2027-01-04",
+   "date": "2027-01-04",
+   "hook": "Voltou ao trabalho? 5 palavras em inglês 💼",
+   "note": "Segunda, 4 de janeiro: primeiro dia útil depois das festas. Usa a ideia fila-43, mesmo formato do v55 (celular com a tela de bloqueio e cartão acima), contando a manhã: 06:00 alarm, 06:10 early, 08:30 password (a senha esquecida depois das férias), 09:00 task e 10:00 team. Palavras e frases do words.json, evitando as que já saíram no v18, v26 e v37 (meeting, deadline, boss, coworker, email…). Troquei o emoji de team 🤜 → 👥. Aeroporto (fila-38), desafio semana 1 (fila-42) e falsos amigos #9 (fila-46) seguem na fila.",
+   "platforms": {
+    "instagram": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#inglesonline",
+      "#dicasdeingles",
+      "#vocabularioingles",
+      "#inglesnotrabalho"
+     ],
+     "text": "De volta ao trabalho: 5 palavras em inglês pra primeira semana 💼 alarm, early, password, task e team, com as frases que o 10 por Dia mostra direto na tela de bloqueio. I have many tasks to finish today = Tenho muitas tarefas para terminar hoje.\n\nManda pra quem esqueceu a senha do computador depois das férias.\nSiga pra saber quando o app lança 🚀",
+     "time": "19:00",
+     "views": null
+    },
+    "tiktok": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#inglesfacil",
+      "#dicasdeingles",
+      "#ingles",
+      "#inglesnotrabalho"
+     ],
+     "text": "Primeira segunda do ano 💼 alarm (despertador), early (cedo), password (senha), task (tarefa) e team (equipe). I forgot my password = Esqueci minha senha. Quem nunca depois das férias? 😅\n\nQual dessas você usa no trabalho? Comenta 👇\nSiga pra saber quando o app lança 🚀",
+     "time": "20:00",
+     "views": null
+    },
+    "youtube": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#ingles",
+      "#shorts"
+     ],
+     "text": "Inglês para voltar ao trabalho: alarm, early, password, task e team 💼",
+     "time": "12:00",
+     "views": null
+    }
+   },
+   "title": "Palavras por tema: de volta ao trabalho",
+   "video": "v57"
   }
  ],
  "videos": {
@@ -3263,6 +3310,18 @@
    "id": "v56",
    "src": "videos/v56.mp4"
   },
+  "v57": {
+   "brief": "Mesmo formato do v55: o celular com a tela de bloqueio do app (Seg, 4 de janeiro) e um cartão 'PALAVRA X DE 5' acima, contando a manhã de volta ao trabalho. Cinco palavras do app: alarm (I set my alarm for six.), early (I wake up early on weekdays.), password (I forgot my password.), task (I have many tasks to finish today.) e team (Our team works very well together.). Fecha com o resumo das cinco, 'Quantas você já sabia?' e o cartão final.",
+   "date": "2027-01-04",
+   "duration": "18 s",
+   "file": "v57-de-volta-ao-trabalho.mp4",
+   "hook": "Voltou ao trabalho? 5 palavras em inglês 💼",
+   "order": 57,
+   "status": "pronto",
+   "title": "Palavras por tema: de volta ao trabalho",
+   "id": "v57",
+   "src": "videos/v57.mp4"
+  },
   "v6": {
    "brief": "Bill, fair e mean: três palavras que confundem muita gente. Pausa o vídeo, chuta, e depois confere a resposta.",
    "date": "2026-11-23",
@@ -3834,10 +3893,12 @@
   {
    "id": "fila-43",
    "by": "claude",
+   "date": "2027-01-04",
    "format": "palavras por tema",
    "hook": "Voltou ao trabalho? 5 palavras em inglês pra primeira semana.",
-   "status": "ideia",
-   "title": "Palavras por tema: de volta ao trabalho em janeiro"
+   "status": "feito",
+   "title": "Palavras por tema: de volta ao trabalho em janeiro",
+   "video": "v57"
   },
   {
    "id": "fila-44",
@@ -3867,6 +3928,16 @@
    "hook": "Discutir com alguém não é discuss. Sabia?",
    "status": "ideia",
    "title": "Falsos amigos #9: discuss x argue",
+   "video": null
+  },
+  {
+   "id": "fila-47",
+   "by": "claude",
+   "date": null,
+   "format": "POV",
+   "hook": "POV: você aprendeu 10 palavras só desbloqueando o celular na fila do ônibus.",
+   "status": "ideia",
+   "title": "POV: inglês no caminho do trabalho",
    "video": null
   }
  ],
