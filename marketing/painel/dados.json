@@ -1,8 +1,8 @@
 {
- "updated": "28/12/2026 18:58",
+ "updated": "29/12/2026 07:25",
  "agent": {
-  "message": "Reel do dia (v50, quiz do passado #4) postado no Instagram às 19h. Views não atualizadas: o Windsor.ai pausou as leituras porque o plano grátis aceita 1 conta e há 3 ligadas (Instagram, TikTok, YouTube).",
-  "when": "28 dez"
+  "message": "Vídeo v58 (no aeroporto: airport, ticket, departure, seat, customs) pronto e agendado para terça, 5/1; calendário com 7 dias à frente e nova ideia na fila (palavras com dois sentidos).",
+  "when": "29 dez"
  },
  "posts": [
   {
@@ -2683,6 +2683,53 @@
    },
    "title": "Palavras por tema: de volta ao trabalho",
    "video": "v57"
+  },
+  {
+   "id": "2027-01-05",
+   "date": "2027-01-05",
+   "hook": "No aeroporto? 5 palavras em inglês ✈️",
+   "note": "Terça, 5 de janeiro: fim das férias, volta de viagem. Usa a ideia fila-38, mesmo formato do v57 (celular com a tela de bloqueio e cartão acima). Como flight, gate, luggage e delay já tinham saído no v22 e no v32, troquei por cinco palavras inéditas do words.json: airport, ticket, departure, seat e customs. Emoji de airport no vídeo: ✈️ (no app é 🛫, o mesmo de departure). Falsos amigos #9 (fila-46), POV no ônibus (fila-47) e desafio semana 1 (fila-42) seguem na fila.",
+   "platforms": {
+    "instagram": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#inglesonline",
+      "#dicasdeingles",
+      "#vocabularioingles",
+      "#inglesparaviagem"
+     ],
+     "text": "No aeroporto em inglês: 5 palavras pra não se perder ✈️ airport, ticket, departure, seat e customs, com as frases que o 10 por Dia mostra direto na tela de bloqueio. Check the departure time on your ticket = Confira o horário de partida na sua passagem.\n\nManda pra quem vai viajar pra fora em 2027.\nSiga pra saber quando o app lança 🚀",
+     "time": "19:00",
+     "views": null
+    },
+    "tiktok": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#inglesfacil",
+      "#dicasdeingles",
+      "#ingles",
+      "#inglesparaviagem"
+     ],
+     "text": "Vai viajar? ✈️ airport (aeroporto), ticket (passagem), departure (partida), seat (assento) e customs (alfândega). Is this seat free? = Este lugar está livre? Essa salva no avião 😅\n\nQual dessas você já usou numa viagem? Comenta 👇\nSiga pra saber quando o app lança 🚀",
+     "time": "20:00",
+     "views": null
+    },
+    "youtube": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#ingles",
+      "#shorts"
+     ],
+     "text": "Inglês no aeroporto: airport, ticket, departure, seat e customs ✈️",
+     "time": "12:00",
+     "views": null
+    }
+   },
+   "title": "Palavras por tema: no aeroporto",
+   "video": "v58"
   }
  ],
  "videos": {
@@ -3322,6 +3369,18 @@
    "id": "v57",
    "src": "videos/v57.mp4"
   },
+  "v58": {
+   "brief": "Mesmo formato do v57: o celular com a tela de bloqueio do app (Ter, 5 de janeiro) e um cartão 'PALAVRA X DE 5' acima, contando a viagem do táxi até a alfândega. Cinco palavras do app: airport (The airport is far from the city.), ticket (I bought the tickets yesterday.), departure (Check the departure time on your ticket.), seat (Is this seat free?) e customs (We waited an hour at customs.). Fecha com o resumo das cinco, 'Quantas você já sabia?' e o cartão final.",
+   "date": "2027-01-05",
+   "duration": "18 s",
+   "file": "v58-no-aeroporto.mp4",
+   "hook": "No aeroporto? 5 palavras em inglês ✈️",
+   "order": 58,
+   "status": "pronto",
+   "title": "Palavras por tema: no aeroporto",
+   "id": "v58",
+   "src": "videos/v58.mp4"
+  },
   "v6": {
    "brief": "Bill, fair e mean: três palavras que confundem muita gente. Pausa o vídeo, chuta, e depois confere a resposta.",
    "date": "2026-11-23",
@@ -3843,12 +3902,12 @@
   {
    "id": "fila-38",
    "by": "claude",
-   "date": null,
+   "date": "2027-01-05",
    "format": "palavras por tema",
    "hook": "No aeroporto em inglês: 5 palavras pra não se perder.",
-   "status": "ideia",
-   "title": "Palavras por tema: no aeroporto (flight, gate, boarding, luggage, delay)",
-   "video": null
+   "status": "feito",
+   "title": "Palavras por tema: no aeroporto (airport, ticket, departure, seat, customs)",
+   "video": "v58"
   },
   {
    "id": "fila-39",
@@ -3938,6 +3997,16 @@
    "hook": "POV: você aprendeu 10 palavras só desbloqueando o celular na fila do ônibus.",
    "status": "ideia",
    "title": "POV: inglês no caminho do trabalho",
+   "video": null
+  },
+  {
+   "id": "fila-48",
+   "by": "claude",
+   "date": null,
+   "format": "quiz de palavras",
+   "hook": "Miss é sentir falta… ou perder o ônibus? As duas!",
+   "status": "ideia",
+   "title": "Quiz: palavras com dois sentidos (miss, ride, line)",
    "video": null
   }
  ],
