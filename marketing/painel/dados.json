@@ -1,8 +1,8 @@
 {
- "updated": "29/12/2026 18:58",
+ "updated": "30/12/2026 07:26",
  "agent": {
-  "message": "Reel do dia (v51, Falsos amigos #7) postado no Instagram às 19h. Views não atualizadas: o Windsor.ai pausou as leituras (plano grátis permite 1 conta, há 3 ligadas).",
-  "when": "29 dez"
+  "message": "Vídeo v59 (POV: 10 palavras da família na fila do ônibus, 20 s) pronto e agendado para quarta, 6/01. Calendário cheio até 6/01; o desafio semana 1 (fila-42) ficou para 7/01. Nova ideia: quiz de família além do básico (fila-49).",
+  "when": "30 dez"
  },
  "posts": [
   {
@@ -2730,6 +2730,53 @@
    },
    "title": "Palavras por tema: no aeroporto",
    "video": "v58"
+  },
+  {
+   "id": "2027-01-06",
+   "date": "2027-01-06",
+   "hook": "POV: 10 palavras na fila do ônibus 🚌",
+   "note": "Quarta, 6 de janeiro: dia útil, caminho do trabalho. Usa a ideia fila-47, mesmo formato do v58 (celular com a tela de bloqueio e cartão acima), mas mostrando as 10 palavras de um dia inteiro, uma por desbloqueio, das 07:02 às 07:23. São as palavras 51 a 60 do words.json (o dia 6 do app, tema família), nenhuma usada antes nos vídeos. Emojis trocados no vídeo: family 🏡, sister 👭, son 🧒, daughter 👧, porque os de família com ZWJ saem como caixa na fonte. Deixei o desafio semana 1 (fila-42) para 7/1, que é o 7º dia de janeiro (70 palavras). Falsos amigos #9 (fila-46) e o quiz de dois sentidos (fila-48) seguem na fila.",
+   "platforms": {
+    "instagram": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#inglesonline",
+      "#dicasdeingles",
+      "#vocabularioingles",
+      "#inglesnodiaadia"
+     ],
+     "text": "POV: 10 palavras em inglês só desbloqueando o celular na fila do ônibus 🚌 Cada desbloqueio, uma palavra da família: family, mother, father, brother, sister, son, daughter, husband, wife e friend. She is my best friend = Ela é minha melhor amiga. É assim que o 10 por Dia funciona, direto na tela de bloqueio.\n\nManda pra quem passa meia hora no ponto de ônibus todo dia.\nSiga pra saber quando o app lança 🚀",
+     "time": "19:00",
+     "views": null
+    },
+    "tiktok": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#inglesfacil",
+      "#dicasdeingles",
+      "#ingles",
+      "#inglesnodiaadia"
+     ],
+     "text": "POV: o ônibus atrasou e você aprendeu inglês 🚌 10 desbloqueios na fila = 10 palavras: family, mother, father, brother, sister, son, daughter, husband, wife e friend. My mother calls me every weekend = Minha mãe me liga todo fim de semana.\n\nQuantas dessas você já sabia? Comenta 👇\nSiga pra saber quando o app lança 🚀",
+     "time": "20:00",
+     "views": null
+    },
+    "youtube": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#ingles",
+      "#shorts"
+     ],
+     "text": "POV: 10 palavras em inglês na fila do ônibus (família) 🚌",
+     "time": "12:00",
+     "views": null
+    }
+   },
+   "title": "POV: inglês na fila do ônibus",
+   "video": "v59"
   }
  ],
  "videos": {
@@ -3381,6 +3428,18 @@
    "id": "v58",
    "src": "videos/v58.mp4"
   },
+  "v59": {
+   "brief": "POV no ponto de ônibus: o celular com a tela de bloqueio do app (Qua, 6 de janeiro) e um cartão 'DESBLOQUEIO X DE 10 · Fila do ônibus' acima. Cada desbloqueio mostra uma palavra (1,3 s cada), com o relógio andando de 07:02 a 07:23: as 10 palavras do dia 6 do app, tema família (family, mother, father, brother, sister, son, daughter, husband, wife, friend), com as frases do words.json. Fecha com 'O ônibus chegou: 10 de 10', o resumo em duas colunas, 'Quantas você já sabia?' e o cartão final.",
+   "date": "2027-01-06",
+   "duration": "20 s",
+   "file": "v59-pov-fila-do-onibus.mp4",
+   "hook": "POV: 10 palavras na fila do ônibus 🚌",
+   "order": 59,
+   "status": "pronto",
+   "title": "POV: inglês na fila do ônibus",
+   "id": "v59",
+   "src": "videos/v59.mp4"
+  },
   "v6": {
    "brief": "Bill, fair e mean: três palavras que confundem muita gente. Pausa o vídeo, chuta, e depois confere a resposta.",
    "date": "2026-11-23",
@@ -3992,12 +4051,12 @@
   {
    "id": "fila-47",
    "by": "claude",
-   "date": null,
+   "date": "2027-01-06",
    "format": "POV",
    "hook": "POV: você aprendeu 10 palavras só desbloqueando o celular na fila do ônibus.",
-   "status": "ideia",
+   "status": "feito",
    "title": "POV: inglês no caminho do trabalho",
-   "video": null
+   "video": "v59"
   },
   {
    "id": "fila-48",
@@ -4007,6 +4066,16 @@
    "hook": "Miss é sentir falta… ou perder o ônibus? As duas!",
    "status": "ideia",
    "title": "Quiz: palavras com dois sentidos (miss, ride, line)",
+   "video": null
+  },
+  {
+   "id": "fila-49",
+   "by": "claude",
+   "date": null,
+   "format": "quiz de palavras",
+   "hook": "Mother, father, son… e como se diz sogra em inglês?",
+   "status": "ideia",
+   "title": "Quiz: família em inglês além do básico (in-laws, cousin, nephew)",
    "video": null
   }
  ],

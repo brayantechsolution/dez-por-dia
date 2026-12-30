@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Vídeo 59 — POV: inglês na fila do ônibus</title>
+<style>html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#0F1B2D}</style>
+<script src="lib.js"></script></head>
+<body>
+<script>
+const DURATION = 20;
+// as 10 palavras do dia 6 do app (words.json, posições 51 a 60: família), com as frases s/t do app; emojis trocados: family 🏡, sister 👭, son 🧒, daughter 👧 (os de família com ZWJ saem como caixa na fonte)
+const WS = [
+  { w: 'family', pt: 'família', e: '🏡', s: 'My family lives in a small town.', t: 'Minha família mora numa cidade pequena.', short: 'família' },
+  { w: 'mother', pt: 'mãe', e: '👩', s: 'My mother calls me every weekend.', t: 'Minha mãe me liga todo fim de semana.', short: 'mãe' },
+  { w: 'father', pt: 'pai', e: '👨', s: 'My father wakes up early every day.', t: 'Meu pai acorda cedo todos os dias.', short: 'pai' },
+  { w: 'brother', pt: 'irmão', e: '👦', s: 'My brother is looking for a new job.', t: 'Meu irmão está procurando um emprego novo.', short: 'irmão' },
+  { w: 'sister', pt: 'irmã', e: '👭', s: 'Can I borrow your car? My sister needs it.', t: 'Posso pegar seu carro emprestado? Minha irmã precisa dele.', short: 'irmã' },
+  { w: 'son', pt: 'filho', e: '🧒', s: 'Our son is ten years old.', t: 'Nosso filho tem dez anos.', short: 'filho' },
+  { w: 'daughter', pt: 'filha', e: '👧', s: 'Their daughter studies in the morning.', t: 'A filha deles estuda de manhã.', short: 'filha' },
+  { w: 'husband', pt: 'marido', e: '🤵', s: 'Her husband is a reliable man.', t: 'O marido dela é um homem confiável.', short: 'marido' },
+  { w: 'wife', pt: 'esposa', e: '👰', s: 'His wife is busy today.', t: 'A esposa dele está ocupada hoje.', short: 'esposa' },
+  { w: 'friend', pt: 'amigo, amiga', e: '🫂', s: 'She is my best friend.', t: 'Ela é minha melhor amiga.', short: 'amigo(a)' },
+];
+const N = WS.length;
+const WL = 1.3, SUM = WL * N, END = SUM + 4.2;   // SUM = 13.0, END = 17.2
+const CLOCKS = ['07:02', '07:04', '07:06', '07:08', '07:10', '07:12', '07:15', '07:17', '07:20', '07:23'];
+
+const bg = el('div', `position:absolute;inset:0;background:${C.navy}`);
+
+// celular com a tela de bloqueio do app
+const ph = phone(240, 600, 600, 1272);
+const ls = lockScreen(ph.screen, ph.w, ph.h);
+ls.date.textContent = 'Qua, 6 de janeiro';
+
+// cartão da fila acima do celular
+const card = el('div', `position:absolute;left:110px;right:110px;top:345px;height:170px;padding:0 40px;border-radius:34px;background:#1C2B44;
+  box-shadow:0 24px 60px rgba(0,0,0,.45), inset 0 0 0 3px ${C.line};font-family:Inter;color:#fff;
+  display:flex;align-items:center;gap:30px;box-sizing:border-box`);
+el('div', `font-family:'Noto Color Emoji';font-size:84px;line-height:1`, '🚏', card);
+const cText = el('div', ``, '', card);
+const cStep = el('div', `font:700 28px Inter;color:${C.grey};letter-spacing:2px`, '', cText);
+el('div', `margin-top:6px;font:800 54px/1.1 Inter`, 'Fila do ônibus', cText);
+const cMin = el('div', `margin-left:auto;font:900 64px Inter;color:${C.lime}`, '', card);
+
+const caps = [
+  [caption('POV: 10 palavras na<br>*fila do ônibus* 🚌', 120), -0.4, 3.8],
+  [caption('Cada desbloqueio,<br>*uma palavra* 🔓', 120), 4.0, 8.4],
+  [caption('Hoje o tema é *família* 🏡', 160), 8.6, SUM - 0.1],
+  [caption('O ônibus chegou 🚌<br>*10 de 10* ✅', 150), SUM, END],
+];
+
+// resumo em duas colunas
+const sum = el('div', `position:absolute;left:80px;right:80px;top:470px;display:grid;grid-template-columns:1fr 1fr;column-gap:50px;font-family:Inter;opacity:0`);
+const sumRows = WS.map(p => el('div', `padding:22px 0;border-bottom:2px solid ${C.line}`,
+  `<div style="font:900 58px/1.1 Inter;color:${C.lime};white-space:nowrap"><span style="font-family:'Noto Color Emoji';font-size:46px;margin-right:16px">${p.e}</span>${p.w}</div><div style="font:700 40px/1.2 Inter;color:${C.grey};margin-top:6px">${p.short}</div>`, sum));
+const capQ = caption('Quantas você *já sabia?* 👇', 1460);
+
+const end = endCard(document.body);
+
+let key = -1;
+function render(t) {
+  for (const [c, a, b] of caps) popCaption(c, t, a, b);
+
+  // gancho: celular, cartão e primeira palavra já na tela no quadro 0
+  const i = Math.min(N - 1, Math.max(0, Math.floor(t / WL)));
+  const r = t - i * WL;
+  if (key !== i) {
+    const p = WS[i];
+    ls.set(p, i + 1, i + 1, i);
+    ls.clock.textContent = CLOCKS[i];
+    cStep.textContent = `DESBLOQUEIO ${i + 1} DE ${N}`;
+    cMin.textContent = `${i + 1}/10`;
+    bg.style.background = GROUNDS[i % GROUNDS.length];
+    key = i;
+  }
+  const inWords = t < SUM;
+  if (inWords) {
+    const first = i === 0;   // a 1ª palavra já está na tela desde o quadro 0
+    const bi = first ? 1 : out(prog(r, 0, 0.3));
+    ls.block.style.opacity = bi;
+    ls.block.style.transform = `translateY(${(1 - bi) * 40}px)`;
+    ls.emoji.style.transform = `scale(${first ? 1 + 0.04 * Math.sin(t * 5) : 0.7 + 0.3 * back(prog(r, 0, 0.4))})`;
+    // "toque" de desbloqueio: o celular dá um pulinho a cada palavra
+    ph.body.style.transform = `scale(${first ? 1 : 1 - 0.025 * Math.sin(Math.PI * prog(r, 0, 0.25))})`;
+  }
+  const po = inWords ? 1 : 1 - prog(t, SUM, SUM + 0.25);
+  ph.body.style.opacity = po;
+  card.style.opacity = po;
+
+  if (t >= SUM) bg.style.background = C.navy;
+  sum.style.opacity = win(t, SUM + 0.1, END, 0.3);
+  sumRows.forEach((rw, k) => {
+    const q = out(prog(t, SUM + 0.2 + k * 0.08, SUM + 0.5 + k * 0.08));
+    rw.style.opacity = q; rw.style.transform = `translateX(${(1 - q) * (k % 2 ? 100 : -100)}px)`;
+  });
+  popCaption(capQ, t, SUM + 1.4, END);
+  playEnd(end, t, END);
+}
+document.body.appendChild(end.root);
+render(0);
+</script>
+</body></html>
