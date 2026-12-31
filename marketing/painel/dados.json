@@ -1,8 +1,8 @@
 {
- "updated": "30/12/2026 18:58",
+ "updated": "31/12/2026 07:26",
  "agent": {
-  "message": "Reel do dia (v52, Desafio de 130 dias: comece em janeiro) postado no Instagram às 18h53. Views não atualizadas às 18h57: o Windsor.ai segue com as leituras pausadas (plano grátis cobre 1 conta, há 3 ligadas).",
-  "when": "30 dez"
+  "message": "Vídeo v60 (Desafio 2027: semana 1, 70 palavras) pronto e anexado; agendado para 7/1 com as três legendas. Calendário com 7 dias à frente. Nova ideia: desafio semana 2 (fila-50).",
+  "when": "31 dez"
  },
  "posts": [
   {
@@ -2777,6 +2777,53 @@
    },
    "title": "POV: inglês na fila do ônibus",
    "video": "v59"
+  },
+  {
+   "id": "2027-01-07",
+   "date": "2027-01-07",
+   "hook": "Desafio 2027 ✅ Lembra da semana 1?",
+   "note": "Quinta, 7 de janeiro: 7º dia de janeiro, quem começou o desafio no dia 1 chega a 70 palavras. Usa a ideia fila-42. Uma palavra de cada um dos 7 primeiros dias do app (words.json 10, 15, 24, 34, 43, 58 e 70): figure out, neighbor, enough, remember, salary, husband e key. Cada cartão mostra o dia, a palavra, uma barrinha de 'pensa…' e depois a tradução com a frase do app; embaixo, 7 bolinhas da semana e o contador até 70/70. Falsos amigos #9 (fila-46), o quiz de dois sentidos (fila-48) e o quiz da família além do básico (fila-49) seguem na fila.",
+   "platforms": {
+    "instagram": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#inglesonline",
+      "#dicasdeingles",
+      "#vocabularioingles",
+      "#desafio130dias"
+     ],
+     "text": "Semana 1 do desafio 2027 ✅ 10 palavras por dia, 7 dias, 70 palavras em inglês. Uma de cada dia pra testar a memória: figure out (descobrir), neighbor (vizinho), enough (suficiente), remember (lembrar), salary (salário), husband (marido) e key (chave). No 10 por Dia elas aparecem direto na tela de bloqueio, sem abrir app nenhum.\n\nManda pra quem começou o ano prometendo aprender inglês.\nSiga pra saber quando o app lança 🚀",
+     "time": "19:00",
+     "views": null
+    },
+    "tiktok": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#inglesfacil",
+      "#dicasdeingles",
+      "#ingles",
+      "#desafio130dias"
+     ],
+     "text": "Desafio 2027: primeira semana fechada ✅ 10 palavras por dia = 70 palavras em 7 dias. Lembra dessas? figure out, neighbor, enough, remember, salary, husband e key. Don't forget your house key = Não esqueça a chave de casa.\n\nQuantas das 7 você lembrou? Comenta 👇\nSiga pra saber quando o app lança 🚀",
+     "time": "20:00",
+     "views": null
+    },
+    "youtube": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#ingles",
+      "#shorts"
+     ],
+     "text": "Desafio 2027: 70 palavras em inglês na 1ª semana. Lembra dessas? 🧠",
+     "time": "12:00",
+     "views": null
+    }
+   },
+   "title": "Desafio 2027: semana 1 (70 palavras)",
+   "video": "v60"
   }
  ],
  "videos": {
@@ -3452,6 +3499,18 @@
    "id": "v6",
    "src": "videos/v6.mp4"
   },
+  "v60": {
+   "brief": "Um cartão por dia com 'DIA X · SEX, 1 DE JANEIRO' (até 'QUI, 7 DE JANEIRO · HOJE'), o emoji e a palavra; uma barrinha de 'pensa…' enche em 0,85 s e aí aparecem a tradução e a frase do app. Uma palavra de cada um dos 7 primeiros dias do app: figure out 🧩 (I can't figure out how this works.), neighbor 🏘️, enough 💰, remember 🧠, salary 💵, husband 🤵 e key 🔑 (Don't forget your house key.). Embaixo, 7 bolinhas da semana que acendem e o contador até 70/70. Fecha com '70 palavras em 7 dias 🎉', o resumo das sete, 'Quantas você lembrou? 👇' e o cartão final.",
+   "date": "2027-01-07",
+   "duration": "20 s",
+   "file": "v60-desafio-semana-1.mp4",
+   "hook": "Desafio 2027 ✅ Lembra da semana 1?",
+   "order": 60,
+   "status": "pronto",
+   "title": "Desafio 2027: semana 1 (70 palavras)",
+   "id": "v60",
+   "src": "videos/v60.mp4"
+  },
   "v7": {
    "brief": "Actually = na verdade. Pretend = fingir. Push = empurrar. Três falsos amigos que todo brasileiro já errou.",
    "date": "2026-11-15",
@@ -4001,12 +4060,12 @@
   {
    "id": "fila-42",
    "by": "claude",
-   "date": null,
+   "date": "2027-01-07",
    "format": "desafio de 130 dias",
    "hook": "Uma semana de desafio: 70 palavras. Lembra de quantas?",
-   "status": "ideia",
+   "status": "feito",
    "title": "Desafio 2027: semana 1 (70 palavras)",
-   "video": null
+   "video": "v60"
   },
   {
    "id": "fila-43",
@@ -4076,6 +4135,16 @@
    "hook": "Mother, father, son… e como se diz sogra em inglês?",
    "status": "ideia",
    "title": "Quiz: família em inglês além do básico (in-laws, cousin, nephew)",
+   "video": null
+  },
+  {
+   "id": "fila-50",
+   "by": "claude",
+   "date": null,
+   "format": "desafio de 130 dias",
+   "hook": "Duas semanas, 140 palavras. Ainda tá no desafio?",
+   "status": "ideia",
+   "title": "Desafio 2027: semana 2 (140 palavras)",
    "video": null
   }
  ],

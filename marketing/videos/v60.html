@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Vídeo 60 — Desafio 2027: semana 1 (70 palavras)</title>
+<style>html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#0F1B2D}</style>
+<script src="lib.js"></script></head>
+<body>
+<script>
+const DURATION = 20;
+// Uma palavra de cada um dos 7 primeiros dias do app (words.json: 10, 15, 24, 34, 43, 58, 70), com as frases s/t do app.
+// Quem começou o desafio em 1º de janeiro chega em 7 de janeiro (quinta) com 70 palavras.
+const WS = [
+  { d: 'SEX, 1 DE JANEIRO', w: 'figure out', pt: 'descobrir, entender', e: '🧩', s: "I can't figure out how this works.", t: 'Não consigo entender como isso funciona.' },
+  { d: 'SÁB, 2 DE JANEIRO', w: 'neighbor', pt: 'vizinho', e: '🏘️', s: 'My neighbor can deliver the package for you.', t: 'Meu vizinho pode entregar o pacote para você.' },
+  { d: 'DOM, 3 DE JANEIRO', w: 'enough', pt: 'suficiente', e: '💰', s: 'Do we have enough money for the rent?', t: 'Temos dinheiro suficiente para o aluguel?' },
+  { d: 'SEG, 4 DE JANEIRO', w: 'remember', pt: 'lembrar', e: '🧠', s: 'Do you remember my neighbor?', t: 'Você lembra do meu vizinho?' },
+  { d: 'TER, 5 DE JANEIRO', w: 'salary', pt: 'salário', e: '💵', s: 'Is the salary enough to pay the rent?', t: 'O salário dá para pagar o aluguel?' },
+  { d: 'QUA, 6 DE JANEIRO', w: 'husband', pt: 'marido', e: '🤵', s: 'Her husband is a reliable man.', t: 'O marido dela é um homem confiável.' },
+  { d: 'QUI, 7 DE JANEIRO · HOJE', w: 'key', pt: 'chave', e: '🔑', s: "Don't forget your house key.", t: 'Não esqueça a chave de casa.' },
+];
+const N = WS.length;
+const WL = 1.7, REV = 0.85, SUM = WL * N, END = SUM + 4.5;   // SUM = 11.9, END = 16.4
+
+const bg = el('div', `position:absolute;inset:0;background:${C.navy}`);
+
+// ---- cartão da palavra ----
+const card = el('div', `position:absolute;left:90px;right:90px;top:430px;height:900px;border-radius:48px;background:#1C2B44;
+  box-shadow:0 30px 80px rgba(0,0,0,.45), inset 0 0 0 3px ${C.line};font-family:Inter;color:#fff;text-align:center;overflow:hidden`);
+const cDay = el('div', `margin-top:56px;display:inline-block;padding:14px 30px;border-radius:999px;background:${C.lime};color:${C.navy};font:800 34px Inter;letter-spacing:2px`, '', card);
+const cEmoji = el('div', `margin-top:44px;font-family:'Noto Color Emoji';font-size:170px;line-height:1.1`, '', card);
+const cWord = el('div', `margin-top:20px;font:900 124px/1 Inter;color:${C.lime};letter-spacing:-3px;white-space:nowrap`, '', card);
+const cBar = el('div', `margin:44px auto 0;width:560px;height:14px;border-radius:7px;background:${C.line};overflow:hidden`, '', card);
+const cFill = el('div', `width:0;height:100%;background:#fff;border-radius:7px`, '', cBar);
+const cPt = el('div', `margin-top:34px;font:800 78px/1.1 Inter;color:#fff`, '', card);
+const cS = el('div', `margin:34px 60px 0;font:700 42px/1.25 Inter;color:#fff`, '', card);
+const cT = el('div', `margin:10px 60px 0;font:400 38px/1.3 Inter;color:${C.grey}`, '', card);
+
+// ---- semana: 7 bolinhas e o contador ----
+const week = el('div', `position:absolute;left:90px;right:90px;top:1420px;font-family:Inter;color:#fff`);
+const wHead = el('div', `display:flex;justify-content:space-between;align-items:baseline`, '', week);
+el('div', `font:800 40px Inter;letter-spacing:2px;color:${C.grey}`, 'SEMANA 1', wHead);
+const wCount = el('div', `font:900 64px Inter;color:${C.lime}`, '', wHead);
+const wDots = el('div', `display:flex;justify-content:space-between;margin-top:30px`, '', week);
+const dots = WS.map((p, k) => el('div', `width:116px;height:116px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+  font:900 50px Inter;background:${C.line};color:${C.grey}`, String(k + 1), wDots));
+
+const caps = [
+  [caption('Desafio 2027 ✅<br>Lembra da *semana 1?*', 110), -0.4, 3.3],
+  [caption('Uma palavra<br>*de cada dia* 🧠', 150), 3.5, 7.9],
+  [caption('10 por dia =<br>*70 na semana* 💪', 150), 8.1, SUM - 0.1],
+];
+
+// ---- resumo ----
+const capSum = caption('*70 palavras* em 7 dias 🎉', 150);
+const sum = el('div', `position:absolute;left:110px;right:110px;top:400px;font-family:Inter;opacity:0`);
+const sumRows = WS.map(p => el('div', `display:flex;align-items:center;gap:26px;padding:24px 0;border-bottom:2px solid ${C.line}`,
+  `<span style="font-family:'Noto Color Emoji';font-size:58px;line-height:1">${p.e}</span>
+   <span style="font:900 62px/1.1 Inter;color:${C.lime};white-space:nowrap">${p.w}</span>
+   <span style="margin-left:auto;font:700 46px/1.1 Inter;color:${C.grey};white-space:nowrap">${p.pt.split(',')[0]}</span>`, sum));
+const capQ = caption('Quantas você<br>*lembrou?* 👇', 1460);
+
+const end = endCard(document.body);
+
+let key = -1;
+function render(t) {
+  for (const [c, a, b] of caps) popCaption(c, t, a, b);
+
+  const i = Math.min(N - 1, Math.max(0, Math.floor(t / WL)));
+  const r = t - i * WL;
+  if (key !== i) {
+    const p = WS[i];
+    cDay.textContent = `DIA ${i + 1} · ${p.d}`;
+    cEmoji.textContent = p.e; cWord.textContent = p.w;
+    cPt.textContent = p.pt; cS.textContent = p.s; cT.textContent = p.t;
+    bg.style.background = GROUNDS[i % GROUNDS.length];
+    key = i;
+  }
+  const inWords = t < SUM;
+  if (inWords) {
+    const first = i === 0;   // a 1ª palavra já está na tela desde o quadro 0
+    const wi = first ? 1 : out(prog(r, 0, 0.25));
+    cWord.style.opacity = wi; cWord.style.transform = `translateY(${(1 - wi) * 30}px)`;
+    cEmoji.style.transform = `scale(${first && r < 0.4 ? 1 : 0.7 + 0.3 * back(prog(r, 0, 0.35))})`;
+    // barrinha "pensa..." e a resposta
+    cFill.style.width = `${100 * prog(r, 0, REV)}%`;
+    cBar.style.opacity = 1 - prog(r, REV, REV + 0.15);
+    const a = out(prog(r, REV, REV + 0.25));
+    cPt.style.opacity = a; cPt.style.transform = `scale(${0.8 + 0.2 * back(prog(r, REV, REV + 0.3))})`;
+    const sb = out(prog(r, REV + 0.1, REV + 0.35));
+    cS.style.opacity = sb; cT.style.opacity = sb;
+    // semana: acende a bolinha do dia
+    dots.forEach((d, k) => {
+      const on = k < i || (k === i && r >= REV);
+      d.style.background = on ? C.lime : (k === i ? '#3A4E6E' : C.line);
+      d.style.color = on ? C.navy : (k === i ? '#fff' : C.grey);
+      d.style.transform = `scale(${k === i ? 1 + 0.12 * Math.sin(Math.PI * prog(r, REV, REV + 0.35)) : 1})`;
+    });
+    wCount.textContent = `${(i + (r >= REV ? 1 : 0)) * 10}/70`;
+  }
+  const po = inWords ? 1 : 1 - prog(t, SUM, SUM + 0.25);
+  card.style.opacity = po; week.style.opacity = po;
+
+  if (t >= SUM) bg.style.background = C.navy;
+  popCaption(capSum, t, SUM, END);
+  sum.style.opacity = win(t, SUM + 0.1, END, 0.3);
+  sumRows.forEach((rw, k) => {
+    const q = out(prog(t, SUM + 0.2 + k * 0.08, SUM + 0.5 + k * 0.08));
+    rw.style.opacity = q; rw.style.transform = `translateX(${(1 - q) * -100}px)`;
+  });
+  popCaption(capQ, t, SUM + 1.4, END);
+  playEnd(end, t, END);
+}
+document.body.appendChild(end.root);
+render(0);
+</script>
+</body></html>
