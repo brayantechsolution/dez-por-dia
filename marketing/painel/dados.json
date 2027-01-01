@@ -1,8 +1,8 @@
 {
- "updated": "31/12/2026 18:54",
+ "updated": "01/01/2027 07:26",
  "agent": {
-  "message": "Reel do dia (v53, POV no hotel) postado no Instagram às 19h.",
-  "when": "31 dez"
+  "message": "Vídeo v61 (Falsos amigos #9: discuss x argue, 16,5 s) pronto e anexado; dia 08/01 criado no calendário com as três legendas; ideia nova na fila (passado dos verbos irregulares).",
+  "when": "1 jan"
  },
  "posts": [
   {
@@ -2824,6 +2824,53 @@
    },
    "title": "Desafio 2027: semana 1 (70 palavras)",
    "video": "v60"
+  },
+  {
+   "id": "2027-01-08",
+   "date": "2027-01-08",
+   "hook": "Discutir com alguém não é discuss. Sabia?",
+   "note": "Sexta, 8 de janeiro. Usa a ideia fila-46, no formato dos falsos amigos (v56), mas com duas palavras: primeiro a armadilha (discutir com alguém → discuss ❌), depois argue 😤 (words.json 872) e discuss 🗣️ (731) com as frases do app, e um resumo brigar = argue / conversar sobre = discuss. Nenhuma das duas tinha saído em vídeo. O quiz de dois sentidos (fila-48), o quiz da família além do básico (fila-49) e o desafio semana 2 (fila-50, melhor no dia 14/1) seguem na fila.",
+   "platforms": {
+    "instagram": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#inglesonline",
+      "#dicasdeingles",
+      "#vocabularioingles",
+      "#falsoscognatos"
+     ],
+     "text": "Falso amigo #9: discutir com alguém não é discuss 🗣️ Briga, bate-boca, é argue (My neighbors argue every night). Discuss é conversar sobre um assunto (We need to discuss the budget = Precisamos conversar sobre o orçamento). No 10 por Dia as duas aparecem com frase e tradução direto na tela de bloqueio.\n\nManda pra quem vive discutindo com você 😅\nSiga pra saber quando o app lança 🚀",
+     "time": "19:00",
+     "views": null
+    },
+    "tiktok": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#inglesfacil",
+      "#dicasdeingles",
+      "#ingles",
+      "#falsoscognatos"
+     ],
+     "text": "Discutir com alguém NÃO é discuss 😤 Brigou, bateu boca? É argue: My neighbors argue every night = Meus vizinhos discutem toda noite. Discuss é conversar sobre um assunto: We need to discuss the budget = Precisamos conversar sobre o orçamento.\n\nVocê já usou discuss pra falar de briga? Comenta 👇\nSiga pra saber quando o app lança 🚀",
+     "time": "20:00",
+     "views": null
+    },
+    "youtube": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#ingles",
+      "#shorts"
+     ],
+     "text": "Discutir em inglês não é discuss! argue x discuss 😤",
+     "time": "12:00",
+     "views": null
+    }
+   },
+   "title": "Falsos amigos #9: discuss x argue",
+   "video": "v61"
   }
  ],
  "videos": {
@@ -3511,6 +3558,18 @@
    "id": "v60",
    "src": "videos/v60.mp4"
   },
+  "v61": {
+   "brief": "Abre com 'FALSO AMIGO #9' e 'discutir com alguém' → 'discuss' riscado em vermelho com ❌ (que treme). Depois um cartão por palavra: argue 😤 '✅ discutir (brigar)' com My neighbors argue every night. / Meus vizinhos discutem toda noite.; e discuss 🗣️ '✅ conversar sobre' com We need to discuss the budget. / Precisamos conversar sobre o orçamento. Fecha com 'Salva pra não confundir', o resumo brigar, bater boca = argue / conversar sobre = discuss e o cartão final.",
+   "date": "2027-01-08",
+   "duration": "16,5 s",
+   "file": "v61-falsos-amigos-9.mp4",
+   "hook": "Discutir com alguém não é discuss. Sabia?",
+   "order": 61,
+   "status": "pronto",
+   "title": "Falsos amigos #9: discuss x argue",
+   "id": "v61",
+   "src": "videos/v61.mp4"
+  },
   "v7": {
    "brief": "Actually = na verdade. Pretend = fingir. Push = empurrar. Três falsos amigos que todo brasileiro já errou.",
    "date": "2026-11-15",
@@ -4100,12 +4159,12 @@
   {
    "id": "fila-46",
    "by": "claude",
-   "date": null,
+   "date": "2027-01-08",
    "format": "falsos cognatos",
    "hook": "Discutir com alguém não é discuss. Sabia?",
-   "status": "ideia",
+   "status": "feito",
    "title": "Falsos amigos #9: discuss x argue",
-   "video": null
+   "video": "v61"
   },
   {
    "id": "fila-47",
@@ -4145,6 +4204,16 @@
    "hook": "Duas semanas, 140 palavras. Ainda tá no desafio?",
    "status": "ideia",
    "title": "Desafio 2027: semana 2 (140 palavras)",
+   "video": null
+  },
+  {
+   "id": "fila-51",
+   "by": "claude",
+   "date": null,
+   "format": "quiz de palavras",
+   "hook": "Go vira went. E buy, vira o quê?",
+   "status": "ideia",
+   "title": "Quiz: passado dos verbos irregulares do app (went, bought, ate)",
    "video": null
   }
  ],
