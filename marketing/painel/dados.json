@@ -1,8 +1,8 @@
 {
- "updated": "01/01/2027 18:58",
+ "updated": "02/01/2027 07:26",
  "agent": {
-  "message": "Reel do dia (v54, Quiz do passado #5) postado no Instagram às 19h. Views não atualizadas: o Windsor.ai pausou as leituras (plano grátis permite 1 conta e há 3 ligadas: Instagram, TikTok e YouTube).",
-  "when": "1 jan"
+  "message": "Vídeo v62 pronto (Quiz: palavras com dois sentidos — miss, ride, line, book; 24,8 s) e agendado para sáb, 9/1. Calendário cheio até 9/1; ideia fila-48 marcada como feita.",
+  "when": "2 jan"
  },
  "posts": [
   {
@@ -2871,6 +2871,53 @@
    },
    "title": "Falsos amigos #9: discuss x argue",
    "video": "v61"
+  },
+  {
+   "id": "2027-01-09",
+   "date": "2027-01-09",
+   "hook": "Miss é sentir falta… ou perder o ônibus? As duas!",
+   "note": "Sábado, 9 de janeiro. Usa a ideia fila-48, no formato do quiz v48 (palavra grande, contagem e duas opções), mas a resposta é sempre 'AS DUAS! ✌️', com uma frase para cada sentido. Palavras do words.json: miss 627, ride 429, line 1126 e book 396. Frases do app para miss, book e o 1º sentido de ride e line; 'I ride my bike to work' e 'Write your name on the first line' foram escritas para o vídeo. Depois a tela de bloqueio com miss/missed, o resumo e o cartão final. O quiz da família (fila-49), o passado dos irregulares (fila-51) e o desafio semana 2 (fila-50, melhor no dia 14/1) seguem na fila.",
+   "platforms": {
+    "instagram": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#inglesonline",
+      "#dicasdeingles",
+      "#vocabularioingles",
+      "#quizdeingles"
+     ],
+     "text": "Uma palavra, dois sentidos ✌️ Miss é sentir falta e também perder (o ônibus, a aula). Ride é carona e andar de bike, line é fila e linha, book é livro e reservar: We booked a hotel near the beach = Reservamos um hotel perto da praia. No 10 por Dia cada palavra vem com frase e tradução direto na tela de bloqueio.\n\nManda pra quem sempre perde o ônibus 🚌\nSiga pra saber quando o app lança 🚀",
+     "time": "11:00",
+     "views": null
+    },
+    "tiktok": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#inglesfacil",
+      "#dicasdeingles",
+      "#ingles",
+      "#quizdeingles"
+     ],
+     "text": "Miss é sentir falta… ou perder o ônibus? As duas! 😅 I miss my family = Sinto falta da minha família. I missed the bus = Perdi o ônibus. E ainda tem ride (carona ou andar de bike), line (fila ou linha) e book (livro ou reservar).\n\nQuantas você acertou? Comenta 👇\nSiga pra saber quando o app lança 🚀",
+     "time": "18:00",
+     "views": null
+    },
+    "youtube": {
+     "status": "pendente",
+     "tags": [
+      "#aprenderingles",
+      "#ingles",
+      "#shorts"
+     ],
+     "text": "Quiz: miss, ride, line e book têm DOIS sentidos em inglês ✌️",
+     "time": "11:00",
+     "views": null
+    }
+   },
+   "title": "Quiz: palavras com dois sentidos (miss, ride, line, book)",
+   "video": "v62"
   }
  ],
  "videos": {
@@ -3570,6 +3617,18 @@
    "id": "v61",
    "src": "videos/v61.mp4"
   },
+  "v62": {
+   "brief": "Formato do quiz v48: palavra grande com emoji, 'O que significa?', contagem de 2,4 s e duas opções; na resposta as duas acendem e aparece 'AS DUAS! ✌️', com uma frase do sentido A e outra do B. miss 🥲 (sentir falta / perder), ride 🚴 (carona / andar de bike), line 🚶‍♂️ (fila / linha) e book 📚 (livro / reservar). Depois a tela de bloqueio com miss e missed, o resumo 'Uma palavra, dois sentidos', 'Quantas você acertou?' e o cartão final.",
+   "date": "2027-01-09",
+   "duration": "24,8 s",
+   "file": "v62-quiz-dois-sentidos.mp4",
+   "hook": "Miss é sentir falta… ou perder o ônibus? As duas!",
+   "order": 62,
+   "status": "pronto",
+   "title": "Quiz: palavras com dois sentidos (miss, ride, line, book)",
+   "id": "v62",
+   "src": "videos/v62.mp4"
+  },
   "v7": {
    "brief": "Actually = na verdade. Pretend = fingir. Push = empurrar. Três falsos amigos que todo brasileiro já errou.",
    "date": "2026-11-15",
@@ -4179,12 +4238,12 @@
   {
    "id": "fila-48",
    "by": "claude",
-   "date": null,
+   "date": "2027-01-09",
    "format": "quiz de palavras",
    "hook": "Miss é sentir falta… ou perder o ônibus? As duas!",
-   "status": "ideia",
+   "status": "feito",
    "title": "Quiz: palavras com dois sentidos (miss, ride, line)",
-   "video": null
+   "video": "v62"
   },
   {
    "id": "fila-49",
